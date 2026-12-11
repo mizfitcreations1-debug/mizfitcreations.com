@@ -83,7 +83,7 @@
                voice: { pitch: 0.9, rate: 0.88, prefer: ['uk', 'british', 'kate', 'serena', 'female', 'moira'] } },
     flagger: { id: 'flagger', name: 'Flagger', title: 'Mummy & Mail Manager', color: '#e8d8b0', dark: '#5a4a2a', img: BASE + 'img/flagger.webp', face: BASE + 'img/flagger-face.webp',
                voice: { pitch: 0.5, rate: 0.8, prefer: ['male', 'fred', 'ralph', 'daniel', 'george'] } },
-    misslc:  { id: 'misslc', name: 'Miss LC', title: 'Queen of the Dead', color: '#8fe0a0', dark: '#1d4a2c', img: BASE + 'img/misslc.webp', face: BASE + 'img/misslc-face.webp',
+    misslc:  { id: 'misslc', name: 'Miss LC', title: 'Queen of the Damned', color: '#8fe0a0', dark: '#1d4a2c', img: BASE + 'img/misslc.webp', face: BASE + 'img/misslc-face.webp',
                voice: { pitch: 1.0, rate: 0.92, prefer: ['female', 'samantha', 'karen', 'zira', 'serena', 'victoria'] } }
   };
   /* The Gremlins: four cursed objects that pester the crew. Not people. */

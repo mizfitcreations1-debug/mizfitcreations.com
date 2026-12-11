@@ -2,7 +2,7 @@
   'use strict';
   var C = LostCrew, S = LostCrewStory, $ = C.$, el = C.el, Store = window.LostCrewStore;
   var KEY = 'guestbook:entries';
-  var SEED = [{ name: 'Miss LC, Queen of the Dead', text: 'Here lies my patience. It lasted until the trailer dropped.' }, { name: 'Leo', text: 'Buried with my favorite hoodie and zero regrets.' }, { name: 'Flagger', text: 'Came for one oddity. Left with forty.' }];
+  var SEED = [{ name: 'Miss LC, Queen of the Damned', text: 'Here lies my patience. It lasted until the trailer dropped.' }, { name: 'Leo', text: 'Buried with my favorite hoodie and zero regrets.' }, { name: 'Flagger', text: 'Came for one oddity. Left with forty.' }];
   var D, dlg, score, queue, qi;
   C.loadJSON('dialogue.json', null).then(function (d) {
     if (!d) { $('#app').textContent = 'The guest book is locked. Refresh to try again.'; return; }

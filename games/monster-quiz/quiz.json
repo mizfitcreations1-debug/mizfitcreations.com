@@ -45,11 +45,11 @@
   "witch": {
    "title": "The Witch",
    "img": "../shared/img/monster-witch.webp",
-   "alt": "Gothic portrait of Miss LC, Queen of the Dead, as a green-skinned witch stirring a glowing cauldron",
+   "alt": "Gothic portrait of Miss LC, Queen of the Damned, as a green-skinned witch stirring a glowing cauldron",
    "desc": "Clever, crafty and always brewing something. You fix problems with herbs, hexes and a perfectly timed side-eye.",
    "line": "Something wicked this way brews. 🧹",
    "host": "misslc",
-   "react": "A witch. Clever. Useful. Brew something green for the Queen of the Dead, would you?"
+   "react": "A witch. Clever. Useful. Brew something green for the Queen of the Damned, would you?"
   },
   "ghost": {
    "title": "The Ghost",

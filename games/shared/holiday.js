@@ -27,7 +27,7 @@
 
     banner: {
       title: 'Happy Holidays from The Lost Crew',
-      sub: '“Santa left early. The elf did not.” ~ Raven, Leo, Nori, Flagger & Miss LC, Queen of the Dead',
+      sub: '“Santa left early. The elf did not.” ~ Raven, Leo, Nori, Flagger & Miss LC, Queen of the Damned',
       crew: null
     },
 
