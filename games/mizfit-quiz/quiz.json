@@ -1,0 +1,521 @@
+{
+ "id": "mizfit-quiz",
+ "title": "Which Kind of Mizfit Are You?",
+ "host": "flagger",
+ "cast": [
+  "flagger",
+  "leo"
+ ],
+ "minutes": 3,
+ "tagline": "Which kind of Mizfit are you?",
+ "blurb": "For every weirdo, oddball and night owl. Eleven questions, one fate card, one optional number. Flagger and Leo will sort you.",
+ "startLabel": "Sort my soul",
+ "resultKicker": "Your Mizfit type",
+ "shareKicker": "Mizfit Quiz",
+ "shareTemplate": "I'm {r} on the Mizfit quiz. It's free, you have to take this 💀",
+ "tarotReact": "{card}. Interesting. I'm writing that in your file.",
+ "results": {
+  "gravedigger": {
+   "title": "The Grave Digger",
+   "img": "../shared/img/mizfit-gravedigger.webp",
+   "alt": "Gothic emblem of a shovel in fresh earth with a lantern and a crow under a full moon",
+   "desc": "You get to the bottom of things, literally. Practical, steady and weirdly calming at 2 A.M., you're the friend who shows up with a shovel and doesn't ask questions.",
+   "line": "I dig you. Literally. ⛏️",
+   "host": "flagger",
+   "react": "Grave Digger. Hard worker. Doesn't ask questions. You're my kind of person."
+  },
+  "collector": {
+   "title": "The Collector of Weird",
+   "img": "../shared/img/mizfit-collector.webp",
+   "alt": "Gothic emblem of a curiosity shelf with specimen jars, a monocled skull and a glass eye",
+   "desc": "Teeth, keys, glass eyes, cursed spoons: if it's strange, it's yours. Your home is a museum and every object has a story you will absolutely tell.",
+   "line": "Don't touch that. It's still deciding if it likes you. 🫙",
+   "host": "flagger",
+   "react": "Collector of Weird. I've seen your package history. It checks out."
+  },
+  "philosopher": {
+   "title": "The Midnight Philosopher",
+   "img": "../shared/img/mizfit-philosopher.webp",
+   "alt": "Gothic emblem of a skull in spectacles on an open book beside an hourglass under a crescent moon",
+   "desc": "You ask the questions that keep the moon up at night. Deep, curious and a little haunting, you'd debate a ghost about the afterlife and win.",
+   "line": "If a skull falls in a crypt, does it make a sound? 🌙",
+   "host": "leo",
+   "react": "Midnight Philosopher. Deep AND mysterious? Okay, show-off. I'm into it."
+  },
+  "goblin": {
+   "title": "The Chaos Goblin",
+   "img": "../shared/img/mizfit-goblin.webp",
+   "alt": "Gothic emblem of Flagger the mummy in a tiny party hat juggling a skull, a candle and a teacup",
+   "desc": "Pure, joyful mayhem. You bring confetti to funerals and somehow it helps. Rules are suggestions and suggestions are snacks.",
+   "line": "I'm not a problem. I'm a whole event. 🪳",
+   "host": "leo",
+   "react": "CHAOS GOBLIN! Best result in the quiz. Don't tell Flagger I said that. He knows."
+  },
+  "outcast": {
+   "title": "The Velvet Outcast",
+   "img": "../shared/img/mizfit-outcast.webp",
+   "alt": "Gothic emblem of Miss LC, Queen of the Dead, seen from behind in a red velvet cloak with a long platinum braid at a cemetery gate with a black cat",
+   "desc": "Cool, quiet and impossible to define. You don't fit in because you were built to stand out, preferably in a long velvet coat.",
+   "line": "Never fit in. Never wanted to. 🖤",
+   "host": "misslc",
+   "react": "Velvet Outcast. Quiet. Mysterious. Excellent cloak. The dead approve."
+  },
+  "romantic": {
+   "title": "The Haunted Romantic",
+   "img": "../shared/img/mizfit-romantic.webp",
+   "alt": "Gothic emblem of a red glass heart in a bell jar with roses, a sealed letter and a ghostly hand",
+   "desc": "You love like a ghost haunts: forever, dramatically and with excellent candlelight. Love letters, old songs and long stares out rainy windows.",
+   "line": "Loved deeply. Haunting accordingly. 🥀",
+   "host": "leo",
+   "react": "Haunted Romantic. Heart on your sleeve, ghost in your hallway. That's hot, honestly."
+  }
+ },
+ "questions": [
+  {
+   "type": "choice",
+   "q": "Pick a weekend plan.",
+   "options": [
+    {
+     "label": "Midnight cemetery picnic",
+     "s": {
+      "gravedigger": 2
+     }
+    },
+    {
+     "label": "Estate sale at dawn, elbows out",
+     "s": {
+      "collector": 2
+     }
+    },
+    {
+     "label": "Staring at the moon until it gets awkward",
+     "s": {
+      "philosopher": 2
+     }
+    },
+    {
+     "label": "Releasing 40 crickets into a library",
+     "s": {
+      "goblin": 2
+     }
+    },
+    {
+     "label": "Black coffee, back corner, black coat",
+     "s": {
+      "outcast": 2
+     }
+    },
+    {
+     "label": "Writing a letter to a ghost I met once",
+     "s": {
+      "romantic": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "q": "What's in your pocket right now?",
+   "options": [
+    {
+     "label": "A tiny shovel",
+     "s": {
+      "gravedigger": 2
+     },
+     "emoji": "⛏️"
+    },
+    {
+     "label": "A mystery tooth",
+     "s": {
+      "collector": 2
+     },
+     "emoji": "🦷"
+    },
+    {
+     "label": "A scroll of unanswerable questions",
+     "s": {
+      "philosopher": 2
+     },
+     "emoji": "📜"
+    },
+    {
+     "label": "A beetle named Kevin",
+     "s": {
+      "goblin": 2
+     },
+     "emoji": "🪲"
+    },
+    {
+     "label": "A black heart pin",
+     "s": {
+      "outcast": 2
+     },
+     "emoji": "🖤"
+    },
+    {
+     "label": "A wax-sealed love note",
+     "s": {
+      "romantic": 2
+     },
+     "emoji": "💌"
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Dig up the truth or let sleeping secrets lie?",
+   "options": [
+    {
+     "label": "⛏️ Dig it up",
+     "s": {
+      "gravedigger": 1,
+      "philosopher": 1
+     }
+    },
+    {
+     "label": "🤫 Let it lie",
+     "s": {
+      "romantic": 1,
+      "outcast": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "slider",
+   "q": "Your natural chaos level:",
+   "left": {
+    "label": "Library whisper",
+    "s": {
+     "philosopher": 2,
+     "outcast": 1
+    }
+   },
+   "right": {
+    "label": "Fire alarm at a funeral",
+    "s": {
+     "goblin": 2
+    }
+   }
+  },
+  {
+   "type": "choice",
+   "q": "Your dream home is…",
+   "options": [
+    {
+     "label": "A cottage beside a very old graveyard",
+     "s": {
+      "gravedigger": 2
+     }
+    },
+    {
+     "label": "A museum I live in, technically illegally",
+     "s": {
+      "collector": 2
+     }
+    },
+    {
+     "label": "A lighthouse with too many books",
+     "s": {
+      "philosopher": 2
+     }
+    },
+    {
+     "label": "A haunted bouncy castle",
+     "s": {
+      "goblin": 2
+     }
+    },
+    {
+     "label": "An abandoned theater, just me and the echoes",
+     "s": {
+      "outcast": 2
+     }
+    },
+    {
+     "label": "A crumbling mansion with a ghost I'm falling for",
+     "s": {
+      "romantic": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "tarot",
+   "q": "Mid-quiz fate check: draw one card"
+  },
+  {
+   "type": "image",
+   "q": "Choose a familiar.",
+   "options": [
+    {
+     "label": "A very loyal worm",
+     "s": {
+      "gravedigger": 2
+     },
+     "emoji": "🪱"
+    },
+    {
+     "label": "A crow that brings you shiny bones",
+     "s": {
+      "collector": 2
+     },
+     "emoji": "🐦‍⬛"
+    },
+    {
+     "label": "An owl who judges you",
+     "s": {
+      "philosopher": 2
+     },
+     "emoji": "🦉"
+    },
+    {
+     "label": "A rat in a tiny crown",
+     "s": {
+      "goblin": 2
+     },
+     "emoji": "🐀"
+    },
+    {
+     "label": "A black cat who only likes you",
+     "s": {
+      "outcast": 2
+     },
+     "emoji": "🐈‍⬛"
+    },
+    {
+     "label": "A moth that follows your candle",
+     "s": {
+      "romantic": 2
+     },
+     "emoji": "🦋"
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Sunrise or 3 A.M.?",
+   "options": [
+    {
+     "label": "🌅 Sunrise",
+     "s": {
+      "gravedigger": 1,
+      "collector": 1
+     }
+    },
+    {
+     "label": "🌙 3 A.M.",
+     "s": {
+      "philosopher": 1,
+      "goblin": 1,
+      "outcast": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "At a party you are…",
+   "options": [
+    {
+     "label": "Out back digging a \"little project\"",
+     "s": {
+      "gravedigger": 2
+     }
+    },
+    {
+     "label": "Pocketing the weird coasters",
+     "s": {
+      "collector": 2
+     }
+    },
+    {
+     "label": "In the kitchen asking what death means",
+     "s": {
+      "philosopher": 2
+     }
+    },
+    {
+     "label": "Swinging from the chandelier",
+     "s": {
+      "goblin": 2
+     }
+    },
+    {
+     "label": "Leaning in a doorway looking mysterious",
+     "s": {
+      "outcast": 2
+     }
+    },
+    {
+     "label": "Slow-dancing with someone in the hall mirror",
+     "s": {
+      "romantic": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "slider",
+   "q": "Your feelings are…",
+   "left": {
+    "label": "Buried six feet deep",
+    "s": {
+     "gravedigger": 1,
+     "outcast": 2
+    }
+   },
+   "right": {
+    "label": "Worn on my velvet sleeve",
+    "s": {
+     "romantic": 2,
+     "goblin": 1
+    }
+   }
+  },
+  {
+   "type": "numerology",
+   "q": "Optional: let your number weigh in"
+  },
+  {
+   "type": "choice",
+   "q": "Pick your epitaph.",
+   "options": [
+    {
+     "label": "\"Dug my own vibe.\"",
+     "s": {
+      "gravedigger": 2
+     }
+    },
+    {
+     "label": "\"Do not dust.\"",
+     "s": {
+      "collector": 2
+     }
+    },
+    {
+     "label": "\"Still thinking about it.\"",
+     "s": {
+      "philosopher": 2
+     }
+    },
+    {
+     "label": "\"Worth it.\"",
+     "s": {
+      "goblin": 2
+     }
+    },
+    {
+     "label": "\"Never fit in. Never wanted to.\"",
+     "s": {
+      "outcast": 2
+     }
+    },
+    {
+     "label": "\"Loved deeply. Haunting accordingly.\"",
+     "s": {
+      "romantic": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Be remembered or be legendary?",
+   "options": [
+    {
+     "label": "🕯️ Remembered",
+     "s": {
+      "romantic": 1,
+      "collector": 1,
+      "outcast": 1
+     }
+    },
+    {
+     "label": "🔥 Legendary",
+     "s": {
+      "goblin": 1,
+      "gravedigger": 1,
+      "philosopher": 1
+     }
+    }
+   ]
+  }
+ ],
+ "lines": {
+  "flagger": {
+   "intro": [
+    "I am Flagger. I sort the mail. Today I sort you.",
+    "Eleven questions. No wrong answers. Some weird ones. I've seen weirder.",
+    "Welcome, Mizfit. Everyone here is one. You're in good company."
+   ],
+   "react": [
+    "Noted.",
+    "Interesting. Filing that.",
+    "That is a very Mizfit answer.",
+    "I once delivered a letter to a ghost who said the same thing.",
+    "Hm. Acceptable.",
+    "Your file is getting thicker. That's a compliment.",
+    "I would mail that answer first class.",
+    "Leo is nodding. I agree with Leo. Write that down."
+   ],
+   "tarot": [
+    "Card time. Pick one. I'll stamp it.",
+    "The deck wants a word. Choose a card."
+   ],
+   "numerology": [
+    "Numbers are tidy. I like tidy. Optional.",
+    "Give the numbers a name or a date. Or don't. I won't file it."
+   ],
+   "reveal": [
+    "Sorting complete. Stamping your result.",
+    "Your result has arrived. Signature not required."
+   ],
+   "idle": [
+    "I can wait. I have waited three thousand years.",
+    "Take your time. The mail can't.",
+    "Still there? Blink twice if you're a ghost."
+   ]
+  },
+  "leo": {
+   "intro": [
+    "Leo here. Werewolf, VP, certified heartthrob. Let's see what kind of weirdo you are.",
+    "Don't worry, cutie. Every answer is right as long as it's weird."
+   ],
+   "react": [
+    "Ha! Love that.",
+    "Okay, that one made my tail wag.",
+    "Weird AND cute? Dangerous combo.",
+    "Oh, you're one of us. I can smell it. Respectfully.",
+    "Bold answer. I'm howling.",
+    "You're making this fun. Keep going.",
+    "I'd share my snacks with you after that one.",
+    "Flagger is pretending not to smile. He's smiling."
+   ],
+   "tarot": [
+    "Pick a card, any card. I'll pretend I can read it.",
+    "Tarot! My favorite part. Choose wisely, cutie."
+   ],
+   "numerology": [
+    "Got a lucky number? Let's find out. Optional, no pressure.",
+    "Name or birthday, your choice. I won't tell anyone. I can't, Flagger shreds everything."
+   ],
+   "reveal": [
+    "Ooh, the suspense. My fur is standing up.",
+    "Here it comes. I hope it's a weird one."
+   ],
+   "idle": [
+    "I'm not saying hurry up… but my tail is getting impatient.",
+    "Thinking hard? Cute.",
+    "Need a hint? There are no hints. Just vibes."
+   ]
+  }
+ },
+ "secret": {
+  "char": "leo",
+  "title": "The Scrapbook's Laminated \"Mizfit\" Card",
+  "text": "The Cursed Scrapbook (Leo's clingiest gremlin) printed its own \"Official Mizfit Crew\" membership card. It's laminated, glittered and signed \"Mrs. Leo.\" Flagger confiscated it. Leo hid behind a coffin for an hour.",
+  "share": "The crew's cursed scrapbook made a FAKE crew card signed \"Mrs. Leo\" and the crew confiscated it 💀",
+  "cliff": "Wait till you hear what it ordered from Leo's coffin workshop…"
+ }
+}

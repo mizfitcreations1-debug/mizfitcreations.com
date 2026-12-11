@@ -1,0 +1,6 @@
+.stones{list-style:none;padding:0;display:grid;gap:.7rem;margin:.8rem 0}
+.stone{background:linear-gradient(180deg,#3a3a3f,#232327);border:2px solid #55555c;border-radius:60px 60px 10px 10px;padding:1.2rem 1rem .8rem;text-align:center;color:#ece8e8}
+.stone .rip{font-family:'Pirata One',Georgia,serif;font-size:1.3rem;color:#d0cbc4;letter-spacing:.2em}
+.stone p{font-family:'Special Elite',monospace;margin:.4rem 0;word-break:break-word}
+.stone small{color:#c4bdbd}
+textarea{width:100%;background:#0d0606;color:#f3e8e8;border:1px solid #5a0a14;border-radius:8px;padding:.6rem;font:inherit}

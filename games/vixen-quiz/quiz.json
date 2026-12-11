@@ -1,0 +1,522 @@
+{
+ "id": "vixen-quiz",
+ "title": "Which Kind of Vixen Would You Be?",
+ "host": "raven",
+ "cast": [
+  "raven",
+  "nori"
+ ],
+ "minutes": 3,
+ "tagline": "Which kind of vixen would you be?",
+ "blurb": "Eleven wicked little questions, one fate card and an optional number. Raven and Nori are judging. Lovingly.",
+ "startLabel": "Unleash the vixen",
+ "resultKicker": "Your vixen energy",
+ "shareKicker": "Vixen Quiz",
+ "shareTemplate": "I got {r} on the Vixen quiz. It's free, you have to take this 💀",
+ "tarotReact": "{card}? Oh, that is deliciously on brand.",
+ "results": {
+  "seductive": {
+   "title": "The Seductive One",
+   "img": "../shared/img/vixen-seductive.webp",
+   "alt": "Glamorous gothic portrait of Raven in black velvet and lace holding a red rose",
+   "desc": "You don't chase. You glance, and the whole room rearranges itself. Candles lean toward you. So do people. You're velvet, smoke and one perfectly timed smile.",
+   "line": "One look and the candles blush. 🌹",
+   "host": "raven",
+   "react": "Oh, I KNEW it. Velvet voice, dangerous smile. Welcome to the club, gorgeous."
+  },
+  "dangerous": {
+   "title": "The Dangerous One",
+   "img": "../shared/img/vixen-dangerous.webp",
+   "alt": "Gothic portrait of Miss LC, Queen of the Dead, with green-grey skin and a long platinum braid, holding an ornate dagger",
+   "desc": "Sharp edges, sharper wit. You're the plot twist everyone saw coming and still couldn't stop. People are scared of you in the most flattering way.",
+   "line": "Handle with care. Or don't. Your funeral. 🗡️",
+   "host": "misslc",
+   "react": "Dangerous. Good. A queen only keeps company with people who could take the throne."
+  },
+  "untouchable": {
+   "title": "The Untouchable One",
+   "img": "../shared/img/vixen-untouchable.webp",
+   "alt": "Gothic portrait of Nori in a burgundy velvet jacket beside a glass bell jar",
+   "desc": "Glass bell jar energy. Admire, don't touch. You're rare, composed and impossibly out of everyone's league, and you know it.",
+   "line": "Look, don't touch. I'm a collector's item. 💎",
+   "host": "nori",
+   "react": "Untouchable. A woman after my own cold, cold heart."
+  },
+  "bewitching": {
+   "title": "The Bewitching One",
+   "img": "../shared/img/vixen-bewitching.webp",
+   "alt": "Gothic portrait of Raven in an emerald hooded cloak holding a glowing crystal ball, a raven on her shoulder",
+   "desc": "Moonlight, mischief and a crystal ball that's never wrong. You don't seduce people, you enchant them, and they thank you for it.",
+   "line": "I didn't cast a spell. You just fell. 🔮",
+   "host": "raven",
+   "react": "Bewitching. You had me at the first question and I didn't even notice. Rude. Hot."
+  },
+  "chaos": {
+   "title": "The Chaos Royal",
+   "img": "../shared/img/vixen-chaos.webp",
+   "alt": "Gothic portrait of Leo the werewolf grinning in a crooked gold crown and holding a lit candelabra",
+   "desc": "Crooked crown, lit candelabra, zero plans. Every party you attend becomes a legend and at least one curtain catches fire. Everyone adores you anyway.",
+   "line": "I don't start drama. I headline it. 👑",
+   "host": "raven",
+   "react": "Chaos Royal! Bow down, mortals. And maybe stand back from the curtains."
+  },
+  "widow": {
+   "title": "The Black Widow (Playful)",
+   "img": "../shared/img/vixen-widow.webp",
+   "alt": "Gothic portrait of Flagger the mummy in a black lace veiled pillbox hat holding a teacup",
+   "desc": "Tea, lace and a smile that says \"I read your file.\" You're patient, elegant and suspiciously good at inheriting antiques.",
+   "line": "Another cup of tea, darling? 🕷️",
+   "host": "nori",
+   "react": "The Black Widow. Patient, poised, a little lethal. Pour me a cup, would you?"
+  }
+ },
+ "questions": [
+  {
+   "type": "choice",
+   "q": "Pick your entrance at a candlelit masquerade.",
+   "options": [
+    {
+     "label": "Slow walk. Slower smile.",
+     "s": {
+      "seductive": 2
+     }
+    },
+    {
+     "label": "Kick the doors open. Literally.",
+     "s": {
+      "chaos": 2
+     }
+    },
+    {
+     "label": "Already there. Nobody saw me arrive.",
+     "s": {
+      "untouchable": 2
+     }
+    },
+    {
+     "label": "Through the fog machine, obviously.",
+     "s": {
+      "bewitching": 2
+     }
+    },
+    {
+     "label": "Fashionably late, in mourning lace.",
+     "s": {
+      "widow": 2
+     }
+    },
+    {
+     "label": "A dagger tucked in my boot. For décor.",
+     "s": {
+      "dangerous": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "q": "Pick your signature accessory.",
+   "options": [
+    {
+     "label": "A single red rose",
+     "s": {
+      "seductive": 2
+     },
+     "emoji": "🌹"
+    },
+    {
+     "label": "An heirloom dagger",
+     "s": {
+      "dangerous": 2
+     },
+     "emoji": "🗡️"
+    },
+    {
+     "label": "A diamond nobody can afford",
+     "s": {
+      "untouchable": 2
+     },
+     "emoji": "💎"
+    },
+    {
+     "label": "A crystal ball",
+     "s": {
+      "bewitching": 2
+     },
+     "emoji": "🔮"
+    },
+    {
+     "label": "A lit match",
+     "s": {
+      "chaos": 2
+     },
+     "emoji": "🧨"
+    },
+    {
+     "label": "A pet spider",
+     "s": {
+      "widow": 2
+     },
+     "emoji": "🕷️"
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Love letter or love curse?",
+   "options": [
+    {
+     "label": "💌 Love letter",
+     "s": {
+      "seductive": 1,
+      "untouchable": 1
+     }
+    },
+    {
+     "label": "🧿 Love curse",
+     "s": {
+      "bewitching": 1,
+      "widow": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "slider",
+   "q": "How many hearts have you broken this month?",
+   "left": {
+    "label": "Zero. I'm a saint (lie).",
+    "s": {
+     "untouchable": 2
+    }
+   },
+   "right": {
+    "label": "Lost count at the séance.",
+    "s": {
+     "seductive": 2,
+     "chaos": 1
+    }
+   }
+  },
+  {
+   "type": "choice",
+   "q": "An old flame's ghost shows up at the crypt. You…",
+   "options": [
+    {
+     "label": "Pour them a drink. Watch them squirm.",
+     "s": {
+      "widow": 2
+     }
+    },
+    {
+     "label": "Pretend I've never seen them. Ever.",
+     "s": {
+      "untouchable": 2
+     }
+    },
+    {
+     "label": "Set their playlist on fire.",
+     "s": {
+      "chaos": 2
+     }
+    },
+    {
+     "label": "Hex their wifi. Buffering forever.",
+     "s": {
+      "bewitching": 2
+     }
+    },
+    {
+     "label": "Smile until they apologize for things they didn't do.",
+     "s": {
+      "seductive": 2
+     }
+    },
+    {
+     "label": "Sharpen something. Loudly.",
+     "s": {
+      "dangerous": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "tarot",
+   "q": "Mid-quiz fate check: draw one card"
+  },
+  {
+   "type": "image",
+   "q": "Choose your getaway ride.",
+   "options": [
+    {
+     "label": "A black stallion",
+     "s": {
+      "seductive": 2
+     },
+     "emoji": "🐎"
+    },
+    {
+     "label": "A motorcycle with no brakes",
+     "s": {
+      "dangerous": 2
+     },
+     "emoji": "🏍️"
+    },
+    {
+     "label": "A private midnight train car",
+     "s": {
+      "untouchable": 2
+     },
+     "emoji": "🚂"
+    },
+    {
+     "label": "A broom, custom paint job",
+     "s": {
+      "bewitching": 2
+     },
+     "emoji": "🧹"
+    },
+    {
+     "label": "A stolen UFO",
+     "s": {
+      "chaos": 2
+     },
+     "emoji": "🛸"
+    },
+    {
+     "label": "A hearse with velvet seats",
+     "s": {
+      "widow": 2
+     },
+     "emoji": "⚰️"
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Red lipstick or black lipstick?",
+   "options": [
+    {
+     "label": "💋 Blood red",
+     "s": {
+      "seductive": 1,
+      "dangerous": 1
+     }
+    },
+    {
+     "label": "🖤 Midnight black",
+     "s": {
+      "widow": 1,
+      "chaos": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Your signature scent is…",
+   "options": [
+    {
+     "label": "Smoke and roses",
+     "s": {
+      "seductive": 2
+     }
+    },
+    {
+     "label": "Gunpowder and vanilla",
+     "s": {
+      "dangerous": 2
+     }
+    },
+    {
+     "label": "Expensive. That's all you get.",
+     "s": {
+      "untouchable": 2
+     }
+    },
+    {
+     "label": "Moonwater and sage",
+     "s": {
+      "bewitching": 2
+     }
+    },
+    {
+     "label": "Burnt toast and bad decisions",
+     "s": {
+      "chaos": 2
+     }
+    },
+    {
+     "label": "Lavender. Arsenic-free. Mostly.",
+     "s": {
+      "widow": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "slider",
+   "q": "On a scale of sweet to wicked…",
+   "left": {
+    "label": "Sugar-coated",
+    "s": {
+     "seductive": 1,
+     "untouchable": 1,
+     "bewitching": 1
+    }
+   },
+   "right": {
+    "label": "Wicked to the bone",
+    "s": {
+     "dangerous": 2,
+     "widow": 1,
+     "chaos": 1
+    }
+   }
+  },
+  {
+   "type": "numerology",
+   "q": "Optional: let your number weigh in"
+  },
+  {
+   "type": "choice",
+   "q": "Someone flirts badly at the bar. Your move:",
+   "options": [
+    {
+     "label": "Flirt back better. Ruin them for everyone else.",
+     "s": {
+      "seductive": 2
+     }
+    },
+    {
+     "label": "Raise one eyebrow. They leave town.",
+     "s": {
+      "untouchable": 2
+     }
+    },
+    {
+     "label": "Read their palm. Predict their doom.",
+     "s": {
+      "bewitching": 2
+     }
+    },
+    {
+     "label": "Steal their hat and dance on the bar.",
+     "s": {
+      "chaos": 2
+     }
+    },
+    {
+     "label": "Ask about their life insurance. Sweetly.",
+     "s": {
+      "widow": 2
+     }
+    },
+    {
+     "label": "Ask if they like danger. Mean it.",
+     "s": {
+      "dangerous": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Be adored or be feared?",
+   "options": [
+    {
+     "label": "🌹 Adored",
+     "s": {
+      "seductive": 1,
+      "bewitching": 1,
+      "untouchable": 1
+     }
+    },
+    {
+     "label": "🗡️ Feared",
+     "s": {
+      "dangerous": 1,
+      "widow": 1,
+      "chaos": 1
+     }
+    }
+   ]
+  }
+ ],
+ "lines": {
+  "raven": {
+   "intro": [
+    "Well, well. A new soul wandered into my quiz. Let's find out how dangerous you really are, gorgeous.",
+    "Pull up a coffin, darling. This quiz reads you like a love letter.",
+    "Eleven questions, one fate card. Lie to me if you want. The candles always tell."
+   ],
+   "react": [
+    "Ooh. Bold. I like bold.",
+    "Mm, noted. Filed under \"trouble.\" The good kind.",
+    "That answer just made a candle flicker. Coincidence? Never.",
+    "Careful, keep answering like that and I'll start a fan club.",
+    "Ha! Wicked. I'm taking notes.",
+    "Oh, you're fun. The crew is going to love you.",
+    "Saucy. Next question before I blush.",
+    "Tell me more. Actually, don't. Let the quiz do it."
+   ],
+   "tarot": [
+    "Time for a little fate. Pick a card, any card. I promise it only bites a little.",
+    "Tarot break! Shuffle your soul and choose."
+   ],
+   "numerology": [
+    "Numbers don't lie, darling. People do. Want to give the numbers a try?",
+    "Optional, but juicy: your number might tip the scales."
+   ],
+   "reveal": [
+    "Drumroll… or heartbeat. Same thing in here.",
+    "The candles are whispering your result. Brace yourself, gorgeous."
+   ],
+   "idle": [
+    "Take your time. I'll just be over here looking fabulous.",
+    "Still deciding? The best vixens make them wait.",
+    "Tick tock, darling. The candles are melting."
+   ]
+  },
+  "nori": {
+   "intro": [
+    "I am Nori. I run this crypt. Answer honestly and you may stay.",
+    "Raven insists this is \"fun.\" Fine. Impress me."
+   ],
+   "react": [
+    "Acceptable. Elegantly so.",
+    "Mm. Regal choice.",
+    "A woman of taste. Or a man. Or a mystery. I approve of all three.",
+    "I felt that one in my fangs.",
+    "Interesting. I'll allow it.",
+    "Bold. My favorite flavor.",
+    "That answer has standards. I respect standards.",
+    "Careful. I bite… but only if you ask nicely."
+   ],
+   "tarot": [
+    "The cards will speak now. Do not keep them waiting.",
+    "Choose a card. Choose wisely. I'll be watching."
+   ],
+   "numerology": [
+    "Every soul has a number. Mine is classified.",
+    "Share your number or keep your secrets. Both are very vixen of you."
+   ],
+   "reveal": [
+    "The verdict, darling, is in.",
+    "I already know. I always know."
+   ],
+   "idle": [
+    "I have eternity. You, however, have a quiz to finish.",
+    "Hesitation is unbecoming. Unless it's dramatic.",
+    "Darling. The question. Answer it."
+   ]
+  }
+ },
+ "secret": {
+  "char": "raven",
+  "title": "The Haunted Lute Took This Quiz 14 Times",
+  "text": "The Haunted Lute (Raven's most persistent gremlin) took this quiz 14 times trying to get \"The Seductive One.\" It got \"Chaos Royal\" every single time. Raven framed the screenshots. Nori hung them in the hall.",
+  "share": "The Haunted Lute took the Vixen quiz 14 times and the crew framed the receipts 💀",
+  "cliff": "Wait till you hear what it wrote in the guest book…"
+ }
+}

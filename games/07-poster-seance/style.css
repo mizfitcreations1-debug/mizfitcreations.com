@@ -1,0 +1,14 @@
+.seance{display:grid;gap:1rem;justify-items:center}
+.poster{width:min(300px,80vw);aspect-ratio:2/3;border:3px solid #5a0a14;border-radius:8px;background:radial-gradient(circle at 50% 40%,#3a0008,#0a0000 70%);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:1rem;text-align:center;transition:filter .8s;box-shadow:0 0 30px rgba(255,0,0,.25)}
+.p-kicker{font-size:.7rem;letter-spacing:.25em;color:#d9b0b0}
+.p-title{font-family:'Pirata One',Georgia,serif;font-size:2.4rem;color:#ff2a2a;text-shadow:0 0 12px rgba(255,0,0,.6);line-height:1}
+.p-moon{font-size:4rem}
+.p-tag{font-family:'Special Elite',monospace;color:#efe6d0}
+.p-foot{font-size:.6rem;letter-spacing:.2em;color:#9b8a8a}
+.candles{display:flex;gap:clamp(.6rem,3vw,1.6rem);justify-content:center;flex-wrap:wrap}
+.candle{position:relative;width:64px;height:130px;background:transparent;border:1px solid #3a0a10;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:6px;min-height:0}
+.candle .wax{width:28px;height:70px;background:linear-gradient(90deg,#d8cfc0,#f5efe4,#bfb5a4);border-radius:4px 4px 2px 2px}
+.candle .flame{width:16px;height:26px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:var(--c);opacity:.25;margin-bottom:4px;transition:opacity .1s,transform .1s}
+.candle.lit .flame{opacity:1;transform:scale(1.5);box-shadow:0 0 22px 8px var(--c)}
+.candle small{color:#c9a9a9;margin-top:4px}
+.candle[disabled]{opacity:1}

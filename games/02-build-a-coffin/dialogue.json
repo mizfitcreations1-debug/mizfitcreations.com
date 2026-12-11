@@ -1,0 +1,240 @@
+{
+ "lines": {
+  "leo": {
+   "intro": [
+    "Welcome to Leo's Coffin Workshop, cutie. Four commissions, one clock, zero splinters if you're good.",
+    "You build, I supervise. And flex. Mostly flex.",
+    "Pro tip: read the order before you start sanding. Trust me."
+   ],
+   "good": [
+    "Ooh, nice pick. You've got good hands. For carpentry. Obviously.",
+    "That's the one. I'd sleep in that. Eternally.",
+    "Look at you, coffin prodigy.",
+    "Yes! The client is going to swoon. Or rise. Either way.",
+    "Clean work. I'm almost jealous. Almost.",
+    "That coffin's roomy enough for two. Just saying. Professionally."
+   ],
+   "bad": [
+    "Hmm. That's… a choice. Not the client's choice, though.",
+    "Bold. Wrong, but bold.",
+    "Read the order again, cutie. I'll wait. I'm very patient. Not really.",
+    "Ooh, so close. The client wanted something else.",
+    "That's not what they ordered, but I respect the confidence."
+   ],
+   "idle": [
+    "Clock's ticking, cutie. Coffins don't build themselves. I checked.",
+    "Need inspiration? Look at me. Kidding. Look at the order.",
+    "You're cute when you concentrate. Keep going."
+   ],
+   "round": [
+    "Next order coming in hot. Or cold. It's a morgue.",
+    "New client! Let's make them a forever bed."
+   ],
+   "timeout": [
+    "Time's up! Ship it. They're not getting any less dead.",
+    "Buzzer! Into the hearse it goes."
+   ],
+   "win": [
+    "Master Coffinsmith! I'd hire you. I AM hiring you. Unpaid. In love. Kidding. Mostly."
+   ],
+   "lose": [
+    "Splinters everywhere. Still cute, though. Try again?"
+   ]
+  },
+  "flagger": {
+   "guest": [
+    "Order received. I've filed it under 'urgent' because I like you.",
+    "I have delivered the coffin. The client said 'adequate.' That is high praise."
+   ]
+  }
+ },
+ "orders": [
+  {
+   "client": "raven",
+   "who": "Raven",
+   "note": "Make it photogenic, darling. Purple velvet, ebony, a raven on top. Epitaph must say 'iconic'.",
+   "wood": "Ebony",
+   "lining": "Midnight Purple",
+   "hardware": null,
+   "need": [
+    "Raven"
+   ],
+   "avoid": [],
+   "word": "iconic",
+   "react": "Oh, it's PERFECT. Posting it before the lid closes."
+  },
+  {
+   "client": "flagger",
+   "who": "Flagger",
+   "note": "Practical. Bone handles. Pine. A candle. No glitter. Epitaph: 'sorted'.",
+   "wood": "Bone-White Pine",
+   "lining": null,
+   "hardware": "Bone Handles",
+   "need": [
+    "Candle"
+   ],
+   "avoid": [
+    "Eye"
+   ],
+   "word": "sorted",
+   "react": "Adequate. That is my highest compliment. Filed under 'favorites'."
+  },
+  {
+   "client": "nori",
+   "who": "Nori",
+   "note": "Blood Oak. Crimson velvet. Antique brass. Roses and a moon. Epitaph must include 'eternal'.",
+   "wood": "Blood Oak",
+   "lining": "Crimson Velvet",
+   "hardware": "Antique Brass",
+   "need": [
+    "Rose",
+    "Moon"
+   ],
+   "avoid": [
+    "Spider"
+   ],
+   "word": "eternal",
+   "react": "Exquisite. You may build my next one. In about four hundred years."
+  },
+  {
+   "client": "leo",
+   "who": "Leo",
+   "note": "My own coffin. Mahogany, gold-ish hardware, a moon. Epitaph must say 'legend'. Make me look good.",
+   "wood": "Mahogany",
+   "lining": null,
+   "hardware": "Antique Brass",
+   "need": [
+    "Moon"
+   ],
+   "avoid": [],
+   "word": "legend",
+   "react": "Okay, I'm obsessed. Look at me in that. Look at ME."
+  },
+  {
+   "client": "scrapbook",
+   "who": "The Cursed Scrapbook",
+   "note": "A coffin for TWO 💕 for me and Leo. Leopard lining. Hearts everywhere. Epitaph: 'forever'.",
+   "wood": "Swamp Cypress",
+   "lining": "Leopard (bold)",
+   "hardware": null,
+   "need": [
+    "Rose",
+    "Eye"
+   ],
+   "avoid": [],
+   "word": "forever",
+   "react": "The scrapbook glued a glitter page about it. Leo is hiding behind a sarcophagus."
+  },
+  {
+   "client": "misslc",
+   "who": "Miss LC, Queen of the Dead",
+   "note": "A royal commission. Ebony. Toxic green silk. Tarnished silver. Spider, eye and skull. Epitaph must include 'velvet'.",
+   "wood": "Ebony",
+   "lining": "Toxic Green Silk",
+   "hardware": "Tarnished Silver",
+   "need": [
+    "Spider",
+    "Eye",
+    "Skull"
+   ],
+   "avoid": [
+    "Rose"
+   ],
+   "word": "velvet",
+   "react": "The Queen tipped in antique teeth. The crew is thrilled. Long live the Queen."
+  }
+ ],
+ "scrapbook": {
+  "intro": [
+   [
+    "flagger",
+    "Urgent mail. A pink envelope. It smells like glitter and desperation."
+   ],
+   [
+    "leo",
+    "Oh no. Oh no no no. It's from the Cursed Scrapbook."
+   ],
+   [
+    "flagger",
+    "It mailed itself. It ordered a coffin. For two. Itself and you. With hearts."
+   ],
+   [
+    "leo",
+    "Cutie. Help me. What do we do?"
+   ]
+  ],
+  "choice": {
+   "id": "coffin_scrapbook",
+   "kicker": "Juicy choice",
+   "prompt": "The Cursed Scrapbook ordered a 'coffin for two' for itself and Leo. What does the crew do?",
+   "options": [
+    {
+     "value": "cancel",
+     "label": "Cancel its order. Politely. Permanently.",
+     "approve": true,
+     "react": [
+      [
+       "leo",
+       "You're my hero. My furry little heart is safe. I owe you a howl."
+      ],
+      [
+       "flagger",
+       "Order cancelled. Stamped VOID. Filed under 'never.'"
+      ]
+     ]
+    },
+    {
+     "value": "prank",
+     "label": "Build it, but engrave 'RETURN TO SENDER'",
+     "approve": true,
+     "react": [
+      [
+       "leo",
+       "Ha! Evil. Gorgeous. Do it."
+      ],
+      [
+       "flagger",
+       "I will personally deliver it. Slowly."
+      ]
+     ]
+    },
+    {
+     "value": "build",
+     "label": "Build it. A sale's a sale.",
+     "approve": false,
+     "react": [
+      [
+       "leo",
+       "Ugh, fine, but I'm NOT getting in it. Ever."
+      ],
+      [
+       "flagger",
+       "Noted. I will be laminating the receipt for evidence."
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "endings": {
+  "master": {
+   "title": "Master Coffinsmith",
+   "text": "Every client rose from their seat (some literally). Leo wants your name on the workshop sign."
+  },
+  "decent": {
+   "title": "Respectable Undertaker",
+   "text": "Solid work. A few wobbly lids, but nobody's complained. Nobody can. They're dead."
+  },
+  "splinters": {
+   "title": "Splinters Everywhere",
+   "text": "The coffins are… interesting. One of them is a bookshelf now. The clients are haunting you about it."
+  }
+ },
+ "secret": {
+  "char": "leo",
+  "title": "Leo's Secret Crush",
+  "text": "Leo has been carving a tiny heart and the letter 'M' into his own coffin lid. He says it's for 'Midnight Rose,' the mysterious admirer who leaves a single black rose on his doorstep every night. The crew is suspicious. Flagger has been checking the postmarks.",
+  "share": "Leo's carving a secret crush's initial into his COFFIN and the crew is investigating 👀💀",
+  "cliff": "Wait till you hear what's really leaving those roses…"
+ }
+}

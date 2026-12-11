@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /_screenshots/
+Disallow: /drips/
+
+Sitemap: https://mizfitcreations.com/sitemap.xml

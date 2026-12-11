@@ -1,0 +1,13 @@
+.mailroom{display:grid;gap:1rem;grid-template-columns:1fr}
+@media(min-width:720px){.mailroom{grid-template-columns:1fr 1.2fr}}
+.clip dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem .8rem;margin:0}
+.clip dt{color:#d9b0b0;font-size:.85rem;text-transform:uppercase;letter-spacing:.1em}
+.clip dd{margin:0}
+.tag{background:linear-gradient(180deg,#e6d6a8,#cdb985);color:#1a1414;border-radius:14px 14px 14px 40px;padding:1rem;border:3px solid #6d5a33;box-shadow:0 0 18px rgba(255,0,0,.25)}
+.tag.pink{background:linear-gradient(180deg,#ffd3e2,#f2a6c2)}
+.tag h3{color:#3b0a0a;text-shadow:none;font-size:1.1rem;margin-top:0}
+.tag .field{display:flex;flex-direction:column;align-items:flex-start;width:100%;margin:.35rem 0;background:rgba(255,255,255,.35);color:#1a1414;border:2px dashed #6d5a33;border-radius:8px;padding:.45rem .7rem;text-align:left;letter-spacing:0}
+.tag .field small{font-size:.7rem;letter-spacing:.15em;color:#5a4320}
+.tag .field:hover{background:#fff6dc;box-shadow:none}
+.tag .field.forged{border:3px solid #c4001a;background:#ffd6d6}
+.tag .field[disabled]{opacity:1}

@@ -1,0 +1,138 @@
+{
+ "lines": {
+  "nori": {
+   "intro": [
+    "Welcome to my parlor. I am Nori, keeper of the spirit board and of everyone's secrets.",
+    "Something cold is drifting through the morgue tonight. A gremlin is up to something.",
+    "We'll contact the crew, consult the cards, and decode the culprit's secret word. Place your fingers on the planchette. Lightly. I'm watching."
+   ],
+   "good": [
+    "The spirits respond to you. As do I. Impressive.",
+    "Precisely. You have a natural gift. Royal, even.",
+    "Yes. Keep going. I love a competent medium."
+   ],
+   "bad": [
+    "Not quite. The spirits are giggling. I am not.",
+    "No, darling. Again, with feeling.",
+    "Close. The board is generous tonight. I'm less so."
+   ],
+   "idle": [
+    "The planchette is getting restless.",
+    "The dead don't wait forever. Well. They do. But I don't.",
+    "Concentrate. I can feel your doubt from here."
+   ],
+   "ask": [
+    "Ask the board a yes-or-no question. Something juicy. Nothing about my age."
+   ],
+   "yes": [
+    "The spirits say YES. They are rarely wrong. I am never wrong."
+   ],
+   "no": [
+    "The spirits say NO. Don't sulk. Royals never sulk in public."
+   ],
+   "cards": [
+    "Now, the cards. Three draws. They'll point to tonight's culprit."
+   ],
+   "puzzle": [
+    "The culprit left a scrambled word behind. Unscramble it, and we'll have their secret."
+   ],
+   "solved": [
+    "Solved without a single hint. I may need to share my throne. No. But I'll consider a footstool."
+   ],
+   "hinted": [
+    "Solved, with a little royal assistance. That still counts. I'm generous like that."
+   ],
+   "gave": [
+    "We'll get them next time. The spirits remember. So do I."
+   ]
+  },
+  "raven": {
+   "contact": [
+    "Mmm, you rang, gorgeous? I was in the bath. With candles. And a book of curses. Hi.",
+    "Clue from me: the Haunted Lute was seen lurking by the mailroom with a rhyming dictionary."
+   ]
+  },
+  "leo": {
+   "contact": [
+    "Hey, you summoned me? Bold move. I like it. 😏 What's up?",
+    "Clue from me: the Cursed Scrapbook left glitter on the morgue door handle. Again."
+   ]
+  },
+  "flagger": {
+   "contact": [
+    "You have reached Flagger. I was sorting mail. In the afterlife. It's a lot.",
+    "Clue from me: there's a pink envelope in cubby seven, and it smells like a garage."
+   ]
+  }
+ },
+ "contacts": {
+  "raven": "HI GORGEOUS",
+  "leo": "HEY CUTIE",
+  "flagger": "MAIL"
+ },
+ "gremlins": {
+  "lute": {
+   "word": "RHYMES",
+   "hint": "The lute can't do these. 'Coffin' and 'coffin'…",
+   "reveal": "The Haunted Lute has been sneaking into the morgue to play its sonnets to the spirit board. The board asked it to stop. In writing."
+  },
+  "scrapbook": {
+   "word": "SCRAPBOOK",
+   "hint": "The culprit is one of these. 600 pages, all about Leo.",
+   "reveal": "The Cursed Scrapbook has been asking the spirit board whether Leo likes it. The board has said NO 412 times. It keeps asking."
+  },
+  "ringlight": {
+   "word": "GARAGE",
+   "hint": "Where the ring light films its 'paranormal' footage.",
+   "reveal": "The Possessed Ring Light has been filming the spirit board for its channel. The 'ghost' moving the planchette was its own power cord."
+  },
+  "letters": {
+   "word": "POSTMARK",
+   "hint": "Flagger always checks this on the Perfumed Letters.",
+   "reveal": "The Perfumed Letters have been trying to mail themselves THROUGH the spirit board. To Flagger. Postage due."
+  }
+ },
+ "after": [
+  [
+   "nori",
+   "You've unlocked After Hours. The whole crew, at once. Rare. Cherish it."
+  ],
+  [
+   "raven",
+   "Hi, darling. We all came. Of course we did."
+  ],
+  [
+   "leo",
+   "Group summons! Snacks are on Flagger."
+  ],
+  [
+   "flagger",
+   "Snacks are not on Flagger."
+  ],
+  [
+   "nori",
+   "The spirits have one more thing to spell. It's about you."
+  ]
+ ],
+ "endings": {
+  "solved": {
+   "title": "Grand Medium",
+   "text": "You decoded the culprit's secret without a single hint. Nori has added your name to the Royal Register of Mediums. In blood-red ink."
+  },
+  "hinted": {
+   "title": "Apprentice Medium",
+   "text": "You cracked it with a little help from the board. The spirits are impressed. Nori is mostly impressed."
+  },
+  "gave": {
+   "title": "Lost in the Fog",
+   "text": "The culprit's secret slipped away into the fog this time. The planchette waves goodbye. Cheekily."
+  }
+ },
+ "secret": {
+  "char": "nori",
+  "title": "The Gremlins' Group Chat",
+  "text": "The spirit board leaked it: the Haunted Lute, the Cursed Scrapbook, the Possessed Ring Light and the Perfumed Letters have a secret group chat called 'Future Lost Crew Spouses.' They trade tips. None of the tips work. Nori has screenshots. Nori always has screenshots.",
+  "share": "ALL FOUR of the crew's gremlins are in a group chat called 'Future Lost Crew Spouses' and Nori has screenshots 💀",
+  "cliff": "Wait till you hear what tried to get past the guest book…"
+ }
+}

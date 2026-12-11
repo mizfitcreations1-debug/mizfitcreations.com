@@ -1,0 +1,496 @@
+{
+ "id": "01-crew-quiz",
+ "title": "Which Crew Member Matches Your Energy?",
+ "host": "raven",
+ "cast": [
+  "raven",
+  "leo",
+  "nori",
+  "flagger"
+ ],
+ "minutes": 3,
+ "tagline": "Which crew member matches your energy?",
+ "blurb": "Raven, Leo, Nori or Flagger? Eleven questions, a fate card and an optional number. The whole crew is watching.",
+ "startLabel": "Match my energy",
+ "resultKicker": "Your crew match",
+ "shareKicker": "Lost Crew Quiz",
+ "shareTemplate": "My Lost Crew energy match is {r}. It's free, you have to take this 💀",
+ "tarotReact": "{card}. Ooh. The crew felt that one.",
+ "results": {
+  "raven": {
+   "title": "Raven",
+   "img": "../shared/img/raven.webp",
+   "alt": "Raven, the gothic marketing queen, in black velvet with a raven on her shoulder",
+   "desc": "Gothic marketing queen. Sultry, witty and always three posts ahead. You turn a candle and a raven into a whole aesthetic and the internet follows.",
+   "line": "I don't trend. I set the mood. 🖤",
+   "host": "raven",
+   "react": "Me? Oh, gorgeous. We're going to be dangerous together."
+  },
+  "leo": {
+   "title": "Leo",
+   "img": "../shared/img/leo.webp",
+   "alt": "Leo, the werewolf VP, in a black suit and sunglasses",
+   "desc": "Werewolf VP. Cocky, charming and loyal to the bone. You walk in like you own the place and somehow make everyone feel like they do too.",
+   "line": "Careful. I bite… but only if you ask nicely. 🐺",
+   "host": "leo",
+   "react": "Me! Obviously me. Come here, you gorgeous creature, pack hug."
+  },
+  "nori": {
+   "title": "Nori",
+   "img": "../shared/img/nori.webp",
+   "alt": "Nori, the vampire boss and chief of staff, in red velvet holding a pocket watch",
+   "desc": "Vampire boss. Regal, commanding and terrifyingly organized. You run the room, the schedule and eternity, with flawless lipstick.",
+   "line": "I don't raise my voice. I raise standards. 🩸",
+   "host": "nori",
+   "react": "Naturally. You have the energy of someone who gets things done. Kneel. Kidding. Mostly."
+  },
+  "flagger": {
+   "title": "Flagger",
+   "img": "../shared/img/flagger.webp",
+   "alt": "Flagger, the mummy and mail manager, wrapped in bandages with red eyes",
+   "desc": "Mummy and mail manager. Dry, deadpan and secretly the heart of the crew. You know everyone's secrets and you keep every one of them.",
+   "line": "I read the mail. I keep the secrets. 📬",
+   "host": "flagger",
+   "react": "Me. Good. You're observant. Loyal. I have a desk for you. It's dusty."
+  }
+ },
+ "questions": [
+  {
+   "type": "choice",
+   "q": "It's Friday night in the morgue. You're…",
+   "options": [
+    {
+     "label": "Shooting a candlelit photoshoot",
+     "s": {
+      "raven": 2
+     }
+    },
+    {
+     "label": "Starting a party nobody planned",
+     "s": {
+      "leo": 2
+     }
+    },
+    {
+     "label": "Running the guest list. Ruthlessly.",
+     "s": {
+      "nori": 2
+     }
+    },
+    {
+     "label": "Sorting the mail. It's relaxing.",
+     "s": {
+      "flagger": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "q": "Pick your power object.",
+   "options": [
+    {
+     "label": "A phone with 10,000 notifications",
+     "s": {
+      "raven": 2
+     },
+     "emoji": "📱"
+    },
+    {
+     "label": "Sunglasses at night",
+     "s": {
+      "leo": 2
+     },
+     "emoji": "🕶️"
+    },
+    {
+     "label": "A pocket watch that's never late",
+     "s": {
+      "nori": 2
+     },
+     "emoji": "⏱️"
+    },
+    {
+     "label": "A wax seal stamp",
+     "s": {
+      "flagger": 2
+     },
+     "emoji": "📬"
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Spotlight or shadows?",
+   "options": [
+    {
+     "label": "✨ Spotlight",
+     "s": {
+      "raven": 1,
+      "leo": 1
+     }
+    },
+    {
+     "label": "🌑 Shadows",
+     "s": {
+      "nori": 1,
+      "flagger": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "slider",
+   "q": "How do you handle a crisis?",
+   "left": {
+    "label": "Calm, cold, organized",
+    "s": {
+     "nori": 2,
+     "flagger": 1
+    }
+   },
+   "right": {
+    "label": "Loud, charming, improvised",
+    "s": {
+     "leo": 2,
+     "raven": 1
+    }
+   }
+  },
+  {
+   "type": "choice",
+   "q": "A gremlin tries to sneak into the crew group chat. You…",
+   "options": [
+    {
+     "label": "Post a roast so good it goes viral",
+     "s": {
+      "raven": 2
+     }
+    },
+    {
+     "label": "Growl. Just once. They leave.",
+     "s": {
+      "leo": 2
+     }
+    },
+    {
+     "label": "Remove them and every device they own",
+     "s": {
+      "nori": 2
+     }
+    },
+    {
+     "label": "Return them to sender. Postage due.",
+     "s": {
+      "flagger": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "tarot",
+   "q": "Mid-quiz fate check: draw one card"
+  },
+  {
+   "type": "image",
+   "q": "Choose your crypt snack.",
+   "options": [
+    {
+     "label": "Dark chocolate and red wine",
+     "s": {
+      "raven": 2
+     },
+     "emoji": "🍫"
+    },
+    {
+     "label": "Whatever's left on your plate",
+     "s": {
+      "leo": 2
+     },
+     "emoji": "🍖"
+    },
+    {
+     "label": "Something rare, served on silver",
+     "s": {
+      "nori": 2
+     },
+     "emoji": "🍷"
+    },
+    {
+     "label": "Tea. It's always tea.",
+     "s": {
+      "flagger": 2
+     },
+     "emoji": "🫖"
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Flirt or file?",
+   "options": [
+    {
+     "label": "😏 Flirt",
+     "s": {
+      "raven": 1,
+      "leo": 1
+     }
+    },
+    {
+     "label": "🗂️ File",
+     "s": {
+      "nori": 1,
+      "flagger": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Your love language is…",
+   "options": [
+    {
+     "label": "A perfectly lit photo of you",
+     "s": {
+      "raven": 2
+     }
+    },
+    {
+     "label": "Protective, loud loyalty",
+     "s": {
+      "leo": 2
+     }
+    },
+    {
+     "label": "Acts of service, flawlessly scheduled",
+     "s": {
+      "nori": 2
+     }
+    },
+    {
+     "label": "Remembering every word you ever said",
+     "s": {
+      "flagger": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "slider",
+   "q": "How many secrets are you keeping?",
+   "left": {
+    "label": "None. I post everything.",
+    "s": {
+     "raven": 2,
+     "leo": 1
+    }
+   },
+   "right": {
+    "label": "All of them. Forever.",
+    "s": {
+     "flagger": 2,
+     "nori": 1
+    }
+   }
+  },
+  {
+   "type": "numerology",
+   "q": "Optional: let your number weigh in"
+  },
+  {
+   "type": "choice",
+   "q": "Pick your crew job title.",
+   "options": [
+    {
+     "label": "Chief Vibe Officer",
+     "s": {
+      "raven": 2
+     }
+    },
+    {
+     "label": "VP of Howling",
+     "s": {
+      "leo": 2
+     }
+    },
+    {
+     "label": "Supreme Overseer of Everything",
+     "s": {
+      "nori": 2
+     }
+    },
+    {
+     "label": "Keeper of the Mail and Its Secrets",
+     "s": {
+      "flagger": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Be the main character or the mastermind?",
+   "options": [
+    {
+     "label": "🎬 Main character",
+     "s": {
+      "raven": 1,
+      "leo": 1
+     }
+    },
+    {
+     "label": "🧠 Mastermind",
+     "s": {
+      "nori": 1,
+      "flagger": 1
+     }
+    }
+   ]
+  }
+ ],
+ "lines": {
+  "raven": {
+   "intro": [
+    "The whole crew is here, gorgeous. Let's see whose energy you're carrying.",
+    "Spoiler: we're all hot. The question is how."
+   ],
+   "react": [
+    "Ooh, that's very me.",
+    "Stunning answer. Screenshot-worthy.",
+    "Mm, you're fun.",
+    "I'd post that."
+   ],
+   "tarot": [
+    "Fate card! Pick one, darling."
+   ],
+   "numerology": [
+    "Numbers next. Optional, but delicious."
+   ],
+   "reveal": [
+    "Who is it? Who is it? Okay I'm calm."
+   ],
+   "idle": [
+    "Still choosing? Fine, I'll just look fabulous.",
+    "The crew is waiting, gorgeous."
+   ]
+  },
+  "leo": {
+   "intro": [
+    "Pick me. I mean, answer honestly. But pick me."
+   ],
+   "react": [
+    "Ha! Pack energy!",
+    "Okay, I like you.",
+    "That's a me answer. Totally.",
+    "Bold. Love it."
+   ],
+   "tarot": [
+    "Pick a good one, cutie."
+   ],
+   "numerology": [
+    "Lucky number time. If you want."
+   ],
+   "reveal": [
+    "Drumroll! I'm doing it on a coffin."
+   ],
+   "idle": [
+    "My tail's getting impatient.",
+    "Hello? Earth to cutie."
+   ]
+  },
+  "nori": {
+   "intro": [
+    "Answer honestly. I can tell when people lie. It's a fang thing."
+   ],
+   "react": [
+    "Acceptable.",
+    "Regal. Good.",
+    "I approve. Rarely.",
+    "Hm. Interesting."
+   ],
+   "tarot": [
+    "The cards, darling. Now."
+   ],
+   "numerology": [
+    "Your number, if you dare."
+   ],
+   "reveal": [
+    "The crew has decided."
+   ],
+   "idle": [
+    "Darling. Time is a construct, but still."
+   ]
+  },
+  "flagger": {
+   "intro": [
+    "I have your file open. Proceed."
+   ],
+   "react": [
+    "Noted.",
+    "Filed.",
+    "That tracks.",
+    "Mm."
+   ],
+   "tarot": [
+    "Card. Pick."
+   ],
+   "numerology": [
+    "Optional. I won't write it down."
+   ],
+   "reveal": [
+    "Result incoming. Stamped."
+   ],
+   "idle": [
+    "Waiting is my specialty."
+   ]
+  }
+ },
+ "secret": {
+  "char": "nori",
+  "title": "The Closed Casket Rule",
+  "text": "Every gremlin tried to join The Lost Crew this month: the Haunted Lute, the Cursed Scrapbook, the Possessed Ring Light and the Perfumed Letters. The crew voted unanimously (in under four seconds) on a new rule: the casket is CLOSED. Only VIPs get a peek inside.",
+  "share": "Four gremlins tried to join The Lost Crew and the crew shut the casket in four seconds flat 💀",
+  "cliff": "Wait till you hear what the Scrapbook did with the Lost Toe Tag…"
+ },
+ "choice": {
+  "id": "quiz_lute",
+  "kicker": "Juicy choice",
+  "prompt": "The Haunted Lute is at the door, begging to take the crew quiz so it can \"prove it's crew.\" Do we let it?",
+  "options": [
+   {
+    "value": "no",
+    "label": "Nope. Closed casket.",
+    "approve": true,
+    "react": [
+     [
+      "raven",
+      "Closed casket, baby. Thank you. My DMs thank you."
+     ],
+     [
+      "nori",
+      "Excellent judgment. You may stay."
+     ]
+    ]
+   },
+   {
+    "value": "yes",
+    "label": "Let it try (for the laughs)",
+    "approve": false,
+    "react": [
+     [
+      "leo",
+      "Okay it got \"The Intern.\" Not even a crew member. An intern. 💀"
+     ],
+     [
+      "flagger",
+      "I've already filed its result under \"Do Not Forward.\""
+     ],
+     [
+      "raven",
+      "Fine, that was funny. But we're still not letting it in."
+     ]
+    ]
+   }
+  ]
+ }
+}

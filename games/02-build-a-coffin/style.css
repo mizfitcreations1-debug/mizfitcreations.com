@@ -1,0 +1,7 @@
+.layout{display:grid;grid-template-columns:1fr;gap:1rem;margin-top:1rem}
+@media(min-width:760px){.layout{grid-template-columns:1.05fr 1fr}}
+.opts{display:flex;flex-wrap:wrap;gap:.4rem}
+.opts .choice{padding:.45rem .7rem;min-height:44px}
+#stage{touch-action:none;cursor:grab;border-radius:12px;background:#050001;width:100%}
+.reqs{list-style:none;padding:0;margin:.6rem 0 0;display:flex;flex-wrap:wrap;gap:.35rem .9rem;font-size:.92rem;color:#d9b0b0}
+.reqs li.ok{color:var(--neon)}

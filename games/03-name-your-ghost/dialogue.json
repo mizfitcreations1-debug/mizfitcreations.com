@@ -1,0 +1,204 @@
+{
+ "lines": {
+  "raven": {
+   "intro": [
+    "Hello, gorgeous. Every soul has a ghost waiting in the wings. Let's meet yours.",
+    "Give me a name and a birth month. The veil does the rest.",
+    "Same name, same month, same ghost. Always. The spirits are very consistent. Unlike my group chat."
+   ],
+   "good": [
+    "Ooh, spooky. I felt that in my corset.",
+    "Yes! Haunt like you mean it.",
+    "That's a ghost with range. I'm impressed.",
+    "Chills. Actual chills. Do it again.",
+    "Mm, I love a ghost with confidence."
+   ],
+   "bad": [
+    "Cute, but that wouldn't scare a moth.",
+    "That was more of a whisper than a wail, darling.",
+    "Hmm. The lute might mistake that for applause.",
+    "Not your scariest. We'll work on it. Together."
+   ],
+   "idle": [
+    "Take your time. Ghosts are never in a hurry.",
+    "Still there? Or did you go spectral on me?",
+    "The candles are getting jealous of your concentration."
+   ],
+   "rattle": [
+    "Rattle those chains, darling! Faster! Louder! Make the attic regret everything!"
+   ],
+   "lute": [
+    "Oh no. Do you hear that? Something is playing a lute at my window. By itself.",
+    "It's the Haunted Lute. Again. It brought sonnets."
+   ],
+   "win": [
+    "Your ghost is iconic. I'm putting it in my next campaign. With credit. And a kiss on the cheek."
+   ],
+   "lose": [
+    "Well, your ghost has a roommate now. I'm so sorry. I'm also laughing."
+   ]
+  },
+  "nori": {
+   "guest": [
+    "Raven, darling, I heard a lute. Shall I remove something?",
+    "Excellent haunting. I will mention it in your performance review."
+   ]
+  }
+ },
+ "luteScene": [
+  [
+   "raven",
+   "The Haunted Lute has played me 300 sonnets. Every single one rhymes 'coffin' with 'coffin.'"
+  ],
+  [
+   "nori",
+   "It is also sitting in my rose bed. My PRIZE rose bed."
+  ],
+  [
+   "raven",
+   "Your ghost could help, gorgeous. What should it do?"
+  ]
+ ],
+ "choice": {
+  "id": "ghost_lute",
+  "kicker": "Juicy choice",
+  "prompt": "The Haunted Lute is serenading Raven's window. What does your ghost do?",
+  "options": [
+   {
+    "value": "scare",
+    "label": "Haunt it off the property",
+    "approve": true,
+    "react": [
+     [
+      "raven",
+      "Yes! Full volume, darling. Make it snap a string."
+     ]
+    ]
+   },
+   {
+    "value": "sonnet",
+    "label": "Write it a better sonnet than its own",
+    "approve": true,
+    "react": [
+     [
+      "raven",
+      "Ooh, a poetry duel. Diabolical. I love it."
+     ]
+    ]
+   },
+   {
+    "value": "roommate",
+    "label": "Invite it in for tea (what could go wrong?)",
+    "approve": false,
+    "react": [
+     [
+      "raven",
+      "Oh, gorgeous, no. Oh no. Okay. It's your haunting."
+     ],
+     [
+      "nori",
+      "I'm locking my office."
+     ]
+    ]
+   }
+  ]
+ },
+ "interview": [
+  {
+   "q": "How does your ghost announce itself?",
+   "options": [
+    [
+     "A long, dramatic wail",
+     3,
+     "wail"
+    ],
+    [
+     "Cold spots and silence",
+     2,
+     "chill"
+    ],
+    [
+     "Knocking three times, then apologizing",
+     1,
+     "polite"
+    ],
+    [
+     "Giggling in the walls",
+     2,
+     "giggle"
+    ]
+   ]
+  },
+  {
+   "q": "Your ghost's favorite haunting hour?",
+   "options": [
+    [
+     "3:33 A.M., sharp",
+     3,
+     "punctual"
+    ],
+    [
+     "Whenever someone says 'it's quiet'",
+     2,
+     "dramatic"
+    ],
+    [
+     "During dinner parties",
+     2,
+     "social"
+    ],
+    [
+     "Noon. Nobody expects noon.",
+     1,
+     "chaos"
+    ]
+   ]
+  },
+  {
+   "q": "Pick your ghost's signature move.",
+   "options": [
+    [
+     "Fogging mirrors with puns",
+     1,
+     "punny"
+    ],
+    [
+     "Rearranging all the spoons",
+     2,
+     "tidy"
+    ],
+    [
+     "Slamming every door at once",
+     3,
+     "loud"
+    ],
+    [
+     "Humming lullabies backwards",
+     3,
+     "eerie"
+    ]
+   ]
+  }
+ ],
+ "endings": {
+  "fled": {
+   "title": "The Lute Fled the Property",
+   "text": "Your ghost haunted so hard that the lute snapped a string and rolled out the gate. Raven's DMs are finally peaceful."
+  },
+  "muse": {
+   "title": "The Lute Found a New Muse",
+   "text": "Your ghost out-wrote it. Now the lute plays sonnets about YOUR ghost instead of Raven. Your ghost is mortified. Raven is thrilled."
+  },
+  "roommate": {
+   "title": "The Worst Roommate",
+   "text": "The lute moved in with your ghost. It plays sonnets at 3 A.M. Your ghost is considering a second death."
+  }
+ },
+ "secret": {
+  "char": "raven",
+  "title": "The Lute's Sonnet Binder",
+  "text": "The Haunted Lute keeps a three-ring binder of 300 sonnets for Raven. Every single one rhymes 'coffin' with 'coffin.' Your ghost read them all and asked to be re-buried. Raven is having the binder bronzed as a warning to others.",
+  "share": "Raven's haunted lute wrote 300 sonnets that rhyme coffin with coffin and the crew is DONE 💀",
+  "cliff": "Wait till you hear what signed the guest book…"
+ }
+}

@@ -1,0 +1,520 @@
+{
+ "id": "monster-quiz",
+ "title": "Which Kind of Monster Are You?",
+ "host": "leo",
+ "cast": [
+  "leo",
+  "nori"
+ ],
+ "minutes": 3,
+ "tagline": "Which kind of monster are you?",
+ "blurb": "Fangs, fur, bandages or bog moss? Eleven questions, one fate card, one optional number. Leo and Nori will know.",
+ "startLabel": "Reveal my monster",
+ "resultKicker": "Your inner monster",
+ "shareKicker": "Monster Quiz",
+ "shareTemplate": "I'm {r} on the Monster quiz. It's free, you have to take this 💀",
+ "tarotReact": "The {card}. Oh, that's monster behavior.",
+ "results": {
+  "vampire": {
+   "title": "The Vampire",
+   "img": "../shared/img/monster-vampire.webp",
+   "alt": "Gothic portrait of Nori, a smiling vampire boss in a burgundy velvet jacket holding a wine glass",
+   "desc": "Elegant, nocturnal and dangerously charming. You've perfected the dramatic entrance and the even more dramatic cape swish.",
+   "line": "Fashionably undead. 🧛",
+   "host": "nori",
+   "react": "A vampire. Of course. You have excellent taste and, I suspect, excellent bone structure."
+  },
+  "werewolf": {
+   "title": "The Werewolf",
+   "img": "../shared/img/monster-werewolf.webp",
+   "alt": "Gothic portrait of Leo the werewolf grinning in a black suit and sunglasses under a full moon",
+   "desc": "Loyal, loud and a little feral when the moon hits right. You love hard, howl harder and absolutely shed on the furniture.",
+   "line": "Full moon, full send. 🐺",
+   "host": "leo",
+   "react": "WEREWOLF! Pack member! Come here, I'm giving you a very respectful hug."
+  },
+  "mummy": {
+   "title": "The Mummy",
+   "img": "../shared/img/monster-mummy.webp",
+   "alt": "Gothic portrait of Flagger the mummy in a tiny top hat holding a teacup",
+   "desc": "Ancient, composed and wrapped in mystery. You've seen it all, you're unbothered by most of it, and there's always tea ready.",
+   "line": "Unwrapped? Never. Unbothered? Always. 🏺",
+   "host": "leo",
+   "react": "A mummy! Flagger is going to be insufferably proud. In a quiet way."
+  },
+  "witch": {
+   "title": "The Witch",
+   "img": "../shared/img/monster-witch.webp",
+   "alt": "Gothic portrait of Miss LC, Queen of the Dead, as a green-skinned witch stirring a glowing cauldron",
+   "desc": "Clever, crafty and always brewing something. You fix problems with herbs, hexes and a perfectly timed side-eye.",
+   "line": "Something wicked this way brews. 🧹",
+   "host": "misslc",
+   "react": "A witch. Clever. Useful. Brew something green for the Queen of the Dead, would you?"
+  },
+  "ghost": {
+   "title": "The Ghost",
+   "img": "../shared/img/monster-ghost.webp",
+   "alt": "Gothic portrait of Raven as a glowing translucent ghost holding a candle, a raven on her shoulder",
+   "desc": "Mysterious, elusive and impossible to forget. You float in, say something unsettling and vanish before anyone can respond.",
+   "line": "Boo. Did I scare you? Good. 👻",
+   "host": "nori",
+   "react": "A ghost. Elusive. Haunting. You'll fit right in with the décor."
+  },
+  "swamp": {
+   "title": "The Swamp Creature",
+   "img": "../shared/img/monster-swamp.webp",
+   "alt": "Gothic portrait of Leo the werewolf soaked and draped in swamp moss holding a lantern in a bayou",
+   "desc": "Chill, damp and secretly the sweetest monster in the bog. You'd rather float than fight, but you'll defend your friends with your whole mossy heart.",
+   "line": "Bog standard? Never. 🐸",
+   "host": "leo",
+   "react": "Swamp Creature! Underrated. Loyal. Smells like adventure. Respect."
+  }
+ },
+ "questions": [
+  {
+   "type": "choice",
+   "q": "Your ideal bedtime is…",
+   "options": [
+    {
+     "label": "Sunrise. Obviously.",
+     "s": {
+      "vampire": 2
+     }
+    },
+    {
+     "label": "Depends on the moon",
+     "s": {
+      "werewolf": 2
+     }
+    },
+    {
+     "label": "I've been napping for 3,000 years",
+     "s": {
+      "mummy": 2
+     }
+    },
+    {
+     "label": "After my potion finishes simmering",
+     "s": {
+      "witch": 2
+     }
+    },
+    {
+     "label": "I don't sleep. I drift.",
+     "s": {
+      "ghost": 2
+     }
+    },
+    {
+     "label": "Whenever the frogs stop gossiping",
+     "s": {
+      "swamp": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "q": "Pick a midnight snack.",
+   "options": [
+    {
+     "label": "Something red and fancy",
+     "s": {
+      "vampire": 2
+     },
+     "emoji": "🍷"
+    },
+    {
+     "label": "Steak. Rare. Don't ask.",
+     "s": {
+      "werewolf": 2
+     },
+     "emoji": "🥩"
+    },
+    {
+     "label": "Ancient tea",
+     "s": {
+      "mummy": 2
+     },
+     "emoji": "🫖"
+    },
+    {
+     "label": "Suspicious mushrooms",
+     "s": {
+      "witch": 2
+     },
+     "emoji": "🍄"
+    },
+    {
+     "label": "Candy someone left on a grave",
+     "s": {
+      "ghost": 2
+     },
+     "emoji": "🍬"
+    },
+    {
+     "label": "Mosquito tartare",
+     "s": {
+      "swamp": 2
+     },
+     "emoji": "🦟"
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Castle or cave?",
+   "options": [
+    {
+     "label": "🏰 Castle",
+     "s": {
+      "vampire": 1,
+      "ghost": 1
+     }
+    },
+    {
+     "label": "🕳️ Cave",
+     "s": {
+      "werewolf": 1,
+      "swamp": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "slider",
+   "q": "How hairy are you, emotionally?",
+   "left": {
+    "label": "Smooth and mysterious",
+    "s": {
+     "vampire": 2,
+     "ghost": 1
+    }
+   },
+   "right": {
+    "label": "Full-moon fluffy",
+    "s": {
+     "werewolf": 2
+    }
+   }
+  },
+  {
+   "type": "choice",
+   "q": "Your biggest weakness?",
+   "options": [
+    {
+     "label": "Garlic bread. It hurts so good.",
+     "s": {
+      "vampire": 2
+     }
+    },
+    {
+     "label": "Squirrels",
+     "s": {
+      "werewolf": 2
+     }
+    },
+    {
+     "label": "Loose threads",
+     "s": {
+      "mummy": 2
+     }
+    },
+    {
+     "label": "A sale on candles",
+     "s": {
+      "witch": 2
+     }
+    },
+    {
+     "label": "Doors. I keep going through them.",
+     "s": {
+      "ghost": 2
+     }
+    },
+    {
+     "label": "Dry weather",
+     "s": {
+      "swamp": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "tarot",
+   "q": "Mid-quiz fate check: draw one card"
+  },
+  {
+   "type": "image",
+   "q": "Pick a home décor piece.",
+   "options": [
+    {
+     "label": "A velvet coffin",
+     "s": {
+      "vampire": 2
+     },
+     "emoji": "⚰️"
+    },
+    {
+     "label": "A moon calendar",
+     "s": {
+      "werewolf": 2
+     },
+     "emoji": "🌕"
+    },
+    {
+     "label": "A canopic jar collection",
+     "s": {
+      "mummy": 2
+     },
+     "emoji": "🏺"
+    },
+    {
+     "label": "A broom (decorative AND functional)",
+     "s": {
+      "witch": 2
+     },
+     "emoji": "🧹"
+    },
+    {
+     "label": "A haunted mirror",
+     "s": {
+      "ghost": 2
+     },
+     "emoji": "🪞"
+    },
+    {
+     "label": "Lily pads. Everywhere.",
+     "s": {
+      "swamp": 2
+     },
+     "emoji": "🪷"
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Charm them or scare them?",
+   "options": [
+    {
+     "label": "😏 Charm",
+     "s": {
+      "vampire": 1,
+      "witch": 1
+     }
+    },
+    {
+     "label": "😱 Scare",
+     "s": {
+      "ghost": 1,
+      "werewolf": 1
+     }
+    }
+   ]
+  },
+  {
+   "type": "choice",
+   "q": "Friends describe you as…",
+   "options": [
+    {
+     "label": "Elegant and a little bitey",
+     "s": {
+      "vampire": 2
+     }
+    },
+    {
+     "label": "Loyal, loud, needs walks",
+     "s": {
+      "werewolf": 2
+     }
+    },
+    {
+     "label": "Wrapped up in my own world",
+     "s": {
+      "mummy": 2
+     }
+    },
+    {
+     "label": "Always brewing something",
+     "s": {
+      "witch": 2
+     }
+    },
+    {
+     "label": "There one minute, gone the next",
+     "s": {
+      "ghost": 2
+     }
+    },
+    {
+     "label": "Chill, damp, deeply misunderstood",
+     "s": {
+      "swamp": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "slider",
+   "q": "Ancient or brand new?",
+   "left": {
+    "label": "Older than the pyramids",
+    "s": {
+     "mummy": 2,
+     "vampire": 1
+    }
+   },
+   "right": {
+    "label": "Fresh out of the bog",
+    "s": {
+     "swamp": 2,
+     "ghost": 1
+    }
+   }
+  },
+  {
+   "type": "numerology",
+   "q": "Optional: let your number weigh in"
+  },
+  {
+   "type": "choice",
+   "q": "Dream vacation?",
+   "options": [
+    {
+     "label": "A castle with blackout curtains",
+     "s": {
+      "vampire": 2
+     }
+    },
+    {
+     "label": "A forest with zero leash laws",
+     "s": {
+      "werewolf": 2
+     }
+    },
+    {
+     "label": "A tomb with good air conditioning",
+     "s": {
+      "mummy": 2
+     }
+    },
+    {
+     "label": "A crossroads at midnight",
+     "s": {
+      "witch": 2
+     }
+    },
+    {
+     "label": "An old hotel I refuse to check out of",
+     "s": {
+      "ghost": 2
+     }
+    },
+    {
+     "label": "A bayou with a hammock",
+     "s": {
+      "swamp": 2
+     }
+    }
+   ]
+  },
+  {
+   "type": "thisor",
+   "q": "Wrapped in mystery or wrapped in blankets?",
+   "options": [
+    {
+     "label": "🌫️ Mystery",
+     "s": {
+      "mummy": 1,
+      "ghost": 1,
+      "witch": 1
+     }
+    },
+    {
+     "label": "🛌 Blankets",
+     "s": {
+      "werewolf": 1,
+      "swamp": 1,
+      "vampire": 1
+     }
+    }
+   ]
+  }
+ ],
+ "lines": {
+  "leo": {
+   "intro": [
+    "Leo here, your friendly neighborhood werewolf. Let's find your inner monster, cutie.",
+    "No judgment. Okay, a little judgment. Mostly howling.",
+    "Eleven questions. Answer with your heart. Or your fangs."
+   ],
+   "react": [
+    "Ha! Called it.",
+    "That's a full-moon answer if I ever heard one.",
+    "Ooh, monster behavior. I approve.",
+    "You're making my fur stand up. In a good way.",
+    "Okay, now I'm curious. Keep going.",
+    "That one's going on the fridge.",
+    "Nori just smiled. That never happens. Respect.",
+    "Bold. I'd howl at you. Respectfully."
+   ],
+   "tarot": [
+    "Fate card time! Pick one. I won't peek. I'll definitely peek.",
+    "The deck is calling. Grab a card, cutie."
+   ],
+   "numerology": [
+    "Want your monster number? Totally optional.",
+    "Numbers, names, birthdays. Nori says it's science. I say it's fun."
+   ],
+   "reveal": [
+    "Okay okay okay, here it comes.",
+    "I'm nervous for you. And excited. Mostly excited."
+   ],
+   "idle": [
+    "Take your time. I'll be here chasing my tail.",
+    "Hello? Did a ghost get you?",
+    "No rush. I'm just a wolf waiting by the door."
+   ]
+  },
+  "nori": {
+   "intro": [
+    "I am Nori. Monsters are my department. Show me what you are.",
+    "Leo brings the charm. I bring the accuracy. Together we are unstoppable."
+   ],
+   "react": [
+    "Exquisite.",
+    "Mm. A monster with manners.",
+    "I felt that one in my fangs.",
+    "Noted, darling. Very noted.",
+    "You are more interesting than you look. That's a compliment.",
+    "Hm. Leo approves. I'm considering it.",
+    "Elegant choice.",
+    "The crypt agrees with you."
+   ],
+   "tarot": [
+    "The cards decide now. Choose.",
+    "A card, darling. Any card. Not that one. Kidding. Choose."
+   ],
+   "numerology": [
+    "Every monster has a number. Reveal yours, or keep it in the coffin.",
+    "Optional. I never pressure. I simply wait, forever."
+   ],
+   "reveal": [
+    "The crypt has decided.",
+    "Your true form, darling, at last."
+   ],
+   "idle": [
+    "I have eternity. Barely.",
+    "Hesitation. How mortal of you.",
+    "Darling. Answer."
+   ]
+  }
+ },
+ "secret": {
+  "char": "nori",
+  "title": "The Ring Light's \"Werewolf Footage\"",
+  "text": "The Possessed Ring Light (the fake ghost hunter sniffing around Nori) posted \"REAL werewolf footage\" to its channel. It's Leo walking to get coffee. Leo wants royalties. Nori wants the footage taken down. The crew is drafting a very polite, very terrifying letter.",
+  "share": "The fake ghost hunter's \"werewolf footage\" was Leo getting coffee and the crew is NOT letting it go 💀",
+  "cliff": "Wait till you hear what the ring light tried at the autopsy…"
+ }
+}

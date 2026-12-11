@@ -1,0 +1,136 @@
+{
+ "lines": {
+  "raven": {
+   "intro": [
+    "Welcome to the séance, gorgeous. Tonight we summon a horror movie poster from beyond.",
+    "Watch the candles flicker, then light them in the same order. Each correct ritual clears the fog.",
+    "Get it wrong twice and the spirits hang up on us. Rude, but fair."
+   ],
+   "good": [
+    "Mmm, perfect. The veil is thinning. So is my patience for anyone but you.",
+    "Yes! I can see a shape. It's gorgeous. Like you.",
+    "Flawless ritual. You have witchy hands, darling."
+   ],
+   "bad": [
+    "Oops. A candle sputtered. The spirits are judging, but I'm not.",
+    "Close. The ghosts said 'almost.' I said 'cute.'"
+   ],
+   "idle": [
+    "The candles are waiting, darling.",
+    "Don't keep the dead on hold. They hate the music."
+   ],
+   "knock": [
+    "Wait. Did you hear that? Something is knocking at the séance door.",
+    "Through the peephole I see glitter. So much glitter. It's the Cursed Scrapbook."
+   ],
+   "win": [
+    "Full manifestation! The poster is here, and so are my feelings about your skills."
+   ],
+   "lose": [
+    "The spirits faded out. But we'll try again, darling. They always come back for me."
+   ]
+  },
+  "nori": {
+   "intro": [
+    "I am Nori. I preside over this séance. Nothing appears without my permission.",
+    "Concentrate. The spirits respect focus. And me."
+   ],
+   "good": [
+    "Excellent. The ancestors approve. So do I.",
+    "Splendid. Another candle obeys you. Remarkable.",
+    "Correct. You may have a second cookie at the wake."
+   ],
+   "bad": [
+    "The flame wavered. Steady your hand, darling.",
+    "No. Again. With conviction."
+   ],
+   "idle": [
+    "We wait. Royally.",
+    "The spirits are patient. I am slightly less so."
+   ],
+   "scrapbook": [
+    "The Cursed Scrapbook has brought a 'coffin for two' brochure. For itself and Leo. Leo is not here. Leo is hiding."
+   ],
+   "win": [
+    "Magnificent. I'll have the poster mounted in the throne room."
+   ],
+   "lose": [
+    "A partial vision. Even the greatest séances need an encore."
+   ]
+  },
+  "leo": {
+   "guest": [
+    "Did someone say Scrapbook? I'm not here. I'm a coat rack. Shh."
+   ]
+  }
+ },
+ "choice": {
+  "id": "seance_scrapbook",
+  "kicker": "Juicy choice",
+  "prompt": "The Cursed Scrapbook is knocking at the séance door, looking for Leo. What do we do?",
+  "options": [
+   {
+    "value": "lock",
+    "label": "Lock the door and keep the ritual going",
+    "approve": true,
+    "react": [
+     [
+      "nori",
+      "Locked. Bolted. Warded. Excellent decision."
+     ],
+     [
+      "raven",
+      "It's slipping a page under the door. We're ignoring it, darling."
+     ]
+    ]
+   },
+   {
+    "value": "spirit",
+    "label": "Ask the spirit board what it wants",
+    "approve": true,
+    "react": [
+     [
+      "raven",
+      "Ooh, let's ask the spirits. Very on-brand of you."
+     ]
+    ]
+   },
+   {
+    "value": "let_in",
+    "label": "Let it in. More spirit energy?",
+    "approve": false,
+    "react": [
+     [
+      "raven",
+      "Oh no. It brought confetti. To a séance."
+     ],
+     [
+      "leo",
+      "Did someone say Scrapbook? I'm not here. I'm a coat rack. Shh."
+     ]
+    ]
+   }
+  ]
+ },
+ "endings": {
+  "full": {
+   "title": "Full Manifestation",
+   "text": "Every candle obeyed you. The poster blazed into view, crisp as a fresh grave. The crew is calling you the Candle Whisperer."
+  },
+  "partial": {
+   "title": "Partial Apparition",
+   "text": "The poster came through, but a little foggy. The spirits gave you a 'nice try' and a ghostly thumbs up."
+  },
+  "glitter": {
+   "title": "Glitter Catastrophe",
+   "text": "The séance collapsed into confetti and chaos. Somewhere, a scrapbook is being updated."
+  }
+ },
+ "secret": {
+  "char": "raven",
+  "title": "The Scrapbook's Coffin for Two",
+  "text": "The Cursed Scrapbook crashed the séance with a brochure for a 'coffin for two'. It had already chosen the satin color, the engraving ('Mr. & Mrs. Leo'), and the playlist. Leo has never been on a date with a scrapbook. The crew has sealed the brochure in a jar labeled 'DO NOT OPEN.'",
+  "share": "Leo's cursed scrapbook showed up to a SÉANCE with a brochure for a coffin for two and the crew locked the door 💀",
+  "cliff": "Wait till you hear what turned up in the mailroom…"
+ }
+}

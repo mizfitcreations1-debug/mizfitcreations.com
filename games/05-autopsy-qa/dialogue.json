@@ -1,0 +1,262 @@
+{
+ "lines": {
+  "nori": {
+   "intro": [
+    "Welcome to my autopsy table. I am Nori, and I run this morgue with an iron fist and a velvet glove.",
+    "Five questions. Answers from the crew and the crowd. Your task: identify who wrote what.",
+    "Choose wisely. I reward excellence. I also remember failure. Forever."
+   ],
+   "good": [
+    "Correct. You may approach the throne.",
+    "Excellent. I'll have them carve your name on the good list.",
+    "Precisely right. You have a queen's instincts.",
+    "Correct. I am pleased. Bask in it."
+   ],
+   "bad": [
+    "Incorrect. I will allow it once.",
+    "No, darling. Look closer. I always do.",
+    "Wrong. But your confidence was lovely.",
+    "Hm. The specimen jar judges you. So do I. Gently."
+   ],
+   "idle": [
+    "The scalpel is waiting. So am I.",
+    "Royals do not rush. But they do not dawdle, either.",
+    "Take your time. The patient isn't going anywhere."
+   ],
+   "ringlight": [
+    "Wait. That answer has a hashtag. Who writes an autopsy answer with a hashtag?",
+    "That is the Possessed Ring Light. It snuck into my morgue. And switched itself on."
+   ],
+   "win": [
+    "Flawless. You are hereby Royal Coroner of the Lost Crew. Kneel. Now rise. Now take a selfie."
+   ],
+   "lose": [
+    "A rough autopsy. But you kept the ring light out of my face, and that counts for something."
+   ]
+  },
+  "leo": {
+   "intro": [
+    "And I'm Leo. Co-host. Eye candy. Professional answer-writer.",
+    "Hint: my answers are the charming ones. Obviously. 😏"
+   ],
+   "good": [
+    "Ayy, you know me so well. Should I be flattered or worried? Both. Both is good.",
+    "Nailed it. You've been studying me. I'm into it.",
+    "Correct! High five. Careful, the claws."
+   ],
+   "bad": [
+    "Ouch. You thought THAT was me? I'd never use that many semicolons.",
+    "Nope. My answers have more swagger. Look for swagger.",
+    "Wrong, but you're cute when you guess. Try again next round."
+   ],
+   "ringlight": [
+    "The ring light just asked Nori out mid-autopsy. With a hashtag. #Bold. #Doomed."
+   ],
+   "win": [
+    "You crushed it. If this were a date, I'd be texting my friends about you right now."
+   ],
+   "lose": [
+    "Hey, not every autopsy goes great. Most of them, actually. Come back. I'll save you a stool."
+   ]
+  }
+ },
+ "rounds": [
+  {
+   "q": "What's really in specimen jar #13?",
+   "author": "nori",
+   "answers": [
+    [
+     "nori",
+     "My predecessor's ego. Pickled. As it should be."
+    ],
+    [
+     "leo",
+     "My heart. Kidding. It's letters. I hope it's letters."
+    ],
+    [
+     "crowd",
+     "A tiny haunted sock that only screams on Tuesdays."
+    ],
+    [
+     "crowd",
+     "Somebody's dentures, still mid-gossip."
+    ]
+   ]
+  },
+  {
+   "q": "Best last words before entering a haunted house?",
+   "author": "leo",
+   "answers": [
+    [
+     "leo",
+     "\"Don't worry, babe, I've got this.\" Famous last words. Literally."
+    ],
+    [
+     "flagger",
+     "\"I'll check the mail.\""
+    ],
+    [
+     "crowd",
+     "\"Ooh, a music box. Let's wind it up.\""
+    ],
+    [
+     "crowd",
+     "\"Is anyone else hungry?\""
+    ]
+   ]
+  },
+  {
+   "q": "Why is the morgue always so cold?",
+   "author": "flagger",
+   "answers": [
+    [
+     "flagger",
+     "So the mail stays fresh. Also so I stay fresh."
+    ],
+    [
+     "ringlight",
+     "Because I'm a COLD-LIGHT ring light 😎 #RingLight #LightsOnNori"
+    ],
+    [
+     "crowd",
+     "Because the ghosts unionized for air conditioning."
+    ],
+    [
+     "raven",
+     "So everyone has an excuse to cuddle, darling."
+    ]
+   ]
+  },
+  {
+   "q": "What does a skeleton order at a bar?",
+   "author": "raven",
+   "answers": [
+    [
+     "raven",
+     "A Bloody Mary and a mop. And a phone number, if the bartender is cute."
+    ],
+    [
+     "ringlight",
+     "A ring-light-colored mocktail. Like my aura. 💡 #RingLight"
+    ],
+    [
+     "leo",
+     "Spare ribs. I'll let myself out."
+    ],
+    [
+     "crowd",
+     "Nothing. It has no stomach for it."
+    ]
+   ]
+  },
+  {
+   "q": "Describe the perfect date, autopsy-style.",
+   "author": "nori",
+   "answers": [
+    [
+     "nori",
+     "Candlelight, a velvet throne, and someone who knows when to bow."
+    ],
+    [
+     "ringlight",
+     "Me, you, a ghost-hunting van, and 4K livestream. You're welcome, Nori. 💍"
+    ],
+    [
+     "leo",
+     "Moonlit walk, good snacks, maybe a little howling. Classic."
+    ],
+    [
+     "crowd",
+     "Splitting a single cursed cupcake."
+    ]
+   ]
+  }
+ ],
+ "imposterReveal": [
+  [
+   "nori",
+   "That is the Possessed Ring Light. It snuck into my morgue. And switched itself on."
+  ],
+  [
+   "leo",
+   "It's been livestreaming this whole autopsy. Nori, it wrote '#LightsOnNori' in the answers."
+  ],
+  [
+   "nori",
+   "It keeps a drawer of 'ghost-hunting equipment.' It is a fog machine and a bedsheet."
+  ]
+ ],
+ "choice": {
+  "id": "autopsy_ringlight",
+  "kicker": "Juicy choice",
+  "prompt": "The Possessed Ring Light is still lurking in the morgue. How do we handle it?",
+  "options": [
+   {
+    "value": "expose",
+    "label": "Expose it live on its own stream",
+    "approve": true,
+    "react": [
+     [
+      "nori",
+      "Splendid. Its 14 viewers will remember this forever."
+     ],
+     [
+      "leo",
+      "The chat just typed 'L' forty times. Beautiful."
+     ]
+    ]
+   },
+   {
+    "value": "rope",
+    "label": "Let it keep streaming until it trips over its own cable",
+    "approve": true,
+    "react": [
+     [
+      "leo",
+      "It just rolled into a jar shelf. Chef's kiss, {name}."
+     ],
+     [
+      "nori",
+      "Patience. A royal virtue. Well played."
+     ]
+    ]
+   },
+   {
+    "value": "invite",
+    "label": "Invite it to co-host (it's a bit, right?)",
+    "approve": false,
+    "react": [
+     [
+      "nori",
+      "It immediately pointed itself at my face. Absolutely not."
+     ],
+     [
+      "leo",
+      "It's gone. I personally unplugged it. Respectfully. Mostly."
+     ]
+    ]
+   }
+  ]
+ },
+ "endings": {
+  "royal": {
+   "title": "Royal Coroner",
+   "text": "You matched every author and outfoxed the imposter. Nori knighted you with a bone saw. Lovingly."
+  },
+  "assistant": {
+   "title": "Trusted Assistant",
+   "text": "Mostly correct. Nori lets you hold the clipboard now. That's a big deal. Leo is jealous."
+  },
+  "intern": {
+   "title": "Intern of the Night",
+   "text": "The autopsy got messy. The ring light almost got a selfie with Nori. Almost."
+  }
+ },
+ "secret": {
+  "char": "nori",
+  "title": "The Ring Light's 'Ghost Footage'",
+  "text": "The Possessed Ring Light has been asking Nori out for six months. Its big seduction move? Showing her its 'haunted garage' footage. The 'ghost' in every clip is its own reflection. Nori had the footage framed and hung in the morgue bathroom.",
+  "share": "The crew's possessed ring light's 'ghost footage' is literally its own reflection and the crew is SCREAMING 💀",
+  "cliff": "Wait till you hear what showed up at the séance…"
+ }
+}

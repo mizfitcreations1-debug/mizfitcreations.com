@@ -1,0 +1,8 @@
+.ghost-card .spook{font-size:4rem;animation:float 3s ease-in-out infinite;display:inline-block}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.gname{color:var(--neon)!important;text-shadow:0 0 14px rgba(125,255,155,.45)!important}
+.meter{height:16px;background:#200;border-radius:9px;overflow:hidden;max-width:420px;margin:.8rem auto}
+.meter span{display:block;height:100%;width:0;background:linear-gradient(90deg,#c4001a,#7dff9b);transition:width .15s}
+.rattle{font-size:1.6rem;padding:1rem 2.2rem;min-height:72px}
+.shake{animation:shake .18s}
+@keyframes shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}

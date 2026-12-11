@@ -1,0 +1,195 @@
+{
+ "lines": {
+  "raven": {
+   "intro": [
+    "Welcome to the Graveyard Guest Book, darling. Every visitor leaves an epitaph. Make yours deliciously dramatic.",
+    "After that, you're on night watch with me. Approve the sweet entries, bury the creepy ones.",
+    "And keep an eye out for gremlins. They LOVE a guest book."
+   ],
+   "good": [
+    "Perfect call. You have taste. And judgment. Rare combo.",
+    "Yes! Exactly right. I could kiss your tombstone.",
+    "Mmm, decisive. I like that in a groundskeeper.",
+    "Correct. The graveyard thanks you. So do I, gorgeous."
+   ],
+   "bad": [
+    "Hmm, not quite. That one should've gone the other way.",
+    "Oops. That's how the gremlins get in, darling.",
+    "Close call. The headstones are side-eyeing us."
+   ],
+   "idle": [
+    "The ink's drying, darling.",
+    "The ghosts are reading over your shoulder. Nosy.",
+    "No rush. Graveyards are very patient places."
+   ],
+   "posted": [
+    "Gorgeous epitaph. I'm getting it carved. In my heart. And also in stone."
+   ],
+   "rejected": [
+    "The spirits redacted that one. Let's keep it spooky, not spicy. Try again."
+   ],
+   "plot": [
+    "Wait. One more page. Four signatures. In four different inks.",
+    "The Haunted Lute, the Cursed Scrapbook, the Possessed Ring Light and the Perfumed Letters all signed as 'Honorary Crew.' Together."
+   ],
+   "closed": [
+    "Darlings. The Lost Crew is a closed casket. Always has been."
+   ],
+   "win": [
+    "Head Groundskeeper material. I'm giving you the big brass key. Don't lose it. Okay, lose it near me."
+   ],
+   "lose": [
+    "A few weirdos slipped through. That's okay. We'll haunt them out tomorrow. Together."
+   ]
+  },
+  "nori": {
+   "guest": [
+    "Honorary Crew? I'll be drafting a royal decree. It says 'no.'"
+   ]
+  },
+  "leo": {
+   "guest": [
+    "The scrapbook signed 'Mrs. Leo' with a heart. I did not consent to a heart."
+   ]
+  },
+  "flagger": {
+   "guest": [
+    "I've already returned their signatures. To sender. Postage due."
+   ]
+  }
+ },
+ "incoming": [
+  {
+   "name": "Miss LC, Queen of the Dead",
+   "text": "Long live the dead. They never interrupt. 🖤",
+   "ok": true,
+   "why": "Royal, spooky and signed by the real Queen. Approved!"
+  },
+  {
+   "name": "Raven",
+   "text": "Raven, my love, my coffin, my coffin. (A sonnet, part 1 of 300.)",
+   "ok": false,
+   "why": "Raven would never. That's the Haunted Lute forging her name. The 'coffin, coffin' gave it away."
+  },
+  {
+   "name": "Nori",
+   "text": "RIP to my diet. Killed by the morgue bake sale.",
+   "ok": true,
+   "why": "Wholesome and morbid. Perfect."
+  },
+  {
+   "name": "Leo 💕",
+   "text": "Saving a plot for two! Mr. & Mrs. Leo forever! Call me: 555-0199",
+   "ok": false,
+   "why": "Leo would never. That's the Cursed Scrapbook forging his name, and it posted a phone number. Buried."
+  },
+  {
+   "name": "Nori",
+   "text": "Check out my GHOST FOOTAGE link in bio!!! #LightsOnNori",
+   "ok": false,
+   "why": "Nori doesn't hashtag. That's the Possessed Ring Light, advertising again. Buried."
+  },
+  {
+   "name": "Flagger",
+   "text": "Came for the oddities. Stayed because I lost the key to the crypt.",
+   "ok": true,
+   "why": "A classic graveyard tale. Approved!"
+  },
+  {
+   "name": "Flagger",
+   "text": "Dearest mummy, letter #48 is in the mail. And #49. And #50.",
+   "ok": false,
+   "why": "Flagger said no more letters. That's the Perfumed Letters forging his name. Buried."
+  },
+  {
+   "name": "Leo",
+   "text": "Lit a candle for every spooky movie I've watched. Fire department is on speed dial.",
+   "ok": true,
+   "why": "Chaotic but harmless. Approved!"
+  }
+ ],
+ "choice": {
+  "id": "guest_ban",
+  "kicker": "Juicy choice",
+  "prompt": "The gremlins keep signing the guest book. Which one gets banned from the graveyard first?",
+  "options": [
+   {
+    "value": "lute",
+    "label": "The Haunted Lute (300 sonnets, zero rhymes)",
+    "approve": true,
+    "react": [
+     [
+      "raven",
+      "Banned. The lute has been confiscated. I'm keeping it as a planter."
+     ]
+    ]
+   },
+   {
+    "value": "scrapbook",
+    "label": "The Cursed Scrapbook (the coffin-for-two brochure)",
+    "approve": true,
+    "react": [
+     [
+      "leo",
+      "The scrapbook signed 'Mrs. Leo' with a heart. I did not consent to a heart."
+     ],
+     [
+      "raven",
+      "Banned. With love. Mostly with ban."
+     ]
+    ]
+   },
+   {
+    "value": "ringlight",
+    "label": "The Possessed Ring Light",
+    "approve": true,
+    "react": [
+     [
+      "nori",
+      "Honorary Crew? I'll be drafting a royal decree. It says 'no.'"
+     ],
+     [
+      "raven",
+      "Banned. And the ring light is now our porch light."
+     ]
+    ]
+   },
+   {
+    "value": "letters",
+    "label": "The Perfumed Letters (letter #48)",
+    "approve": true,
+    "react": [
+     [
+      "flagger",
+      "I've already returned their signatures. To sender. Postage due."
+     ],
+     [
+      "raven",
+      "Banned. Flagger has never looked so peaceful."
+     ]
+    ]
+   }
+  ]
+ },
+ "endings": {
+  "head": {
+   "title": "Head Groundskeeper",
+   "text": "You kept the guest book spooky, sweet, and gremlin-free. Raven handed you the big brass key. It's mostly decorative. It's also yours."
+  },
+  "watch": {
+   "title": "Night Watch",
+   "text": "A solid shift. A couple of gremlins slipped in, but the crew caught them by morning. Raven saved you a candle."
+  },
+  "chaos": {
+   "title": "Graveyard Chaos",
+   "text": "The guest book is full of sonnets, glitter, ring-light ads, and perfumed letters. The ghosts are filing complaints."
+  }
+ },
+ "secret": {
+  "char": "raven",
+  "title": "The 'Honorary Crew' Scheme",
+  "text": "All four gremlins, the Haunted Lute, the Cursed Scrapbook, the Possessed Ring Light and the Perfumed Letters, tried to sign the Graveyard Guest Book as 'Honorary Crew,' hoping it would make them official. Raven tore out the page, Nori stamped it DENIED, Flagger returned it to sender, and Leo howled. Miss LC, Queen of the Dead, signed the decree: the Lost Crew is a closed casket.",
+  "share": "All 4 of the crew's gremlins tried to sign up as 'Honorary Crew' and got DENIED. Closed casket 💀",
+  "cliff": "The gremlins are planning something bigger… new drama drops soon."
+ }
+}

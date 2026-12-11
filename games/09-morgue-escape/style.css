@@ -1,0 +1,15 @@
+.spots{display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.lock{display:flex;gap:.8rem;align-items:center;justify-content:center;flex-wrap:wrap;margin:1rem 0;padding:1rem;border:1px dashed #5a0a14;border-radius:12px}
+.dial{display:flex;flex-direction:column;align-items:center;gap:.2rem}
+.dial output{font-family:'Special Elite',monospace;font-size:2rem;color:#e8c26a;min-width:2ch;text-align:center}
+.small{padding:.35rem .7rem;min-height:40px;font-size:.9rem}
+.cipher{font-family:'Special Elite',monospace;font-size:clamp(1rem,4.4vw,1.5rem);letter-spacing:.12em;color:#7dff9b;text-align:center;word-break:break-word}
+.cipher.dim{color:#d9b0b0}
+#wheel{width:100%}
+.cubbies{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;max-width:360px;margin:1rem auto}
+.cubby{aspect-ratio:1.4/1;font-family:'Pirata One',Georgia,serif;font-size:1.6rem;background:#1a0d06;border:2px solid #6d5a33;color:#e8c26a}
+.shelf{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;margin:1rem 0}
+.jar{display:flex;flex-direction:column;align-items:center;font-size:2rem;background:#0d1410;border:1px solid #2c5a3a;width:78px;padding:.5rem}
+.jar b{font-size:1.1rem;color:#7dff9b}
+.jar.ok{border-color:#7dff9b;box-shadow:0 0 10px rgba(125,255,155,.4)}
+.hud .small{margin-left:auto}

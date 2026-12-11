@@ -1,0 +1,186 @@
+{
+ "lines": {
+  "flagger": {
+   "intro": [
+    "Flagger here. Someone stole a toe tag from my mailroom and locked us in the morgue.",
+    "Three rooms. Three puzzles. One missing tag. I would like my tag back.",
+    "If you get stuck, ask me for a hint. It costs 30 seconds. And a little of my respect."
+   ],
+   "good": [
+    "Correct. Efficient. I respect efficiency.",
+    "That worked. I am showing this on the inside.",
+    "Good. You'd be wasted outside a morgue."
+   ],
+   "bad": [
+    "No. The lock is laughing at you.",
+    "Incorrect. Try thinking like a mummy. Slowly.",
+    "That's not it. I'd sigh, but I don't have lungs."
+   ],
+   "idle": [
+    "Clock's running. I'm not.",
+    "Examine everything. I do. Especially other people's mail.",
+    "Take your time. Actually, don't. The timer is rude."
+   ],
+   "hint1": [
+    "Hint: light reveals what's hidden. Try the lamp.",
+    "Hint: the scissors are in the desk. You'll want them later."
+   ],
+   "hint2": [
+    "Hint: every letter is shifted three places forward. Turn the wheel back three.",
+    "Hint: D becomes A. E becomes B. You see where this goes."
+   ],
+   "hint3": [
+    "Hint: roman numerals. I is one, V is five, X is ten. Lowest first.",
+    "Hint: IV comes before VI. IX comes before XI. Don't let them trick you."
+   ],
+   "win": [
+    "Tag recovered. Morgue unlocked. I'd hug you, but I'm wrapped. Here's a nod. A big one."
+   ],
+   "lose": [
+    "We got out. Eventually. I aged a century. I was already very old."
+   ]
+  },
+  "leo": {
+   "intro": [
+    "And I'm Leo. Locked in a morgue with you? Honestly, worse dates have happened.",
+    "I'll be the moral support. And the muscle. Mostly the charm."
+   ],
+   "good": [
+    "Ayy, look at you go! Brains AND looks? Unfair.",
+    "Nice! If we survive, I owe you a milkshake.",
+    "Genius. I'd have just headbutted the door."
+   ],
+   "bad": [
+    "Hey, it's okay. I tried to open a door by howling at it once.",
+    "Nope. But your confidence is cute."
+   ],
+   "twist": [
+    "Wait. That's a scrapbook. Titled 'Mr. & Mrs. Leo.' Oh no.",
+    "The black roses. The 'Midnight Rose' letters. It was the SCRAPBOOK the whole time?!"
+   ],
+   "win": [
+    "We're out! Best morgue date ever. I mean escape. Best escape ever."
+   ],
+   "lose": [
+    "We made it out. That's what counts. That and the snacks."
+   ]
+  }
+ },
+ "scrapbookScene": [
+  [
+   "flagger",
+   "Cubby seven. Our missing toe tag. And… a scrapbook."
+  ],
+  [
+   "leo",
+   "Wait. That's a scrapbook. Titled 'Mr. & Mrs. Leo.' Oh no."
+  ],
+  [
+   "flagger",
+   "There's a pressed black rose on every page. Signed 'Midnight Rose.'"
+  ],
+  [
+   "leo",
+   "The black roses. The 'Midnight Rose' letters. It was the SCRAPBOOK the whole time?!"
+  ],
+  [
+   "flagger",
+   "It took the tag to make Leo a matching set. One for its page. One for his."
+  ]
+ ],
+ "choice": {
+  "id": "escape_scrapbook",
+  "kicker": "Juicy choice",
+  "prompt": "The Cursed Scrapbook took the tag and locked us in. What happens to its guest pass?",
+  "options": [
+   {
+    "value": "revoke",
+    "label": "Revoke it. Forever. Filed under 'never.'",
+    "approve": true,
+    "react": [
+     [
+      "flagger",
+      "Revoked. Stamped. Filed. Glorious."
+     ],
+     [
+      "leo",
+      "Free at last! I'm going to howl about this later."
+     ]
+    ]
+   },
+   {
+    "value": "note",
+    "label": "Return the scrapbook with a firm 'no thank you' note",
+    "approve": true,
+    "react": [
+     [
+      "leo",
+      "Classy. Firm. Respectful. Like me. 😏"
+     ],
+     [
+      "flagger",
+      "I'll mail it. Postage due. Her end."
+     ]
+    ]
+   },
+   {
+    "value": "invite",
+    "label": "Invite it to the crew party to 'talk it out'",
+    "approve": false,
+    "react": [
+     [
+      "leo",
+      "It'll bring the coffin for two. It will bring the coffin, {name}."
+     ],
+     [
+      "flagger",
+      "Invitation intercepted. I run the mail. You're welcome."
+     ]
+    ]
+   }
+  ]
+ },
+ "masked": [
+  [
+   "flagger",
+   "Wait. A new envelope. No stamp. Sealed with green wax."
+  ],
+  [
+   "leo",
+   "'To the Lost Crew. All of you. Long live the dead. Yours, Miss LC, Queen of the Dead.'"
+  ],
+  [
+   "flagger",
+   "A royal summons. For the whole crew. Accepted."
+  ],
+  [
+   "leo",
+   "Dinner with the Queen of the Dead? We're a package deal, and the package is honored. Nice."
+  ]
+ ],
+ "endings": {
+  "speedrun": {
+   "title": "Speedrun Escape",
+   "text": "You tore through the morgue in record time. Flagger timed it. Flagger is writing it on the wall. In chalk. Permanently."
+  },
+  "escaped": {
+   "title": "Clean Escape",
+   "text": "Tag recovered, doors open, nobody mummified. Leo is calling it a 'date.' Flagger is calling it 'Tuesday.'"
+  },
+  "rescued": {
+   "title": "Rescued by Flagger",
+   "text": "It took a lot of hints, but you got out. Flagger is pretending he wasn't worried. He was. A little."
+  },
+  "masked": {
+   "title": "A Letter from the Queen",
+   "text": "You escaped AND intercepted a royal summons from Miss LC, Queen of the Dead, who wants the entire crew at her table. The crew is accepting. Formal attire required."
+  }
+ },
+ "secret": {
+  "char": "leo",
+  "title": "The Midnight Rose",
+  "text": "Remember the black roses outside Leo's workshop, signed 'Midnight Rose'? It was the Cursed Scrapbook the whole time. It took a toe tag from the mailroom to make a matching set: one for its page, one for Leo. The crew has changed the locks. Leo has changed his route home.",
+  "share": "Leo's 'secret admirer' was a cursed scrapbook the WHOLE time and the crew changed the locks 💀🥀",
+  "cliff": "Wait till you hear what it wrote in the guest book…"
+ }
+}

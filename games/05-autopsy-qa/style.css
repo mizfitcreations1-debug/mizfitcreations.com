@@ -1,0 +1,11 @@
+.answers{display:grid;gap:.6rem;margin-top:.6rem}
+.ans{display:grid;grid-template-columns:2.2rem 1fr;gap:.2rem .6rem;text-align:left;align-items:start;background:#140606;border:1px solid #5a0a14;color:#f3e8e8;letter-spacing:0;padding:.75rem .9rem}
+.ans .letter{grid-row:span 2;font-family:'Pirata One',Georgia,serif;font-size:1.5rem;color:#ff6b6b}
+.ans .by{color:#c9a9a9;font-size:.8rem}
+.ans.right{border:2px solid #7dff9b;box-shadow:0 0 12px rgba(125,255,155,.35)}
+.ans[disabled]{opacity:1}
+.vote{margin-top:1rem}
+.bars{list-style:none;padding:0;margin:.8rem 0;display:grid;gap:.4rem}
+.bars li{display:grid;grid-template-columns:5.5rem 1fr;align-items:center;gap:.5rem}
+.bar{height:12px;background:#200;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#c4001a,#ff2a2a)}

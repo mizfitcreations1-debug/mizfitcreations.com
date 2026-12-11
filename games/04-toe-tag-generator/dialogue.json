@@ -1,0 +1,145 @@
+{
+ "lines": {
+  "flagger": {
+   "intro": [
+    "I am Flagger. Mail manager. Tag checker. Keeper of everyone's secrets.",
+    "Tonight you work my shift. Five toe tags. One of the fields on each is forged. Find it.",
+    "Compare the tag to the clipboard record. Tap the wrong field. Quickly. The dead are impatient."
+   ],
+   "good": [
+    "Correct. I'm almost impressed. Almost.",
+    "Good eye. You'd make a fine mummy.",
+    "Forgery caught. Filed. Stamped. Delicious.",
+    "Correct. Nobody gets past you. I like that in a coworker.",
+    "Yes. You have the instincts of someone who reads other people's mail. Respect."
+   ],
+   "bad": [
+    "No. That field is fine. The forger is laughing at you.",
+    "Incorrect. I'll pretend I didn't see that.",
+    "Wrong field. Look again. Slowly. Like me.",
+    "Hm. The dead will be mislabeled. Again."
+   ],
+   "idle": [
+    "Take your time. I have taken three thousand years.",
+    "The mail doesn't sort itself. I've asked.",
+    "I can hear you thinking. It's very loud."
+   ],
+   "timeout": [
+    "Too slow. The tag went out wrong. Someone is going to be buried under the wrong name."
+   ],
+   "win": [
+    "Employee of the Eternity. I am adding a gold star to your file. I don't do that."
+   ],
+   "lose": [
+    "Most of the dead are mislabeled now. It's fine. They can't complain. Some of them will."
+   ]
+  },
+  "raven": {
+   "guest": [
+    "Flagger, darling, is that perfume? On a LETTER? Oh, I need to see this."
+   ]
+  },
+  "leo": {
+   "guest": [
+    "Another letter from the Perfumed Letters? Bro. It's persistent. I almost respect it."
+   ]
+  }
+ },
+ "letters1": [
+  [
+   "flagger",
+   "A pink letter. It smells like lavender and formaldehyde. It mailed itself. It's from the Perfumed Letters."
+  ],
+  [
+   "raven",
+   "Flagger, darling, is that perfume? On a LETTER? Oh, I need to see this."
+  ],
+  [
+   "flagger",
+   "It says: 'To my future husband, the mummy. Unwrap my heart.' That's letter forty-seven this week."
+  ]
+ ],
+ "choice": {
+  "id": "mail_letters",
+  "kicker": "Juicy choice",
+  "prompt": "The Perfumed Letters sent Flagger letter #47. What do we do with it?",
+  "options": [
+   {
+    "value": "return",
+    "label": "Stamp it RETURN TO SENDER",
+    "approve": true,
+    "react": [
+     [
+      "flagger",
+      "Return to sender. My favorite words. Thank you."
+     ],
+     [
+      "leo",
+      "Brutal. Beautiful. The letters are gonna FEEL that."
+     ]
+    ]
+   },
+   {
+    "value": "read",
+    "label": "Read it out loud to the crew",
+    "approve": true,
+    "react": [
+     [
+      "raven",
+      "'Your bandages are like moonlight on my soul.' I'm DYING. Again."
+     ],
+     [
+      "flagger",
+      "I am filing this under 'evidence.' And 'comedy.'"
+     ]
+    ]
+   },
+   {
+    "value": "keep",
+    "label": "Keep it. Maybe it's sweet?",
+    "approve": false,
+    "react": [
+     [
+      "flagger",
+      "It mailed the same letter to three other sarcophagi. I checked the postmarks."
+     ],
+     [
+      "leo",
+      "Three?! Bro. Return to sender. Immediately."
+     ]
+    ]
+   }
+  ]
+ },
+ "letters2": [
+  [
+   "flagger",
+   "Final tag. Look closely. Someone filled it out in pink ink and hearts."
+  ],
+  [
+   "flagger",
+   "The Perfumed Letters tried to tag ME. 'Name: Mr. Perfumed Letters.' Absolutely not."
+  ]
+ ],
+ "endings": {
+  "eternity": {
+   "title": "Employee of the Eternity",
+   "text": "Every forgery caught. Flagger gave you a gold star sticker. He has never given anyone a gold star sticker."
+  },
+  "lost": {
+   "title": "Lost in the Mail",
+   "text": "Some tags slipped through. A skeleton with the wrong tag is now very confused about its life choices."
+  },
+  "sender": {
+   "title": "Return to Sender",
+   "text": "Most tags went out wrong. The dead have formed a complaints committee. Flagger is pretending it isn't happening."
+  }
+ },
+ "secret": {
+  "char": "flagger",
+  "title": "The Perfumed Letters",
+  "text": "The Perfumed Letters have mailed Flagger 47 love letters this week. Flagger knows their secret, because he reads the postmarks: they have been mailing the exact same love letter to three other sarcophagi. Flagger has stamped every one RETURN TO SENDER and filed them in a drawer of the same name.",
+  "share": "Flagger's perfumed letters mailed the SAME love letter to 3 other sarcophagi and he filed them all under 'Return to Sender' 💀",
+  "cliff": "Wait till you hear what turned up in the mailroom cubby…"
+ }
+}
