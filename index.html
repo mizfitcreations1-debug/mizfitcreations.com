@@ -172,6 +172,25 @@ section[hidden]{display:none!important}
 .play-cta{margin-top:24px}
 .play-all{display:inline-block;font-family:'Special Elite',monospace;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:#fff;border:3px solid #ff2a2a;border-radius:14px;background:rgba(20,0,0,.6);padding:12px 30px;font-size:17px;box-shadow:0 0 10px #ff0000,0 0 28px rgba(255,0,0,.6),inset 0 0 12px rgba(255,0,0,.7);transition:transform .2s}
 .play-all:hover,.play-all:focus-visible{transform:scale(1.04);outline:3px solid #fff;outline-offset:3px}
+/* ===== Product catalog (DRAFT) ===== */
+.catalog{margin:0 0 56px}
+.catalog .sec-sub{margin-bottom:10px}
+.catalog-note{margin:0 auto 6px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#e6d6a8}
+.cat-h{font-family:'Pirata One',serif;font-weight:400;font-size:clamp(26px,2.6vw,34px);color:#ff4a4a;text-shadow:0 0 8px #ff0000;margin:30px 0 4px;text-align:left}
+.cat-blurb{margin:0 0 14px;font-size:15px;color:#c9a0a0;text-align:left}
+.cat-grid{list-style:none;margin:0;padding:0;display:grid;gap:16px;grid-template-columns:repeat(4,1fr);text-align:left}
+.cat-card{display:flex;flex-direction:column;background:linear-gradient(180deg,#140305,#060001);border:1px solid rgba(255,26,26,.5);border-radius:12px;overflow:hidden;box-shadow:0 0 12px rgba(255,0,0,.18);transition:transform .2s,box-shadow .2s}
+.cat-card:hover{transform:translateY(-3px);box-shadow:0 0 16px #ff0000,0 0 34px rgba(255,0,0,.5)}
+.cat-card img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;background:#0a0001}
+.cat-body{display:flex;flex-direction:column;gap:6px;padding:10px 12px 14px;flex:1}
+.cat-name{margin:0;font-family:'Pirata One',serif;font-weight:400;font-size:21px;line-height:1.1;color:#fff}
+.cat-price{margin:auto 0 0;font-size:20px;letter-spacing:.04em;color:#e6d6a8;text-shadow:0 0 6px rgba(230,214,168,.35)}
+.cat-price-soon{font-size:15px;font-style:italic;color:#ffb3b3;text-shadow:none}
+.cat-buy{margin-top:4px;width:100%;font-family:'Special Elite',monospace;font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#b9a0a0;border:2px dashed rgba(255,42,42,.45);border-radius:10px;background:rgba(20,0,0,.45);padding:8px 12px;cursor:not-allowed;opacity:.85;white-space:nowrap}
+@media (max-width:1000px){.cat-grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:700px){.cat-grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+@media (max-width:380px){.cat-name{font-size:18px}.cat-body{padding:8px 9px 12px}.cat-buy{font-size:12px;letter-spacing:.1em;padding:7px 6px}}
+@media (prefers-reduced-motion:reduce){.cat-card{transition:none}}
 /* ===== Music ===== */
 .playlist{list-style:none;margin:0 auto;padding:0;max-width:560px;display:flex;flex-direction:column;gap:8px;text-align:left}
 .playlist button{width:100%;display:flex;justify-content:space-between;gap:12px;align-items:center;font:inherit;font-size:16px;color:#f2f2f2;background:linear-gradient(180deg,#110304,#060001);border:1px solid rgba(255,26,26,.45);border-radius:10px;padding:12px 16px;cursor:pointer;min-height:48px;text-align:left}
@@ -308,6 +327,55 @@ a.foot-donate.donate-hl{min-height:36px!important;padding:6px 16px!important;fon
 
   <div class="divider" aria-hidden="true"></div>
 
+  <!-- Product catalog (DRAFT for Miss LC review, catalog-draft-2026-12-12). Draft prices from Nori's catalog; Buy buttons are disabled placeholders. -->
+  <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+    <h2 class="sec-title" id="catalog-title">The Oddities Catalog</h2>
+    <p class="sec-sub">A cabinet of curiosities from Mizfit Creationz</p>
+    <p class="catalog-note">Draft prices for review. Ordering opens soon.</p>
+    <h3 class="cat-h" id="cat-oddities">Oddities</h3>
+    <p class="cat-blurb">Bones, bugs and fossils, tagged and bagged</p>
+    <ul class="cat-grid">
+      <li class="cat-card"><img src="img/catalog/shark-tooth-evidence-bag.webp" alt="Fossil shark teeth sealed in a clear evidence bag with a blank toe tag" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Shark Tooth Evidence Bag</h4><p class="cat-price">$9</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/mosasaur-tooth-vial.webp" alt="A mosasaur tooth resting in a corked glass specimen vial" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Mosasaur Tooth Specimen Vial</h4><p class="cat-price">$12</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/butterfly-riker-case.webp" alt="A blue morpho butterfly mounted in a black Riker case" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Specimen No. ___ Butterfly Riker Case</h4><p class="cat-price">$34</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/jewel-weevil-riker-case.webp" alt="Three iridescent jewel weevils mounted in a black Riker case" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Jewel Weevil Riker Case</h4><p class="cat-price">$36</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/insect-in-resin.webp" alt="A bee preserved inside a clear resin block" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Real Insect in Resin</h4><p class="cat-price">$12</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/twin-souls-ammonite-pair.webp" alt="A matched pair of polished ammonite fossil halves with a blank toe tag" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Twin Souls Ammonite Pair</h4><p class="cat-price">$18</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/mystery-body-bag.webp" alt="A black zippered mystery bag with a blank toe tag" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Mystery Body Bag</h4><p class="cat-price">$28</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/raccoon-skull.webp" alt="A cleaned, whitened raccoon skull" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Raccoon Skull</h4><p class="cat-price">$58</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/rattlesnake-vertebrae-necklace.webp" alt="A necklace strung with rattlesnake vertebrae on a fine chain" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Rattlesnake Vertebrae Necklace</h4><p class="cat-price">$12</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+    </ul>
+    <h3 class="cat-h" id="cat-gothic">Gothic</h3>
+    <p class="cat-blurb">Dark decor for the candlelit and the curious</p>
+    <ul class="cat-grid">
+      <li class="cat-card"><img src="img/catalog/black-skull-candle.webp" alt="A matte black skull-shaped candle" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Black Skull Candle</h4><p class="cat-price">$12</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/skeleton-hand-ring-holder.webp" alt="A skeletal hand ring holder with rings on its fingers" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Skeleton Hand Ring Holder</h4><p class="cat-price">$34</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/cursed-stone-obsidian.webp" alt="A black obsidian stone and an amethyst beside a small cloth pouch and a blank toe tag" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Cursed Stone (Black Obsidian)</h4><p class="cat-price">$7</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+    </ul>
+    <h3 class="cat-h" id="cat-spiritual">Spiritual</h3>
+    <p class="cat-blurb">Decks, pendulums and a board for the other side</p>
+    <ul class="cat-grid">
+      <li class="cat-card"><img src="img/catalog/rider-tarot-deck.webp" alt="A plain cream tarot deck box beside a fan of navy and gold card backs" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Rider Tarot Deck</h4><p class="cat-price">$25.95</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/oracle-deck.webp" alt="Black oracle deck boxes with gold crescent moons and matching cards" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Bestselling Oracle Deck</h4><p class="cat-price">$19.99</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/amethyst-pendulum.webp" alt="An amethyst crystal pendulum on a silver chain beside a black velvet pouch" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Amethyst Pendulum</h4><p class="cat-price">$16</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/protection-spell-jar.webp" alt="A corked glass jar of layered herbs and black salt with a blank tag" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Protection Spell Jar</h4><p class="cat-price">$12</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/spirit-board.webp" alt="A wooden spirit board with the alphabet, numbers and a heart-shaped planchette" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Spirit Board</h4><p class="cat-price cat-price-soon">Price coming soon</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+    </ul>
+    <h3 class="cat-h" id="cat-roleplay">Role-play</h3>
+    <p class="cat-blurb">Dice, fangs and costumes for a night in character</p>
+    <ul class="cat-grid">
+      <li class="cat-card"><img src="img/catalog/bloodstained-metal-dice.webp" alt="A set of dark metal polyhedral dice flecked with red" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Bloodstained Metal Dice Set</h4><p class="cat-price">$22</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/carved-bone-dice.webp" alt="Carved bone dice spilling from a brown drawstring pouch" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Carved Bone Dice</h4><p class="cat-price">$10</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/scarecrow-fangs.webp" alt="A pair of white vampire fangs in an open black case" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Scarecrow Custom-Fit Fangs</h4><p class="cat-price">$19.99</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/sfx-wound-kit.webp" alt="A special effects wound kit with scar wax, fake blood and a spatula" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">SFX Wound Kit</h4><p class="cat-price">$34</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/plague-doctor-mask.webp" alt="A black leather-look plague doctor mask with a long beak" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Plague Doctor Mask</h4><p class="cat-price">$28</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/witch-hat.webp" alt="A tall black wide-brim witch hat with a crescent moon buckle" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Wide-Brim Witch Hat</h4><p class="cat-price">$36</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+      <li class="cat-card"><img src="img/catalog/hooded-cloak.webp" alt="A floor-length black velvet hooded cloak" width="700" height="700" loading="lazy" decoding="async"><div class="cat-body"><h4 class="cat-name">Black Velvet Hooded Cloak</h4><p class="cat-price">$68</p><button type="button" class="cat-buy" disabled aria-disabled="true">Coming soon</button></div></li>
+    </ul>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
   <section id="shows-events" aria-labelledby="shows-title">
     <h2 class="sec-title" id="shows-title">Shows &amp; Events</h2>
     <p class="sec-sub">Dates are being dug up. Check back soon.</p>
@@ -347,7 +415,7 @@ a.foot-donate.donate-hl{min-height:36px!important;padding:6px 16px!important;fon
     <p class="play-cta" style="margin:0"><a class="play-all" href="vip.html">Step up to the velvet rope</a></p>
   </section>
 </div>
-<footer>&copy; 2026 Mizfit Creationz<div class="foot-links"><a href="#play">Games</a> &bull; <a href="#shows-events">Shows &amp; Events</a> &bull; <a href="#music">Music</a> &bull; <a href="vip.html">VIP</a> &bull; <a class="foot-donate donate-hl" href="https://www.paypal.com/ncp/payment/PLB-SWK7XH8TLME8" target="_blank" rel="noopener">Donate to the Dream</a></div><div class="foot-note">Games, tarot and spirit board are for entertainment only. All characters are fictional.</div></footer>
+<footer>&copy; 2026 Mizfit Creationz<div class="foot-links"><a href="#catalog">Catalog</a> &bull; <a href="#play">Games</a> &bull; <a href="#shows-events">Shows &amp; Events</a> &bull; <a href="#music">Music</a> &bull; <a href="vip.html">VIP</a> &bull; <a class="foot-donate donate-hl" href="https://www.paypal.com/ncp/payment/PLB-SWK7XH8TLME8" target="_blank" rel="noopener">Donate to the Dream</a></div><div class="foot-note">Games, tarot and spirit board are for entertainment only. All characters are fictional.</div></footer>
 <script src="site-config.js"></script>
 <script src="site.js"></script>
 <script src="games/shared/holiday.js"></script>
