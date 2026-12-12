@@ -228,6 +228,13 @@
       });
     }
     document.querySelectorAll('footer.site').forEach(function (f) {
+      /* Donate link: small pill in the page header (top of the page, in normal flow), so it never covers game controls,
+         sits clear of the floating music player (bottom-right), and is not hidden behind that player on short game pages. */
+      var hdr = document.querySelector('header.site');
+      if (hdr && !hdr.querySelector('.donate-link')) {
+        hdr.appendChild(el('a', { class: 'donate-link', href: 'https://www.paypal.com/ncp/payment/PLB-SWK7XH8TLME8', target: '_blank', rel: 'noopener', text: 'Donate to the Dream',
+          style: 'display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:.2rem .9rem;border:2px solid #ff2a2a;border-radius:999px;background:rgba(20,0,0,.6);color:#fff;text-decoration:none;letter-spacing:.04em;font-size:.82rem;white-space:nowrap;box-shadow:0 0 8px rgba(255,0,0,.5),inset 0 0 8px rgba(255,0,0,.5)' }));
+      }
       if (!f.querySelector('.ent')) f.appendChild(el('div', { class: 'ent', style: 'margin-top:.35rem', text: 'For entertainment only. All characters and drama are fictional. Progress and VIP status are saved on this device and browser.' }));
     });
   }

@@ -182,6 +182,25 @@ footer{padding-bottom:84px}
 @media (max-width:1000px){.gtiles{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:420px){.gtiles{gap:10px}.gt-title{font-size:18px}.gt-body{padding:8px 10px 12px}}
 @media (prefers-reduced-motion:reduce){.gtile a,.play-all{transition:none}}
+/* ===== Help Fund Our Dream (restored donate block, PayPal payment link) ===== */
+.fund{max-width:760px;margin:0 auto;padding:34px 22px 36px;border:2px solid #ff2a2a;border-radius:12px;outline:1px solid rgba(255,42,74,.5);outline-offset:-8px;
+  background:linear-gradient(180deg,rgba(26,0,4,.82),rgba(6,0,1,.9));box-shadow:0 0 18px rgba(255,0,0,.45),inset 0 0 30px rgba(0,0,0,.8)}
+.fund h2{font-family:'Pirata One',serif;font-weight:400;margin:0 0 8px;font-size:clamp(38px,4.6vw,64px);line-height:1;color:#fff;
+  text-shadow:0 0 4px #fff,0 0 10px #ff1a1a,0 0 24px #ff0000,0 0 50px #ff0000}
+.fund .line{font-size:clamp(15px,1.4vw,20px);letter-spacing:.18em;text-transform:uppercase;color:#ffd6d6;margin:0 0 22px;
+  text-shadow:0 0 6px #ff1a1a,0 0 16px #c00000}
+.donate{display:inline-block;font-family:'Special Elite',monospace;font-size:clamp(18px,1.8vw,26px);letter-spacing:.14em;
+  color:#fff;text-decoration:none;padding:16px 40px;border:3px solid #ff2a2a;border-radius:18px;background:rgba(20,0,0,.6);
+  box-shadow:0 0 10px #ff0000,0 0 28px #ff0000,0 0 60px rgba(255,0,0,.6),inset 0 0 14px rgba(255,0,0,.7);
+  text-shadow:0 0 6px #fff,0 0 14px #ff3a3a;transition:transform .2s,box-shadow .2s}
+.donate:hover,.donate:focus-visible{transform:scale(1.04);
+  box-shadow:0 0 14px #ff0000,0 0 40px #ff0000,0 0 80px rgba(255,0,0,.8),inset 0 0 20px rgba(255,0,0,.9);outline:none}
+.donate:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.donate-note{margin:18px auto 0;max-width:460px;font-size:clamp(15px,1.3vw,18px);line-height:1.5;color:#f2f2f2;
+  text-shadow:0 0 6px rgba(255,0,0,.55)}
+.foot-donate{color:#ff8a8a!important;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:480px){.fund{padding:26px 16px 28px}.donate{padding:13px 22px;font-size:18px;letter-spacing:.08em}.donate-note{margin-top:12px;font-size:15px}}
+@media (prefers-reduced-motion:reduce){.donate{transition:none}}
 </style>
 </head>
 <body data-holiday-particles>
@@ -222,6 +241,16 @@ footer{padding-bottom:84px}
 </main>
 
 <div class="below">
+  <!-- Help Fund Our Dream: donate block. Button opens the PayPal payment link in a new tab. -->
+  <section class="fund" id="help-fund-our-dream" aria-labelledby="fund-title">
+    <h2 id="fund-title">Help Fund Our Dream</h2>
+    <p class="line">A dream we're building together</p>
+    <a class="donate" href="https://www.paypal.com/ncp/payment/PLB-SWK7XH8TLME8" target="_blank" rel="noopener">Donate to the Dream</a>
+    <p class="donate-note">We need a few donations to bring this place back from the dead! Every coin you toss in the coffin goes straight toward opening our morgue doors. &#129293;</p>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
   <section class="play" id="play" aria-labelledby="play-title">
     <h2 class="sec-title" id="play-title">Play with the Lost Crew</h2>
     <p class="sec-sub">Free quizzes &amp; drama games starring Raven, Leo, Nori and Flagger</p>
@@ -287,7 +316,7 @@ footer{padding-bottom:84px}
     <p class="play-cta" style="margin:0"><a class="play-all" href="vip.html">Step up to the velvet rope</a></p>
   </section>
 </div>
-<footer>&copy; 2026 Mizfit Creations<div class="foot-links"><a href="#play">Games</a> &bull; <a href="#shows-events">Shows &amp; Events</a> &bull; <a href="#music">Music</a> &bull; <a href="vip.html">VIP</a></div><div class="foot-note">Games, tarot and spirit board are for entertainment only. All characters are fictional.</div></footer>
+<footer>&copy; 2026 Mizfit Creations<div class="foot-links"><a href="#play">Games</a> &bull; <a href="#shows-events">Shows &amp; Events</a> &bull; <a href="#music">Music</a> &bull; <a href="vip.html">VIP</a> &bull; <a class="foot-donate" href="https://www.paypal.com/ncp/payment/PLB-SWK7XH8TLME8" target="_blank" rel="noopener">Donate to the Dream</a></div><div class="foot-note">Games, tarot and spirit board are for entertainment only. All characters are fictional.</div></footer>
 <script src="site-config.js"></script>
 <script src="site.js"></script>
 <script src="games/shared/holiday.js"></script>
