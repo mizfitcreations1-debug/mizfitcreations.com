@@ -28,6 +28,8 @@
 .tile a{display:flex;flex-direction:column;height:100%;text-decoration:none;color:var(--bone);background:linear-gradient(180deg,#140305,#070102);border:1px solid rgba(255,26,26,.45);border-radius:14px;overflow:hidden;transition:transform .15s,box-shadow .15s}
 .tile a:hover,.tile a:focus-visible{transform:translateY(-3px);box-shadow:0 0 18px rgba(255,0,0,.55)}
 .tile img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 22%;display:block;border-bottom:1px solid rgba(255,26,26,.35)}
+.gcast-t .gcard{display:flex;flex-direction:column;height:100%;color:var(--bone);background:linear-gradient(180deg,#140305,#070102);border:1px solid rgba(255,26,26,.45);border-radius:14px;overflow:hidden}
+.gcast-t img{aspect-ratio:3/4!important;object-position:50% 30%!important;width:100%;height:auto;display:block;border-bottom:1px solid rgba(255,26,26,.35)}
 .t-body{display:flex;flex-direction:column;gap:.2rem;padding:.8rem .9rem 1rem}
 .t-title{font-family:'Pirata One',Georgia,serif;font-size:1.35rem;color:#fff;line-height:1.1}
 .t-host{font-size:.8rem;color:var(--neon)}
@@ -98,6 +100,16 @@
 <li class="tile" data-slug="10-graveyard-guest-book"><a href="10-graveyard-guest-book/" data-game-link data-title="Graveyard Guest Book">
   <img src="shared/img/raven.webp" alt="" width="600" height="800" loading="lazy" decoding="async">
   <span class="t-body"><span class="t-title">Graveyard Guest Book</span><span class="t-host">with Raven</span><span class="t-blurb">Carve an epitaph. Keep the weirdos out.</span><span class="t-status" aria-live="off"></span></span></a></li>
+    </ul>
+  </section>
+  <section aria-labelledby="dc-h">
+    <div class="row-h"><h2 id="dc-h">Meet the Dark Cast</h2><span class="muted">Five new faces from the far side of the morgue.</span></div>
+    <ul class="tiles">
+<li class="tile gcast-t"><div class="gcard"><img src="shared/img/cast-tamsin.webp" alt="Freckled ginger ghost hunter with curly copper hair and green eyes holding a brass lantern" width="600" height="800" loading="lazy" decoding="async"><span class="t-body"><span class="t-title">Tamsin Emberlock</span><span class="t-host">Lantern-lit ghost hunter</span><span class="t-blurb">Hunts ghosts by lantern light and apologizes to every one of them.</span></span></div></li>
+<li class="tile gcast-t"><div class="gcard"><img src="shared/img/cast-isolde.webp" alt="Pale lady with a silver-streaked black bob, icy blue eyes and a frosted veil" width="600" height="800" loading="lazy" decoding="async"><span class="t-body"><span class="t-title">Lady Isolde Frostmere</span><span class="t-host">Frozen-chapel mourner</span><span class="t-blurb">Mourns in style. The chapel has been frozen since the funeral.</span></span></div></li>
+<li class="tile gcast-t"><div class="gcard"><img src="shared/img/cast-lazarus.webp" alt="Black scientist with a fade, goatee and brass goggles in a copper-coiled coat" width="600" height="800" loading="lazy" decoding="async"><span class="t-body"><span class="t-title">Dr. Lazarus Thorne</span><span class="t-host">Crypt-lab reanimator</span><span class="t-blurb">Brings things back to life. Mostly houseplants. Mostly.</span></span></div></li>
+<li class="tile gcast-t"><div class="gcard"><img src="shared/img/cast-dante.webp" alt="Tan dandy with wavy dark hair and a mustache holding a silver candelabra" width="600" height="800" loading="lazy" decoding="async"><span class="t-body"><span class="t-title">Dante Duskhollow</span><span class="t-host">Candelabra ballroom dandy</span><span class="t-blurb">Hosts the ballroom where every candle gossips.</span></span></div></li>
+<li class="tile gcast-t"><div class="gcard"><img src="shared/img/cast-mothwing.webp" alt="Silver-braided elder with brown skin and a moth-wing lace veil among glowing moths" width="600" height="800" loading="lazy" decoding="async"><span class="t-body"><span class="t-title">Madame Mothwing</span><span class="t-host">Moth-veiled night gardener</span><span class="t-blurb">Tends night-blooming flowers and a very loyal swarm of moths.</span></span></div></li>
     </ul>
   </section>
   <section class="card journal" aria-labelledby="tea-h" style="margin-top:1.6rem">

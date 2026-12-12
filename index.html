@@ -166,6 +166,9 @@ section[hidden]{display:none!important}
 .gt-title{font-family:'Pirata One',serif;font-size:21px;line-height:1.1;color:#fff}
 .gt-host{font-size:13px;color:#ffb3b3}
 .gt-flag{align-self:flex-start;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:#c4001a;color:#fff;border-radius:10px;padding:1px 8px}
+.gtile.gcast .gcard{display:flex;flex-direction:column;height:100%;color:#f2f2f2;background:linear-gradient(180deg,#140305,#060001);border:1px solid rgba(255,26,26,.5);border-radius:12px;overflow:hidden;box-shadow:0 0 12px rgba(255,0,0,.18)}
+.gtile.gcast img{aspect-ratio:3/4;object-position:50% 30%}
+.gcast-row{grid-template-columns:repeat(5,1fr)}
 .play-cta{margin-top:24px}
 .play-all{display:inline-block;font-family:'Special Elite',monospace;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:#fff;border:3px solid #ff2a2a;border-radius:14px;background:rgba(20,0,0,.6);padding:12px 30px;font-size:17px;box-shadow:0 0 10px #ff0000,0 0 28px rgba(255,0,0,.6),inset 0 0 12px rgba(255,0,0,.7);transition:transform .2s}
 .play-all:hover,.play-all:focus-visible{transform:scale(1.04);outline:3px solid #fff;outline-offset:3px}
@@ -179,7 +182,7 @@ section[hidden]{display:none!important}
 .music-note{font-size:14px;color:#c9a0a0;margin:14px auto 0;max-width:560px}
 footer{padding-bottom:84px}
 .foot-note{margin-top:8px;font-size:12px;letter-spacing:.06em;color:#9a8a8a}
-@media (max-width:1000px){.gtiles{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:1000px){.gtiles,.gcast-row{grid-template-columns:repeat(2,1fr)}.gcast-row .gcast:last-child{grid-column:1/-1;max-width:50%;justify-self:center}}
 @media (max-width:420px){.gtiles{gap:10px}.gt-title{font-size:18px}.gt-body{padding:8px 10px 12px}}
 @media (prefers-reduced-motion:reduce){.gtile a,.play-all{transition:none}}
 /* ===== Help Fund Our Dream (restored donate block, PayPal payment link) ===== */
@@ -291,6 +294,14 @@ a.foot-donate.donate-hl{min-height:36px!important;padding:6px 16px!important;fon
       <li class="gtile"><a href="games/08-spirit-board-oracle/" data-game-link data-title="Spirit Board Oracle"><img src="games/shared/img/nori.webp" alt="" width="600" height="800" loading="lazy" decoding="async"><span class="gt-body"><span class="gt-title">Spirit Board Oracle</span><span class="gt-host">with Nori</span></span></a></li>
       <li class="gtile"><a href="games/09-morgue-escape/" data-game-link data-title="Morgue Escape"><img src="games/shared/img/flagger.webp" alt="" width="600" height="800" loading="lazy" decoding="async"><span class="gt-body"><span class="gt-title">Morgue Escape</span><span class="gt-host">with Flagger &amp; Leo</span></span></a></li>
       <li class="gtile"><a href="games/10-graveyard-guest-book/" data-game-link data-title="Graveyard Guest Book"><img src="games/shared/img/raven.webp" alt="" width="600" height="800" loading="lazy" decoding="async"><span class="gt-body"><span class="gt-title">Graveyard Guest Book</span><span class="gt-host">with Raven</span></span></a></li>
+    </ul>
+    <h3 class="play-row-h">Meet the Dark Cast</h3>
+    <ul class="gtiles gcast-row">
+      <li class="gtile gcast"><div class="gcard"><img src="games/shared/img/cast-tamsin.webp" alt="Freckled ginger ghost hunter with curly copper hair and green eyes holding a brass lantern" width="600" height="800" loading="lazy" decoding="async"><span class="gt-body"><span class="gt-title">Tamsin Emberlock</span><span class="gt-host">Lantern-lit ghost hunter</span></span></div></li>
+      <li class="gtile gcast"><div class="gcard"><img src="games/shared/img/cast-isolde.webp" alt="Pale lady with a silver-streaked black bob, icy blue eyes and a frosted veil" width="600" height="800" loading="lazy" decoding="async"><span class="gt-body"><span class="gt-title">Lady Isolde Frostmere</span><span class="gt-host">Frozen-chapel mourner</span></span></div></li>
+      <li class="gtile gcast"><div class="gcard"><img src="games/shared/img/cast-lazarus.webp" alt="Black scientist with a fade, goatee and brass goggles in a copper-coiled coat" width="600" height="800" loading="lazy" decoding="async"><span class="gt-body"><span class="gt-title">Dr. Lazarus Thorne</span><span class="gt-host">Crypt-lab reanimator</span></span></div></li>
+      <li class="gtile gcast"><div class="gcard"><img src="games/shared/img/cast-dante.webp" alt="Tan dandy with wavy dark hair and a mustache holding a silver candelabra" width="600" height="800" loading="lazy" decoding="async"><span class="gt-body"><span class="gt-title">Dante Duskhollow</span><span class="gt-host">Candelabra ballroom dandy</span></span></div></li>
+      <li class="gtile gcast"><div class="gcard"><img src="games/shared/img/cast-mothwing.webp" alt="Silver-braided elder with brown skin and a moth-wing lace veil among glowing moths" width="600" height="800" loading="lazy" decoding="async"><span class="gt-body"><span class="gt-title">Madame Mothwing</span><span class="gt-host">Moth-veiled night gardener</span></span></div></li>
     </ul>
     <p class="play-cta"><a class="play-all" href="games/">Enter the game room</a></p>
   </section>
