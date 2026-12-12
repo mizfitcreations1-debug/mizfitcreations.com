@@ -65,7 +65,7 @@
     ctx.fillText(o.cta || 'It\'s free. You have to play this. 💀', W / 2, H - 130);
     ctx.shadowBlur = 0; ctx.fillStyle = '#fff'; ctx.font = 'bold 40px "Special Elite", monospace';
     ctx.fillText(o.foot || 'Play free at mizfitcreations.com', W / 2, H - 70);
-    ctx.fillStyle = 'rgba(242,236,224,.55)'; ctx.font = '22px "Special Elite", monospace'; ctx.fillText('The Lost Toe Tag · Mizfit Creations', W / 2, H - 30);
+    ctx.fillStyle = 'rgba(242,236,224,.55)'; ctx.font = '22px "Special Elite", monospace'; ctx.fillText('The Lost Toe Tag · Mizfit Creationz', W / 2, H - 30);
     // frame
     if (framed()) { ctx.strokeStyle = '#e8c26a'; ctx.lineWidth = 14; ctx.strokeRect(14, 14, W - 28, H - 28); ctx.lineWidth = 3; ctx.strokeRect(38, 38, W - 76, H - 76);
       ctx.font = '54px serif'; ['✦'].forEach(function (s) { ctx.fillStyle = '#e8c26a'; ctx.fillText(s, 52, 92); ctx.fillText(s, W - 52, 92); ctx.fillText(s, 52, H - 40); ctx.fillText(s, W - 52, H - 40); }); }

@@ -1,5 +1,5 @@
 /* =====================================================================
-   Mizfit Creations / The Lost Toe Tag: site config (edit THIS file only)
+   Mizfit Creationz / The Lost Toe Tag: site config (edit THIS file only)
    Everything Elle needs to change lives here. See README-site-v2.md.
    ===================================================================== */
 
