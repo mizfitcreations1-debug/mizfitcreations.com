@@ -24,7 +24,14 @@
    "desc": "Gothic marketing queen. Sultry, witty and always three posts ahead. You turn a candle and a raven into a whole aesthetic and the internet follows.",
    "line": "I don't trend. I set the mood. 🖤",
    "host": "raven",
-   "react": "Me? Oh, gorgeous. We're going to be dangerous together."
+   "react": "Me? Oh, gorgeous. We're going to be dangerous together.",
+   "traits": [
+    "Sultry",
+    "Witty",
+    "Creative",
+    "Magnetic"
+   ],
+   "definition": "The Raven: the gothic marketing queen who turns candlelight, velvet and a well-timed wink into a whole aesthetic. If you match her energy, you are sultry, sharp-tongued and always a step ahead of the crowd, the one who sets the mood instead of chasing it."
   },
   "leo": {
    "title": "Leo",
@@ -33,7 +40,14 @@
    "desc": "Werewolf VP. Cocky, charming and loyal to the bone. You walk in like you own the place and somehow make everyone feel like they do too.",
    "line": "Careful. I bite… but only if you ask nicely. 🐺",
    "host": "leo",
-   "react": "Me! Obviously me. Come here, you gorgeous creature, pack hug."
+   "react": "Me! Obviously me. Come here, you gorgeous creature, pack hug.",
+   "traits": [
+    "Cocky",
+    "Charming",
+    "Loyal",
+    "Bold"
+   ],
+   "definition": "The Leo: the werewolf VP with swagger to spare and a heart that howls for his pack. If you match his energy, you are confident, flirty and fiercely loyal, the one who walks in like you own the place and makes everyone else feel like they belong too."
   },
   "nori": {
    "title": "Nori",
@@ -42,7 +56,14 @@
    "desc": "Vampire boss. Regal, commanding and terrifyingly organized. You run the room, the schedule and eternity, with flawless lipstick.",
    "line": "I don't raise my voice. I raise standards. 🩸",
    "host": "nori",
-   "react": "Naturally. You have the energy of someone who gets things done. Kneel. Kidding. Mostly."
+   "react": "Naturally. You have the energy of someone who gets things done. Kneel. Kidding. Mostly.",
+   "traits": [
+    "Regal",
+    "Commanding",
+    "Organized",
+    "Formidable"
+   ],
+   "definition": "The Nori: the vampire boss who runs the crypt, the schedule and eternity with flawless lipstick. If you match her energy, you are composed, commanding and terrifyingly put together, the one everyone looks to when things need to get done."
   },
   "flagger": {
    "title": "Flagger",
@@ -51,7 +72,14 @@
    "desc": "Mummy and mail manager. Dry, deadpan and secretly the heart of the crew. You know everyone's secrets and you keep every one of them.",
    "line": "I read the mail. I keep the secrets. 📬",
    "host": "flagger",
-   "react": "Me. Good. You're observant. Loyal. I have a desk for you. It's dusty."
+   "react": "Me. Good. You're observant. Loyal. I have a desk for you. It's dusty.",
+   "traits": [
+    "Deadpan",
+    "Observant",
+    "Loyal",
+    "Secretive"
+   ],
+   "definition": "The Flagger: the mummy mail manager who knows every secret in the crypt and keeps every one of them. If you match his energy, you are dry, quietly funny and deeply trustworthy, the steady heart of the crew hiding behind a perfectly unbothered stare."
   }
  },
  "questions": [

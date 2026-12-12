@@ -22,7 +22,14 @@
    "desc": "Elegant, nocturnal and dangerously charming. You've perfected the dramatic entrance and the even more dramatic cape swish.",
    "line": "Fashionably undead. 🧛",
    "host": "nori",
-   "react": "A vampire. Of course. You have excellent taste and, I suspect, excellent bone structure."
+   "react": "A vampire. Of course. You have excellent taste and, I suspect, excellent bone structure.",
+   "traits": [
+    "Elegant",
+    "Nocturnal",
+    "Charming",
+    "Dramatic"
+   ],
+   "definition": "The Vampire: the creature of the night with impeccable taste and a cape that deserves its own entrance. If this is you, you are elegant, nocturnal and dangerously charming, the one who turns every doorway into a grand reveal."
   },
   "werewolf": {
    "title": "The Werewolf",
@@ -31,7 +38,14 @@
    "desc": "Loyal, loud and a little feral when the moon hits right. You love hard, howl harder and absolutely shed on the furniture.",
    "line": "Full moon, full send. 🐺",
    "host": "leo",
-   "react": "WEREWOLF! Pack member! Come here, I'm giving you a very respectful hug."
+   "react": "WEREWOLF! Pack member! Come here, I'm giving you a very respectful hug.",
+   "traits": [
+    "Loyal",
+    "Loud",
+    "Feral",
+    "Passionate"
+   ],
+   "definition": "The Werewolf: the wild heart of the pack who loves hard and howls harder. If this is you, you are loyal, loud and a little feral when the moon is full, the friend who would fight for you and shed all over your couch doing it."
   },
   "mummy": {
    "title": "The Mummy",
@@ -40,7 +54,14 @@
    "desc": "Ancient, composed and wrapped in mystery. You've seen it all, you're unbothered by most of it, and there's always tea ready.",
    "line": "Unwrapped? Never. Unbothered? Always. 🏺",
    "host": "leo",
-   "react": "A mummy! Flagger is going to be insufferably proud. In a quiet way."
+   "react": "A mummy! Flagger is going to be insufferably proud. In a quiet way.",
+   "traits": [
+    "Ancient",
+    "Composed",
+    "Wise",
+    "Unbothered"
+   ],
+   "definition": "The Mummy: the ancient soul wrapped in bandages and quiet mystery. If this is you, you are composed, wise and wonderfully unbothered, the one who has seen it all, survived most of it and always has the kettle on."
   },
   "witch": {
    "title": "The Witch",
@@ -49,7 +70,14 @@
    "desc": "Clever, crafty and always brewing something. You fix problems with herbs, hexes and a perfectly timed side-eye.",
    "line": "Something wicked this way brews. 🧹",
    "host": "misslc",
-   "react": "A witch. Clever. Useful. Brew something green for the Queen of the Damned, would you?"
+   "react": "A witch. Clever. Useful. Brew something green for the Queen of the Damned, would you?",
+   "traits": [
+    "Clever",
+    "Crafty",
+    "Resourceful",
+    "Mischievous"
+   ],
+   "definition": "The Witch: the clever spellcaster who is always brewing something, usually brilliant. If this is you, you are crafty, resourceful and a little mischievous, the one who fixes any problem with herbs, hexes and a perfectly timed side-eye."
   },
   "ghost": {
    "title": "The Ghost",
@@ -58,7 +86,14 @@
    "desc": "Mysterious, elusive and impossible to forget. You float in, say something unsettling and vanish before anyone can respond.",
    "line": "Boo. Did I scare you? Good. 👻",
    "host": "nori",
-   "react": "A ghost. Elusive. Haunting. You'll fit right in with the décor."
+   "react": "A ghost. Elusive. Haunting. You'll fit right in with the décor.",
+   "traits": [
+    "Mysterious",
+    "Elusive",
+    "Unforgettable",
+    "Eerie"
+   ],
+   "definition": "The Ghost: the haunting presence who drifts in, leaves a chill and disappears. If this is you, you are mysterious, elusive and impossible to forget, the one who says something unsettling and vanishes before anyone can answer."
   },
   "swamp": {
    "title": "The Swamp Creature",
@@ -67,7 +102,14 @@
    "desc": "Chill, damp and secretly the sweetest monster in the bog. You'd rather float than fight, but you'll defend your friends with your whole mossy heart.",
    "line": "Bog standard? Never. 🐸",
    "host": "leo",
-   "react": "Swamp Creature! Underrated. Loyal. Smells like adventure. Respect."
+   "react": "Swamp Creature! Underrated. Loyal. Smells like adventure. Respect.",
+   "traits": [
+    "Chill",
+    "Sweet",
+    "Loyal",
+    "Easygoing"
+   ],
+   "definition": "The Swamp Creature: the laid-back legend of the bog with a mossy heart of gold. If this is you, you are chill, easygoing and secretly the sweetest monster around, happiest floating along until a friend needs defending."
   }
  },
  "questions": [

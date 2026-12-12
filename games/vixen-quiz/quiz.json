@@ -22,7 +22,14 @@
    "desc": "You don't chase. You glance, and the whole room rearranges itself. Candles lean toward you. So do people. You're velvet, smoke and one perfectly timed smile.",
    "line": "One look and the candles blush. 🌹",
    "host": "raven",
-   "react": "Oh, I KNEW it. Velvet voice, dangerous smile. Welcome to the club, gorgeous."
+   "react": "Oh, I KNEW it. Velvet voice, dangerous smile. Welcome to the club, gorgeous.",
+   "traits": [
+    "Alluring",
+    "Confident",
+    "Magnetic",
+    "Playful"
+   ],
+   "definition": "The Seductive One: the vixen who never has to chase because the room comes to her. If this is you, you are alluring, confident and effortlessly magnetic, all velvet, smoke and one perfectly timed smile."
   },
   "dangerous": {
    "title": "The Dangerous One",
@@ -31,7 +38,14 @@
    "desc": "Sharp edges, sharper wit. You're the plot twist everyone saw coming and still couldn't stop. People are scared of you in the most flattering way.",
    "line": "Handle with care. Or don't. Your funeral. 🗡️",
    "host": "misslc",
-   "react": "Dangerous. Good. A queen only keeps company with people who could take the throne."
+   "react": "Dangerous. Good. A queen only keeps company with people who could take the throne.",
+   "traits": [
+    "Bold",
+    "Sharp",
+    "Fearless",
+    "Thrilling"
+   ],
+   "definition": "The Dangerous One: the vixen with sharp edges and an even sharper wit. If this is you, you are bold, fearless and thrilling to be around, the plot twist everyone saw coming and still could not stop."
   },
   "untouchable": {
    "title": "The Untouchable One",
@@ -40,16 +54,30 @@
    "desc": "Glass bell jar energy. Admire, don't touch. You're rare, composed and impossibly out of everyone's league, and you know it.",
    "line": "Look, don't touch. I'm a collector's item. 💎",
    "host": "nori",
-   "react": "Untouchable. A woman after my own cold, cold heart."
+   "react": "Untouchable. A woman after my own cold, cold heart.",
+   "traits": [
+    "Rare",
+    "Composed",
+    "Aloof",
+    "Coveted"
+   ],
+   "definition": "The Untouchable One: the vixen who lives by admire, don't touch. If this is you, you are rare, composed and impossibly out of everyone's league, and you carry that knowledge with perfect poise."
   },
   "bewitching": {
    "title": "The Bewitching One",
-   "img": "../shared/img/vixen-bewitching.webp",
-   "alt": "Gothic portrait of Raven in an emerald hooded cloak holding a glowing crystal ball, a raven on her shoulder",
+   "img": "../shared/img/vixen-bewitching-mummy.webp",
+   "alt": "Glamorous gothic portrait of a mummy-queen sorceress in an emerald hooded cloak with elegant linen wraps, gold and emerald jewelry and glowing kohl-lined eyes, holding a glowing crystal ball, a black raven and a golden scarab beside her",
    "desc": "Moonlight, mischief and a crystal ball that's never wrong. You don't seduce people, you enchant them, and they thank you for it.",
    "line": "I didn't cast a spell. You just fell. 🔮",
    "host": "raven",
-   "react": "Bewitching. You had me at the first question and I didn't even notice. Rude. Hot."
+   "react": "Bewitching. You had me at the first question and I didn't even notice. Rude. Hot.",
+   "traits": [
+    "Enchanting",
+    "Mystical",
+    "Mischievous",
+    "Captivating"
+   ],
+   "definition": "The Bewitching One: the vixen who doesn't seduce people, she enchants them. If this is you, you are mystical, mischievous and captivating, moonlight and mischief wrapped in a spell nobody wants broken."
   },
   "chaos": {
    "title": "The Chaos Royal",
@@ -58,16 +86,31 @@
    "desc": "Crooked crown, lit candelabra, zero plans. Every party you attend becomes a legend and at least one curtain catches fire. Everyone adores you anyway.",
    "line": "I don't start drama. I headline it. 👑",
    "host": "raven",
-   "react": "Chaos Royal! Bow down, mortals. And maybe stand back from the curtains."
+   "react": "Chaos Royal! Bow down, mortals. And maybe stand back from the curtains.",
+   "traits": [
+    "Wild",
+    "Unpredictable",
+    "Fun",
+    "Unforgettable"
+   ],
+   "definition": "The Chaos Royal: the vixen who wears a crooked crown and makes every party a legend. If this is you, you are wild, unpredictable and endlessly fun, the one who headlines the drama and still gets adored for it."
   },
   "widow": {
-   "title": "The Black Widow (Playful)",
-   "img": "../shared/img/vixen-widow.webp",
-   "alt": "Gothic portrait of Flagger the mummy in a black lace veiled pillbox hat holding a teacup",
-   "desc": "Tea, lace and a smile that says \"I read your file.\" You're patient, elegant and suspiciously good at inheriting antiques.",
-   "line": "Another cup of tea, darling? 🕷️",
-   "host": "nori",
-   "react": "The Black Widow. Patient, poised, a little lethal. Pour me a cup, would you?"
+   "title": "The Black Widow",
+   "img": "../shared/img/vixen-widow-gremlin.webp",
+   "alt": "Glamorous gothic portrait of a gorgeous mossy green-grey gremlin woman with big pointed ears and glowing amber eyes, dressed as the Black Widow in black lace with a sheer black veil, a jeweled spider brooch and a red rose",
+   "desc": "Mossy green glamour, black lace, red lips and a sly grin that says \"I already know your secrets.\" You're patient, elegant and devastatingly good at getting exactly what you want.",
+   "line": "Careful, darling. I look good in black lace and bad news. 🕷️",
+   "host": "raven",
+   "react": "The Black Widow. Seductive, cunning, a little wicked. Honestly? Iconic. Welcome to the web, gorgeous.",
+   "traits": [
+    "Seductive",
+    "Cunning",
+    "Patient",
+    "Deadly",
+    "Elegant"
+   ],
+   "definition": "The Black Widow: seductive, cunning, a little evil, and gorgeous doing it. She is patient and elegant, spins her web slowly and always gets what she wants, and she looks devastating in black lace while she does it."
   }
  },
  "questions": [

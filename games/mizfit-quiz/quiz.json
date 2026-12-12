@@ -22,7 +22,14 @@
    "desc": "You get to the bottom of things, literally. Practical, steady and weirdly calming at 2 A.M., you're the friend who shows up with a shovel and doesn't ask questions.",
    "line": "I dig you. Literally. ⛏️",
    "host": "flagger",
-   "react": "Grave Digger. Hard worker. Doesn't ask questions. You're my kind of person."
+   "react": "Grave Digger. Hard worker. Doesn't ask questions. You're my kind of person.",
+   "traits": [
+    "Practical",
+    "Steady",
+    "Loyal",
+    "Dependable"
+   ],
+   "definition": "The Grave Digger: the reliable soul who gets to the bottom of things, literally and otherwise. If this is you, you are grounded, hardworking and weirdly calming when the clock strikes 2 A.M., the friend who shows up with a shovel and never asks questions."
   },
   "collector": {
    "title": "The Collector of Weird",
@@ -31,7 +38,14 @@
    "desc": "Teeth, keys, glass eyes, cursed spoons: if it's strange, it's yours. Your home is a museum and every object has a story you will absolutely tell.",
    "line": "Don't touch that. It's still deciding if it likes you. 🫙",
    "host": "flagger",
-   "react": "Collector of Weird. I've seen your package history. It checks out."
+   "react": "Collector of Weird. I've seen your package history. It checks out.",
+   "traits": [
+    "Curious",
+    "Eccentric",
+    "Storyteller",
+    "Obsessive"
+   ],
+   "definition": "The Collector of Weird: the connoisseur of oddities who sees treasure where others see junk. If this is you, you are curious, delightfully eccentric and full of stories, and every strange little object you own has a past you will absolutely share."
   },
   "philosopher": {
    "title": "The Midnight Philosopher",
@@ -40,7 +54,14 @@
    "desc": "You ask the questions that keep the moon up at night. Deep, curious and a little haunting, you'd debate a ghost about the afterlife and win.",
    "line": "If a skull falls in a crypt, does it make a sound? 🌙",
    "host": "leo",
-   "react": "Midnight Philosopher. Deep AND mysterious? Okay, show-off. I'm into it."
+   "react": "Midnight Philosopher. Deep AND mysterious? Okay, show-off. I'm into it.",
+   "traits": [
+    "Deep",
+    "Curious",
+    "Haunting",
+    "Thoughtful"
+   ],
+   "definition": "The Midnight Philosopher: the thinker who asks the questions that keep the moon up at night. If this is you, you are deep, curious and a little haunting, the one who would debate a ghost about the afterlife and politely win."
   },
   "goblin": {
    "title": "The Chaos Goblin",
@@ -49,7 +70,14 @@
    "desc": "Pure, joyful mayhem. You bring confetti to funerals and somehow it helps. Rules are suggestions and suggestions are snacks.",
    "line": "I'm not a problem. I'm a whole event. 🪳",
    "host": "leo",
-   "react": "CHAOS GOBLIN! Best result in the quiz. Don't tell Flagger I said that. He knows."
+   "react": "CHAOS GOBLIN! Best result in the quiz. Don't tell Flagger I said that. He knows.",
+   "traits": [
+    "Mischievous",
+    "Joyful",
+    "Unruly",
+    "Infectious"
+   ],
+   "definition": "The Chaos Goblin: pure, joyful mayhem in party-hat form. If this is you, you are mischievous, loud with laughter and impossible to ignore, the one who brings confetti to a funeral and somehow makes everyone feel better."
   },
   "outcast": {
    "title": "The Velvet Outcast",
@@ -58,7 +86,14 @@
    "desc": "Cool, quiet and impossible to define. You don't fit in because you were built to stand out, preferably in a long velvet coat.",
    "line": "Never fit in. Never wanted to. 🖤",
    "host": "misslc",
-   "react": "Velvet Outcast. Quiet. Mysterious. Excellent cloak. The dead approve."
+   "react": "Velvet Outcast. Quiet. Mysterious. Excellent cloak. The dead approve.",
+   "traits": [
+    "Cool",
+    "Quiet",
+    "Independent",
+    "Mysterious"
+   ],
+   "definition": "The Velvet Outcast: the one who never fit in and never wanted to. If this is you, you are cool, quiet and impossible to define, built to stand out from the crowd, preferably wrapped in a long velvet coat."
   },
   "romantic": {
    "title": "The Haunted Romantic",
@@ -67,7 +102,14 @@
    "desc": "You love like a ghost haunts: forever, dramatically and with excellent candlelight. Love letters, old songs and long stares out rainy windows.",
    "line": "Loved deeply. Haunting accordingly. 🥀",
    "host": "leo",
-   "react": "Haunted Romantic. Heart on your sleeve, ghost in your hallway. That's hot, honestly."
+   "react": "Haunted Romantic. Heart on your sleeve, ghost in your hallway. That's hot, honestly.",
+   "traits": [
+    "Passionate",
+    "Dramatic",
+    "Dreamy",
+    "Devoted"
+   ],
+   "definition": "The Haunted Romantic: the soul who loves like a ghost haunts, forever and with flair. If this is you, you are passionate, dramatic and devoted, happiest with love letters, old songs, candlelight and long stares out rainy windows."
   }
  },
  "questions": [

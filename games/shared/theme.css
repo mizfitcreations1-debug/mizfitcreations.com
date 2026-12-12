@@ -128,3 +128,8 @@ canvas{max-width:100%;height:auto;display:block}
 .thisor .choice{justify-content:center;text-align:center;min-height:96px;font-size:1.1rem}
 footer.site{padding-bottom:5.5rem}
 [hidden]{display:none!important}
+/* Result definition block (trait words + what it means) */
+.result-traits{font-family:var(--font-head);font-size:1.35rem;letter-spacing:.06em;color:var(--gold);text-shadow:0 0 10px rgba(232,194,106,.35);margin:.4rem 0 .5rem}
+.result-definition{max-width:34rem;margin:.6rem auto .8rem;padding:.7rem .9rem;border:1px solid rgba(255,42,42,.55);border-radius:var(--radius);background:rgba(30,0,0,.45);box-shadow:0 0 18px rgba(255,0,0,.18);text-align:left}
+.result-definition p{margin:.15rem 0}
+.result-definition-label{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#ff8a8a;text-align:center}

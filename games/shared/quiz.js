@@ -116,6 +116,11 @@
         var h = el('h2', { id: 'res-h', tabindex: '-1', text: R.title });
         res.appendChild(h); res.appendChild(art);
         res.appendChild(el('p', { text: R.desc }));
+        // Definition block: trait words + "what it means" write-up (optional per result).
+        if (R.traits && R.traits.length) res.appendChild(el('p', { class: 'result-traits', text: (Array.isArray(R.traits) ? R.traits : [R.traits]).join(' · ') }));
+        if (R.definition) res.appendChild(el('div', { class: 'result-definition' }, [
+          el('p', { class: 'result-definition-label', text: 'What it means' }),
+          el('p', { text: R.definition })]));
         res.appendChild(el('p', { class: 'neon', text: R.line }));
         var extras = [];
         if (fate) extras.push('🃏 Fate card: ' + fate.name + '. ' + fate.up);
