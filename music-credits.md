@@ -1,6 +1,6 @@
-# Music credits: The Lost Toe Tag / Mizfit Creations
+# Music credits: The Lost Toe Tag / Mizfit Creationz
 
-All six tracks in the site's music player are **original works** created for Mizfit Creations.
+All six tracks in the site's music player are **original works** created for Mizfit Creationz.
 They are not audio files. Each one is generated live in the visitor's browser with the
 Web Audio API (oscillator drones, filtered noise, random plucked notes and a synthetic reverb),
 in `games/shared/music.js`.
@@ -22,5 +22,5 @@ Player behavior: off by default, never autoplays. It remembers play/pause, track
 on the visitor's device (localStorage key `lostcrew:music`). If music was on during an earlier
 visit, it resumes only after the visitor's next tap or key press.
 
-© 2026 Mizfit Creations. If you later swap in recorded tracks, list each title, artist,
+© 2026 Mizfit Creationz. If you later swap in recorded tracks, list each title, artist,
 license (CC0 or CC-BY only) and source URL here, and credit CC-BY artists on the site.
