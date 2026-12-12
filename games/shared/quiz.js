@@ -11,7 +11,7 @@
     function hostFor(step) { return step.host || (Q.cast ? Q.cast[i % Q.cast.length] : host); }
     function donateSpot() {
       // Donate to the Dream button (PayPal payment link), bright yellow highlight.
-      return el('div', { class: 'donate-spot' }, [el('a', { class: 'donate-hl', href: 'https://www.paypal.com/ncp/payment/PLB-SWK7XH8TLME8', target: '_blank', rel: 'noopener', text: 'Donate to the Dream' })]);
+      return el('div', { class: 'donate-spot' }, [el('p', { class: 'donate-dream-line', style: "display:block;margin:0 auto 12px;max-width:520px;padding:0 12px;text-align:center;font-family:'Special Elite',monospace;font-size:15px;line-height:1.5;letter-spacing:.02em;color:#f2e6e6;text-shadow:0 0 6px rgba(0,0,0,.8)", text: 'As long as I dream, please help me donate to my brand. Just share the link. Please, all donations count.' }), el('a', { class: 'donate-hl', href: 'https://www.paypal.com/ncp/payment/PLB-SWK7XH8TLME8', target: '_blank', rel: 'noopener', text: 'Donate to the Dream' })]);
     }
     function intro() {
       app.innerHTML = '';
