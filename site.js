@@ -30,10 +30,14 @@
       EVENTS.filter(function (e) { return e.category === c.id; }).forEach(function (e) {
         var li = el("li");
         li.appendChild(el("span", "ev-title", e.title));
-        li.appendChild(el("span", "ev-date", fmtDate(e.date)));
-        li.appendChild(el("span", "ev-status", e.status || "TBD"));
-        if (c.id === "metal") {
-          var t = el("a", "ticket", "Tickets on Ticketmaster");
+        li.appendChild(el("span", "ev-date", fmtDate(e.date) + (e.endDate ? " – " + fmtDate(e.endDate) : "")));
+        if (e.venue || e.city) {
+          li.appendChild(el("span", "ev-date", [e.venue, e.city].filter(Boolean).join(", ")));
+        } else {
+          li.appendChild(el("span", "ev-status", e.status || "TBD"));
+        }
+        if (c.id === "metal" || (e.ticketUrl && isHttp(e.ticketUrl))) {
+          var t = el("a", "ticket", c.id === "metal" ? "Tickets on Ticketmaster" : "Get Tickets");
           t.href = e.ticketUrl || TICKETMASTER_URL;
           t.target = "_blank"; t.rel = "noopener noreferrer";
           li.appendChild(t);
