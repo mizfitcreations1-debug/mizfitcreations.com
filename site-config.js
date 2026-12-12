@@ -15,15 +15,14 @@ const COUNTDOWN = {
 };
 
 /* 5) EVENTS: drop Elle's dates in here.
-      category: "haunted" | "oddity" | "metal" | "tour"
+      category: "haunted" | "oddity" | "metal"
       date: null while TBD, otherwise an ISO date like "2027-03-14" (shown as-is, formatted).
       status: "TBD" or "To be announced" (shown on the entry).
       ticketUrl: only used for category "metal" (button "Tickets on Ticketmaster"). */
 const EVENT_CATEGORIES = [
   { id: "haunted", title: "Haunted House Openings", blurb: "Doors creak open. Screams optional." },
   { id: "oddity",  title: "Oddity Shows",           blurb: "Bones, bugs and curiosities, up close." },
-  { id: "metal",   title: "Metal Band Concerts",    blurb: "Loud, dark and worth the earplugs." },
-  { id: "tour",    title: "The Lost Toe Tag Tour Dates", blurb: "Catch the Lost Toe Tag on the road." }
+  { id: "metal",   title: "Metal Band Concerts",    blurb: "Loud, dark and worth the earplugs." }
 ];
 
 const EVENTS = [
@@ -32,7 +31,5 @@ const EVENTS = [
   { category: "oddity",  title: "Oddity show",                 date: null, status: "TBD" },
   { category: "oddity",  title: "Oddity show",                 date: null, status: "To be announced" },
   { category: "metal",   title: "Metal band concert",          date: null, status: "TBD", ticketUrl: TICKETMASTER_URL },
-  { category: "metal",   title: "Metal band concert",          date: null, status: "To be announced", ticketUrl: TICKETMASTER_URL },
-  { category: "tour",    title: "Lost Toe Tag tour stop",      date: null, status: "TBD" },
-  { category: "tour",    title: "Lost Toe Tag tour stop",      date: null, status: "To be announced" }
+  { category: "metal",   title: "Metal band concert",          date: null, status: "To be announced", ticketUrl: TICKETMASTER_URL }
 ];
