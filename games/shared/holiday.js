@@ -1,5 +1,5 @@
 /* =====================================================================
-   The Lost Toe Tag by Mizfit Creationz: seasonal "Happy Holidays" touch.
+   The Lost Toe Tag by Mizfit Creations: seasonal "Happy Holidays" touch.
    ONE config spot: HOLIDAY below (season window, copy, particles).
 
    Season: Dec 1 through Jan 6 (visitor's local date), every year.
