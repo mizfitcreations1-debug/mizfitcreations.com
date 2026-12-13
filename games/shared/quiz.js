@@ -9,9 +9,6 @@
     var host = Q.host;
     var scores, fate, number, i, steps;
     function hostFor(step) { return step.host || (Q.cast ? Q.cast[i % Q.cast.length] : host); }
-    function donateSpot() {
-      return el('div', { class: 'donate-spot' }, [el('p', { class: 'donate-dream-line', style: "display:block;margin:0 auto 12px;max-width:520px;padding:0 12px;text-align:center;font-family:'Special Elite',monospace;font-size:15px;line-height:1.5;letter-spacing:.02em;color:#f2e6e6;text-shadow:0 0 6px rgba(0,0,0,.8)", text: 'As long as I dream, please help me donate to my brand. Just share the link. Please, all donations count.' })]);
-    }
     function intro() {
       app.innerHTML = '';
       scores = {}; Object.keys(Q.results).forEach(function (k) { scores[k] = 0; }); fate = null; number = null; i = 0;
@@ -23,7 +20,6 @@
         el('div', { class: 'row' }, [el('button', { type: 'button', id: 'start', text: Q.startLabel || 'Start the quiz', on: { click: next } })])
       ]);
       app.appendChild(card);
-      app.appendChild(donateSpot());
       dlg.line(host, 'intro').then(function () { return global.LostCrewStory.callback(dlg, [Q.choice && Q.choice.id]); });
     }
     function progress() {
@@ -130,7 +126,6 @@
         if (fate) extras.push('🃏 Fate card: ' + fate.name + '. ' + fate.up);
         if (number) extras.push('🔢 Your number: ' + number.num + '. ' + number.meaning);
         extras.forEach(function (x) { res.appendChild(el('p', { class: 'muted', text: x })); });
-        res.appendChild(donateSpot());
         C.focus(h);
         return dlg.say(R.host || host, R.react || ('Called it. ' + R.title + '.')).then(function () {
           return global.LostCrewStory.finish(app, {
