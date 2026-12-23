@@ -78,11 +78,11 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #fff;
   <section class="panel" id="gate" aria-labelledby="gate-title">
     <h2 id="gate-title">Sign Up to Unlock the Wheel</h2>
     <!--
-      SIGN-UP ENDPOINT: not connected yet (notify.html and vip.html forms are also placeholders).
-      To send sign-ups to a form service (e.g. Formspree), set data-endpoint on the form below
-      to that URL. Until then, sign-ups are saved in the visitor's browser (localStorage).
+      SIGN-UP ENDPOINT: connected to FormSubmit (https://formsubmit.co/ajax/mizfitcreations1@gmail.com).
+      Each new sign-up (name + email) is emailed to mizfitcreations1@gmail.com in the background.
+      Sign-ups are also saved in the visitor's browser (localStorage).
     -->
-    <form class="form-box signup" id="spin-signup" data-endpoint="" novalidate>
+    <form class="form-box signup" id="spin-signup" data-endpoint="https://formsubmit.co/ajax/mizfitcreations1@gmail.com" novalidate>
       <label for="su-name">Your name</label>
       <input id="su-name" name="name" type="text" placeholder="Name" autocomplete="name" required maxlength="60">
       <label for="su-email">Email address</label>
@@ -201,7 +201,8 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #fff;
     var rec = { name: name, email: email, source: 'spin.html', signedUpAt: new Date().toISOString() };
     if (endpoint) {
       try {
-        fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(rec) }).catch(function () {});
+        // Background delivery: never blocks unlocking the wheel (fire-and-forget).
+        fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, keepalive: true, body: JSON.stringify({ name: name, email: email, source: 'Daily Spin & Win (mizfitcreations.com/spin.html)', _subject: 'New Spin & Win Sign-Up \u2014 Mizfit Creationz', _captcha: 'false', _template: 'table' }) }).catch(function () {});
       } catch (x) {}
     }
     var list = load(LIST_KEY, []); if (!Array.isArray(list)) list = [];
