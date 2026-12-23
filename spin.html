@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daily Spin &amp; Win | Mizfit Coins | The Lost Toe Tag by Mizfit Creationz</title>
+<meta name="description" content="Sign up and spin the Daily Spin &amp; Win wheel for Mizfit Coins at The Lost Toe Tag by Mizfit Creationz. One spin every day.">
+<link rel="canonical" href="https://mizfitcreations.com/spin.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Lost Toe Tag by Mizfit Creationz">
+<meta property="og:title" content="Daily Spin &amp; Win: Mizfit Coins">
+<meta property="og:description" content="Sign up, spin once a day, and stack Mizfit Coins toward future Mizfit Creationz perks and early-access drops.">
+<meta property="og:url" content="https://mizfitcreations.com/spin.html">
+<meta property="og:image" content="https://mizfitcreations.com/img/og-card.jpg">
+<meta name="theme-color" content="#000000">
+<style>
+@font-face{font-family:'UnifrakturMaguntia';src:url('fonts/UnifrakturMaguntia-Regular.woff') format('woff');font-display:swap}
+@font-face{font-family:'Monoton';src:url('fonts/Monoton-Regular.woff') format('woff');font-display:swap}
+@font-face{font-family:'Special Elite';src:url('fonts/SpecialElite-Regular.woff') format('woff');font-display:swap}
+@font-face{font-family:'Pirata One';src:url('fonts/PirataOne-Regular.woff') format('woff');font-display:swap}
+*{box-sizing:border-box}
+html,body{margin:0;background:#000}
+body{min-height:100vh;color:#f2f2f2;font-family:'Special Elite',monospace;text-align:center;
+  background:radial-gradient(ellipse 70% 45% at 50% 20%, rgba(120,0,0,.32) 0%, rgba(60,0,0,.12) 45%, rgba(0,0,0,0) 75%),#000;
+  padding:26px 16px 90px}
+a{color:#ffb3b3}
+.wrap{max-width:760px;margin:0 auto}
+.pre{letter-spacing:.3em;text-transform:uppercase;color:#d4af37;font-size:13px;margin:0 0 6px}
+h1{font-family:'UnifrakturMaguntia',serif;font-size:clamp(40px,9vw,72px);margin:0;color:#ff1a1a;text-shadow:0 0 10px #7a0007,0 0 26px #4a0004;line-height:1.1}
+.by{font-family:'Pirata One',serif;color:#d4af37;font-size:clamp(18px,3vw,24px);margin:6px 0 4px;letter-spacing:.08em}
+.sub{margin:10px auto 20px;max-width:560px;line-height:1.55;font-size:16px;color:#f2e6e6}
+.panel{border:2px solid #8a0a12;border-radius:12px;outline:1px solid rgba(212,175,55,.55);outline-offset:4px;
+  background:linear-gradient(180deg,#120608,#070304);box-shadow:0 0 30px rgba(196,0,26,.35),inset 0 0 40px rgba(0,0,0,.8);
+  padding:22px 18px 26px;margin:0 auto 26px}
+.panel h2{font-family:'Pirata One',serif;color:#d4af37;font-size:clamp(24px,4.5vw,32px);margin:0 0 14px;letter-spacing:.06em;font-weight:normal}
+label{display:block;text-align:left;color:#ff5a5a;letter-spacing:.22em;text-transform:uppercase;font-size:14px;margin:12px 0 8px;text-shadow:0 0 8px #ff0000}
+input[type=text],input[type=email]{display:block;width:100%;background:#0a0a0a;border:2px solid #ff1a1a;border-radius:6px;color:#fff;font-family:'Special Elite',monospace;font-size:16px;padding:13px}
+input::placeholder{color:#888}
+input:focus{outline:none;box-shadow:0 0 14px #ff0000,0 0 28px #ff0000,inset 0 0 10px rgba(255,0,0,.5)}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn{display:inline-block;background:#ff1a1a;border:2px solid #ff4d4d;border-radius:6px;color:#fff;font-family:'Special Elite',monospace;font-size:17px;letter-spacing:.2em;text-transform:uppercase;padding:13px 26px;cursor:pointer;margin-top:18px;text-decoration:none}
+.btn:hover{background:#000;color:#ff2a2a;text-shadow:0 0 8px #ff0000}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.gold{background:#1a1206;border-color:#d4af37;color:#f3d77a;box-shadow:0 0 16px rgba(212,175,55,.45)}
+.btn.gold:hover{background:#d4af37;color:#000;text-shadow:none}
+.err{color:#ff8088;min-height:1.2em;margin:10px 0 0;font-size:14px}
+.note{color:#b9a9a9;font-size:13px;line-height:1.5;margin:14px 0 0}
+.form-box{max-width:520px;margin:0 auto}
+.wheel-area{position:relative;width:min(88vw,420px);margin:8px auto 6px;aspect-ratio:1/1}
+.wheel-area.locked::after{content:"\1F512  Sign up above to unlock";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  background:rgba(0,0,0,.62);border-radius:50%;color:#f3d77a;font-size:clamp(15px,3.5vw,20px);letter-spacing:.08em;text-shadow:0 0 8px #000}
+#wheel{width:100%;height:100%;display:block;transition:transform 5.2s cubic-bezier(.12,.72,.08,1);filter:drop-shadow(0 0 18px rgba(212,175,55,.35))}
+.pointer{position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:16px solid transparent;border-right:16px solid transparent;border-top:34px solid #d4af37;filter:drop-shadow(0 0 6px #ff1a1a);z-index:3}
+.stats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px auto 4px}
+.stat{flex:1 1 140px;max-width:210px;border:1px solid #8a0a12;border-radius:8px;padding:10px 8px;background:#0b0405}
+.stat b{display:block;font-family:'Pirata One',serif;font-weight:normal;color:#d4af37;font-size:30px;line-height:1.1}
+.stat span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#ff8a8a}
+.hello{color:#f3d77a;margin:0 0 4px;font-size:16px}
+.result{min-height:1.6em;font-size:clamp(17px,3.5vw,22px);color:#ffd9d9;margin:14px 0 0;text-shadow:0 0 8px #7a0007}
+.countdown{color:#f3d77a;font-size:18px;letter-spacing:.1em;margin:6px 0 0}
+.perks{max-width:560px;margin:14px auto 0;line-height:1.55;color:#f2e6e6;font-size:15px}
+.donate-wrap{margin:26px auto 0}
+.donate-dream-line{display:block;margin:0 auto 12px;max-width:520px;padding:0 12px;text-align:center;font-size:15px;line-height:1.5;color:#f2e6e6;text-shadow:0 0 6px rgba(0,0,0,.8)}
+.back{display:inline-block;margin-top:26px;letter-spacing:.2em;text-transform:uppercase;font-size:14px}
+.foot{margin-top:18px;color:#a08f8f;font-size:13px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){#wheel{transition-duration:1.2s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="pre">The Lost Toe Tag by Mizfit Creationz</p>
+  <h1>Daily Spin &amp; Win</h1>
+  <p class="by">Mizfit Coins</p>
+  <p class="sub">Sign up once, then spin the wheel every day to win Mizfit Coins. Creep on over. We're dying to meet you. &#129293;</p>
+
+  <!-- SIGN-UP GATE -->
+  <section class="panel" id="gate" aria-labelledby="gate-title">
+    <h2 id="gate-title">Sign Up to Unlock the Wheel</h2>
+    <!--
+      SIGN-UP ENDPOINT: not connected yet (notify.html and vip.html forms are also placeholders).
+      To send sign-ups to a form service (e.g. Formspree), set data-endpoint on the form below
+      to that URL. Until then, sign-ups are saved in the visitor's browser (localStorage).
+    -->
+    <form class="form-box signup" id="spin-signup" data-endpoint="" novalidate>
+      <label for="su-name">Your name</label>
+      <input id="su-name" name="name" type="text" placeholder="Name" autocomplete="name" required maxlength="60">
+      <label for="su-email">Email address</label>
+      <input id="su-email" name="email" type="email" placeholder="your@email.com" autocomplete="email" inputmode="email" required maxlength="120">
+      <p class="err" id="su-err" role="alert"></p>
+      <button class="btn" type="submit">Sign Up &amp; Unlock</button>
+      <p class="note">We'll only use your email for The Lost Toe Tag and Mizfit Creationz updates. Your Mizfit Coins are saved on this device.</p>
+    </form>
+  </section>
+
+  <!-- WHEEL -->
+  <section class="panel" id="wheel-panel" aria-labelledby="wheel-title">
+    <h2 id="wheel-title">Spin for Mizfit Coins</h2>
+    <p class="hello" id="hello" hidden></p>
+    <div class="wheel-area locked" id="wheel-area">
+      <div class="pointer" aria-hidden="true"></div>
+      <svg id="wheel" viewBox="0 0 400 400" role="img" aria-label="Prize wheel with eight Mizfit Coins prizes"></svg>
+    </div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="st-coins">0</b><span>Mizfit Coins</span></div>
+      <div class="stat"><b id="st-streak">0</b><span>Day Streak</span></div>
+    </div>
+    <button class="btn gold" id="spin-btn" type="button" disabled>Spin the Wheel</button>
+    <p class="result" id="result" role="status" aria-live="polite"></p>
+    <p class="countdown" id="countdown" hidden></p>
+    <p class="perks">One spin per day. Come back tomorrow for another turn. Mizfit Coins stack toward future Mizfit Creationz perks and early-access drops.</p>
+    <div class="donate-wrap">
+      <p class="donate-dream-line">Help me achieve my dream. Just share the link. Please, all donations count.</p>
+      <a class="btn" href="https://buy.stripe.com/7sY00c5wsem6a8r5H92B200" target="_blank" rel="noopener">Donate to the Dream</a>
+    </div>
+  </section>
+
+  <a class="back" href="index.html">Back to the Morgue Doors</a>
+  <p class="note">For entertainment only. Mizfit Coins have no cash value.</p>
+  <div class="foot">&copy; 2026 Mizfit Creationz</div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var KEY = 'mizfitSpinUser_v1';
+  var LIST_KEY = 'mizfitSpinSignups_v1';
+  var PRIZES = [10, 25, 50, 75, 100, 150, 250, 500];
+  var N = PRIZES.length, SEG = 360 / N;
+  var FILL = ['#1a0406', '#5c0009'];
+
+  var $ = function (id) { return document.getElementById(id); };
+  var wheel = $('wheel'), area = $('wheel-area'), btn = $('spin-btn'), gate = $('gate');
+  var form = $('spin-signup'), err = $('su-err'), hello = $('hello');
+  var result = $('result'), countdown = $('countdown');
+
+  function load(k, d) { try { var v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } }
+  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function dayKey(d) { d = d || new Date(); var m = d.getMonth() + 1, day = d.getDate(); return d.getFullYear() + '-' + (m < 10 ? '0' : '') + m + '-' + (day < 10 ? '0' : '') + day; }
+  function yesterdayKey() { var d = new Date(); d.setDate(d.getDate() - 1); return dayKey(d); }
+
+  /* Draw wheel */
+  function polar(r, deg) { var a = (deg - 90) * Math.PI / 180; return [200 + r * Math.cos(a), 200 + r * Math.sin(a)]; }
+  (function draw() {
+    var s = '';
+    s += '<circle cx="200" cy="200" r="196" fill="#0b0405" stroke="#d4af37" stroke-width="7"/>';
+    for (var i = 0; i < N; i++) {
+      var a0 = i * SEG, a1 = a0 + SEG, p0 = polar(188, a0), p1 = polar(188, a1);
+      s += '<path d="M200,200 L' + p0[0].toFixed(2) + ',' + p0[1].toFixed(2) + ' A188,188 0 0,1 ' + p1[0].toFixed(2) + ',' + p1[1].toFixed(2) + ' Z" fill="' + (i === N - 1 ? '#7a0007' : FILL[i % 2]) + '" stroke="#d4af37" stroke-width="2"/>';
+      var mid = a0 + SEG / 2;
+      s += '<g transform="rotate(' + mid + ' 200 200)"><text x="200" y="78" text-anchor="middle" fill="#f3d77a" font-family="Pirata One, serif" font-size="38">' + PRIZES[i] + '</text>' +
+           '<text x="200" y="100" text-anchor="middle" fill="#ffb3b3" font-family="Special Elite, monospace" font-size="12" letter-spacing="2">COINS</text></g>';
+    }
+    s += '<circle cx="200" cy="200" r="40" fill="#0b0405" stroke="#d4af37" stroke-width="4"/>';
+    s += '<text x="200" y="206" text-anchor="middle" fill="#ff1a1a" font-family="UnifrakturMaguntia, serif" font-size="24">MC</text>';
+    wheel.innerHTML = s;
+  })();
+
+  var user = load(KEY, null);
+  var rotation = 0, spinning = false, cdTimer = null;
+
+  function renderStats() {
+    $('st-coins').textContent = user ? (user.coins || 0) : 0;
+    $('st-streak').textContent = user ? (user.streak || 0) : 0;
+  }
+  function stopCountdown() { if (cdTimer) { clearInterval(cdTimer); cdTimer = null; } }
+  function tickCountdown() {
+    var now = new Date(), next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0);
+    var s = Math.max(0, Math.floor((next - now) / 1000));
+    if (s === 0) { stopCountdown(); refresh(); return; }
+    var h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), sec = s % 60;
+    function p(x) { return (x < 10 ? '0' : '') + x; }
+    countdown.textContent = 'Next spin unlocks in ' + p(h) + ':' + p(m) + ':' + p(sec);
+  }
+  function refresh() {
+    renderStats();
+    stopCountdown();
+    if (!user) {
+      gate.hidden = false; area.classList.add('locked'); btn.disabled = true;
+      hello.hidden = true; countdown.hidden = true; return;
+    }
+    gate.hidden = true; area.classList.remove('locked');
+    hello.hidden = false;
+    hello.textContent = 'Welcome, ' + user.name + ' (' + user.email + '). You\u2019re signed up!';
+    if (user.lastSpin === dayKey()) {
+      btn.disabled = true; btn.textContent = 'Come Back Tomorrow';
+      if (!result.textContent) result.textContent = user.lastPrize ? 'Today you won ' + user.lastPrize + ' Mizfit Coins.' : 'You already spun today.';
+      countdown.hidden = false; tickCountdown(); cdTimer = setInterval(tickCountdown, 1000);
+    } else {
+      btn.disabled = false; btn.textContent = 'Spin the Wheel'; countdown.hidden = true;
+    }
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = $('su-name').value.trim(), email = $('su-email').value.trim();
+    if (!name) { err.textContent = 'Please enter your name.'; $('su-name').focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { err.textContent = 'Please enter a valid email address.'; $('su-email').focus(); return; }
+    err.textContent = '';
+    var endpoint = form.getAttribute('data-endpoint');
+    var rec = { name: name, email: email, source: 'spin.html', signedUpAt: new Date().toISOString() };
+    if (endpoint) {
+      try {
+        fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(rec) }).catch(function () {});
+      } catch (x) {}
+    }
+    var list = load(LIST_KEY, []); if (!Array.isArray(list)) list = [];
+    list.push(rec); save(LIST_KEY, list);
+    user = { name: name, email: email, coins: 0, streak: 0, lastSpin: null, lastPrize: null, signedUpAt: rec.signedUpAt };
+    save(KEY, user);
+    result.textContent = '';
+    refresh();
+    btn.focus();
+  });
+
+  btn.addEventListener('click', function () {
+    if (!user || spinning || user.lastSpin === dayKey()) return;
+    spinning = true; btn.disabled = true; btn.textContent = 'Spinning...'; result.textContent = '';
+    var idx = Math.floor(Math.random() * N);
+    var jitter = (Math.random() - 0.5) * (SEG * 0.6);
+    var target = 360 - (idx * SEG + SEG / 2) + jitter; // bring wedge idx centre under top pointer
+    var current = rotation % 360;
+    rotation += 6 * 360 + ((target - current + 360) % 360);
+    wheel.style.transform = 'rotate(' + rotation + 'deg)';
+    var done = false;
+    function finish() {
+      if (done) return; done = true;
+      var prize = PRIZES[idx];
+      user.streak = (user.lastSpin === yesterdayKey()) ? (user.streak || 0) + 1 : 1;
+      user.coins = (user.coins || 0) + prize;
+      user.lastSpin = dayKey(); user.lastPrize = prize;
+      save(KEY, user);
+      spinning = false;
+      result.textContent = 'You won ' + prize + ' Mizfit Coins! Total: ' + user.coins + '.';
+      refresh();
+    }
+    wheel.addEventListener('transitionend', finish, { once: true });
+    setTimeout(finish, 6000);
+  });
+
+  refresh();
+})();
+</script>
+</body>
+</html>
