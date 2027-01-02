@@ -175,7 +175,26 @@ a.donate-hl:focus-visible{outline:3px solid #fff!important;outline-offset:5px}
     <p class="ornament" aria-hidden="true">&#10086; &#10022; &#10086;</p>
     <h2 class="panel-title" id="join-h">Join the VIP List</h2>
 
-    <form class="signup" id="vip-form" action="mailto:mizfitcreations1@gmail.com" method="post" enctype="text/plain" novalidate>
+    <form class="signup" id="vip-form" action="https://formsubmit.co/mizfitcreations1@gmail.com" method="POST" novalidate>
+      <input type="hidden" name="_subject" value="New VIP signup — The Lost Toe Tag">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://mizfitcreations.com/vip.html?joined=1">
+      <input type="hidden" name="_autoresponse" value="Thank you for joining The Lost Toe Tag VIP! 🖤
+
+Welcome to the velvet rope — you're in, and we'll remember you.
+
+As a VIP member you get:
+• 15% VIP discount on eligible store offers announced to VIP members (including holiday-season and VIP sales)
+• First to hear about sales, new items and events
+• Members-only surprises, including VIP spin and coins surprises announced from time to time
+
+Come see what we got in store: https://mizfitcreations.com/store.html
+Creep on over, we're dying to meet you.
+
+— Miss LC, Mizfit Creations / The Lost Toe Tag
+
+Don't want VIP emails anymore? Just reply to this email or email mizfitcreations1@gmail.com and ask to unsubscribe — that ends your VIP membership, no hard feelings.">
       <div class="field">
         <label class="lbl" for="vip-name">Name <span class="opt">(optional)</span></label>
         <input id="vip-name" type="text" name="name" placeholder="What should we call you?" autocomplete="name" maxlength="80">
@@ -186,23 +205,23 @@ a.donate-hl:focus-visible{outline:3px solid #fff!important;outline-offset:5px}
         <p class="err" id="vip-email-err" role="alert">Please enter a valid email address, so the invitation can find you.</p>
       </div>
       <div class="agree">
-        <input id="vip-agree" type="checkbox" name="agree_terms" value="yes" required aria-describedby="vip-agree-err">
+        <input id="vip-agree" type="checkbox" name="agreed_to_vip_terms" value="yes" required aria-describedby="vip-agree-err">
         <label for="vip-agree">I have read and agree to the <a href="vip-terms.html" target="_blank" rel="noopener">VIP Membership Terms</a>.</label>
       </div>
       <p class="err" id="vip-agree-err" role="alert">Please agree to the VIP Membership Terms to join.</p>
       <div class="btn-row">
         <button type="submit">Join VIP</button>
       </div>
-      <p class="privacy">Tapping Join VIP opens your email app with a ready-to-send email to us at mizfitcreations1@gmail.com — just press send in your email app to join. We'll only use your email for VIP news from the Mizfit Creationz website. Free to join: no payment, no password, no ID. Unsubscribe anytime by emailing us.</p>
+      <p class="privacy">When you tap Join VIP, your name and email are sent to us so we remember who signed up, and you'll get an instant thank-you email. We'll only use your email for VIP news from the Mizfit Creationz website. Free to join: no payment, no password, no ID. Unsubscribe anytime by emailing mizfitcreations1@gmail.com.</p>
       <noscript><p class="privacy">JavaScript is off. You can still join by emailing us at mizfitcreations1@gmail.com with the subject &quot;Join VIP&quot; and saying you agree to the VIP Membership Terms.</p></noscript>
     </form>
 
     <!-- Success state: email app opened -->
     <div class="vip-success" id="vip-success" role="status" aria-live="polite" tabindex="-1" hidden>
       <p class="ornament" aria-hidden="true">&#10086; &#10022; &#10086;</p>
-      <h3>One last step — press send.</h3>
+      <h3>Thank you — you're VIP!</h3>
       <p id="vip-success-name"></p>
-      <p>Your email app should now be open with a ready-to-send &quot;Join VIP&quot; email to mizfitcreations1@gmail.com. Press send in your email app and you're on the VIP list. If your email app didn't open, email us yourself at mizfitcreations1@gmail.com with the subject &quot;Join VIP&quot;.</p>
+      <p>Welcome to The Lost Toe Tag VIP. Check your inbox for your instant thank-you email, and watch for VIP sales, new items, events and members-only surprises. Come see what we got in store: <a class="terms-link" style="margin-top:0" href="store.html">mizfitcreations.com/store.html</a></p>
       <p class="small">In the meantime, <a class="terms-link" style="margin-top:0" href="vip-terms.html">read the VIP Membership Terms</a>.</p>
     </div>
   </section>
@@ -238,19 +257,16 @@ a.donate-hl:focus-visible{outline:3px solid #fff!important;outline-offset:5px}
   email.addEventListener('input', function () { if (emailErr.classList.contains('show') && email.value.trim() !== '' && email.checkValidity()) { emailErr.classList.remove('show'); email.setAttribute('aria-invalid', 'false'); } });
   agree.addEventListener('change', function () { if (agree.checked) { agreeErr.classList.remove('show'); agree.setAttribute('aria-invalid', 'false'); } });
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    if (!validate()) { return; }
-    var n = (nameI.value || '').trim().replace(/\s+/g, ' ').slice(0, 80);
-    var em = email.value.trim();
-    var subject = 'Join VIP';
-    var body = 'Join VIP\n\nName: ' + (n || '(not given)') + '\nEmail: ' + em + '\n\nI have read and agree to the VIP Membership Terms (mizfitcreations.com/vip-terms.html).\nPlease add me to The Lost Toe Tag VIP list.';
-    successName.textContent = n ? 'Welcome to the velvet rope, ' + n + '.' : 'Welcome to the velvet rope.';
+  if (window.location.search.indexOf('joined=1') !== -1) {
     form.hidden = true;
     success.hidden = false;
     success.classList.add('show');
-    try { success.focus({ preventScroll: true }); } catch (x) { success.focus(); }
-    window.location.href = 'mailto:mizfitcreations1@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  }
+  form.addEventListener('submit', function (e) {
+    if (!validate()) { e.preventDefault(); return; }
+    // Valid: form posts to FormSubmit, which emails the signup to
+    // mizfitcreations1@gmail.com, sends the member an instant thank-you
+    // email, then returns here with ?joined=1.
   });
 })();
 </script>
