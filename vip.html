@@ -81,7 +81,7 @@ h2.panel-title{font-family:'Pirata One',serif;font-weight:400;margin:0 0 18px;fo
 .signup button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .privacy{margin:18px auto 0;max-width:560px;font-size:14px;line-height:1.5;color:#b9a0a0;letter-spacing:.04em;text-align:center}
 
-/* Success / "doors open soon" state */
+/* Success state */
 .vip-success{display:none;margin:0 auto;max-width:600px;padding:10px 6px;text-align:center}
 .vip-success.show{display:block}
 .vip-success h3{font-family:'Pirata One',serif;font-weight:400;margin:0 0 12px;font-size:clamp(32px,4.4vw,52px);line-height:1.05;color:#fff;
@@ -161,9 +161,10 @@ a.donate-hl:focus-visible{outline:3px solid #fff!important;outline-offset:5px}
     <p class="ornament" aria-hidden="true">&#10086; &#10022; &#10086;</p>
     <h2 class="panel-title" id="perks-h">What VIP Members Get</h2>
     <ul class="perks">
-      <li><b>Holiday-season discounts, every year.</b> Special VIP discounts during the holiday seasons, starting in your very first year of membership: <span class="ph">[DISCOUNT AMOUNT]</span> on eligible offers announced to VIP members.</li>
-      <li><b>VIP news first.</b> Early word on new additions to the collection, events and Lost Crew happenings on the website.</li>
-      <li><b>Members-only surprises.</b> <span class="ph">[OTHER VIP PERKS, IF ANY]</span></li>
+      <li><b>15% VIP discount.</b> VIP members get 15% off eligible store offers announced to VIP members, including holiday-season and VIP sales, starting in your very first year of membership. Each offer will say what it covers, when it starts and ends, and any limits. Discounts cannot be exchanged for cash and cannot be combined with other offers unless we say so in that offer.</li>
+      <li><b>First to hear.</b> VIP members are first to hear about sales, new items added to the store, events and Lost Crew happenings on the website.</li>
+      <li><b>Members-only surprises.</b> Occasional surprises just for VIP members, announced by VIP email.</li>
+      <li><b>VIP spin and coins surprises.</b> From time to time we announce VIP spin and coins surprises for members through our Daily Spin. Watch your VIP email for when one is announced and how to take part.</li>
     </ul>
     <p class="apart"><b>Website-only.</b> Website VIP is its own tier. It is separate from our apps and from Lost Crew game access, game unlocks and the games' in-game "VIP" titles. Joining here does not unlock anything in an app or a game, and unlocking something in an app or a game does not make you a website VIP.</p>
     <a class="terms-link" href="vip-terms.html">Read the VIP Membership Terms</a>
@@ -174,28 +175,7 @@ a.donate-hl:focus-visible{outline:3px solid #fff!important;outline-offset:5px}
     <p class="ornament" aria-hidden="true">&#10086; &#10022; &#10086;</p>
     <h2 class="panel-title" id="join-h">Join the VIP List</h2>
 
-    <!--
-      ============================================================
-      TODO: VIP SIGN-UP BACKEND / EMAIL LIST (not connected yet)
-      ------------------------------------------------------------
-      This form works the same way as notify.html: its action is the
-      placeholder "#vip-form-endpoint-placeholder".
-      While the action contains "placeholder", the script below stops the
-      submit and shows the "VIP doors open soon" preview state. NOTHING is
-      stored, sent or emailed anywhere yet.
-      To connect a real backend or email list later (chosen and approved by
-      Miss LC; do not sign up for any third-party service without her OK):
-        1. Replace action="#vip-form-endpoint-placeholder" with the endpoint.
-        2. Set method="post" as that service requires, and rename the fields
-           (name="email", name="name") to whatever the service expects.
-        3. Decide whether you still want the in-page success state or a
-           redirect to a thank-you page.
-      Collected fields: name (optional), email, agreement to the VIP Terms.
-      Do NOT add payment, password or ID fields: the VIP sign-up collects
-      nothing else.
-      ============================================================
-    -->
-    <form class="signup" id="vip-form" action="#vip-form-endpoint-placeholder" method="post" novalidate>
+    <form class="signup" id="vip-form" action="mailto:mizfitcreations1@gmail.com" method="post" enctype="text/plain" novalidate>
       <div class="field">
         <label class="lbl" for="vip-name">Name <span class="opt">(optional)</span></label>
         <input id="vip-name" type="text" name="name" placeholder="What should we call you?" autocomplete="name" maxlength="80">
@@ -213,16 +193,16 @@ a.donate-hl:focus-visible{outline:3px solid #fff!important;outline-offset:5px}
       <div class="btn-row">
         <button type="submit">Join VIP</button>
       </div>
-      <p class="privacy">We'll only use your email for VIP news from the Mizfit Creationz website. No payment, no password, no ID. Unsubscribe anytime.</p>
-      <noscript><p class="privacy">JavaScript is off, so this preview form cannot confirm your request. The VIP list is not connected yet.</p></noscript>
+      <p class="privacy">Tapping Join VIP opens your email app with a ready-to-send email to us at mizfitcreations1@gmail.com — just press send in your email app to join. We'll only use your email for VIP news from the Mizfit Creationz website. Free to join: no payment, no password, no ID. Unsubscribe anytime by emailing us.</p>
+      <noscript><p class="privacy">JavaScript is off. You can still join by emailing us at mizfitcreations1@gmail.com with the subject &quot;Join VIP&quot; and saying you agree to the VIP Membership Terms.</p></noscript>
     </form>
 
-    <!-- Success state (preview: VIP list not connected yet) -->
+    <!-- Success state: email app opened -->
     <div class="vip-success" id="vip-success" role="status" aria-live="polite" tabindex="-1" hidden>
       <p class="ornament" aria-hidden="true">&#10086; &#10022; &#10086;</p>
-      <h3>VIP doors open soon.</h3>
+      <h3>One last step — press send.</h3>
       <p id="vip-success-name"></p>
-      <p>The VIP list isn't connected yet, so nothing was sent or saved. Check back when the doors open.</p>
+      <p>Your email app should now be open with a ready-to-send &quot;Join VIP&quot; email to mizfitcreations1@gmail.com. Press send in your email app and you're on the VIP list. If your email app didn't open, email us yourself at mizfitcreations1@gmail.com with the subject &quot;Join VIP&quot;.</p>
       <p class="small">In the meantime, <a class="terms-link" style="margin-top:0" href="vip-terms.html">read the VIP Membership Terms</a>.</p>
     </div>
   </section>
@@ -259,20 +239,18 @@ a.donate-hl:focus-visible{outline:3px solid #fff!important;outline-offset:5px}
   agree.addEventListener('change', function () { if (agree.checked) { agreeErr.classList.remove('show'); agree.setAttribute('aria-invalid', 'false'); } });
 
   form.addEventListener('submit', function (e) {
-    var action = form.getAttribute('action') || '';
-    var isPlaceholder = action.indexOf('placeholder') !== -1;
-    if (isPlaceholder) e.preventDefault();
-    if (!validate()) { e.preventDefault(); return; }
-    if (isPlaceholder) {
-      // Placeholder only: preview the success state. Nothing is stored or sent.
-      var n = (nameI.value || '').trim().replace(/\s+/g, ' ').slice(0, 40);
-      successName.textContent = n ? 'Welcome to the velvet rope, ' + n + '.' : 'Welcome to the velvet rope.';
-      form.hidden = true;
-      success.hidden = false;
-      success.classList.add('show');
-      try { success.focus({ preventScroll: true }); } catch (x) { success.focus(); }
-    }
-    // Otherwise the form posts to the connected backend / email list (see TODO above).
+    e.preventDefault();
+    if (!validate()) { return; }
+    var n = (nameI.value || '').trim().replace(/\s+/g, ' ').slice(0, 80);
+    var em = email.value.trim();
+    var subject = 'Join VIP';
+    var body = 'Join VIP\n\nName: ' + (n || '(not given)') + '\nEmail: ' + em + '\n\nI have read and agree to the VIP Membership Terms (mizfitcreations.com/vip-terms.html).\nPlease add me to The Lost Toe Tag VIP list.';
+    successName.textContent = n ? 'Welcome to the velvet rope, ' + n + '.' : 'Welcome to the velvet rope.';
+    form.hidden = true;
+    success.hidden = false;
+    success.classList.add('show');
+    try { success.focus({ preventScroll: true }); } catch (x) { success.focus(); }
+    window.location.href = 'mailto:mizfitcreations1@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
   });
 })();
 </script>
